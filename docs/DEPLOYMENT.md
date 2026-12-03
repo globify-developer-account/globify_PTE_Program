@@ -75,8 +75,8 @@ The minimum set for a working deployment:
 | `NODE_ENV` | `production` |
 | `DEMO_MODE` | `false` |
 | `DATABASE_URL` | the **rotated**, pooled Neon string |
-| `AUTH_SECRET` | the generated value in `.env.production.example` |
-| `PAYMENT_WEBHOOK_SECRET` | the generated value, or Stripe's signing secret |
+| `AUTH_SECRET` | a fresh secret — `node -e "console.log(require('crypto').randomBytes(32).toString('hex'))"` |
+| `PAYMENT_WEBHOOK_SECRET` | another fresh secret, or Stripe's signing secret |
 | `STORAGE_DRIVER` | `s3` |
 | `STORAGE_BUCKET` / `STORAGE_ENDPOINT` / `STORAGE_ACCESS_KEY` / `STORAGE_SECRET_KEY` | from step 2 above |
 | `EMAIL_PROVIDER` / `EMAIL_API_KEY` / `EMAIL_FROM` | `resend` + your key |
