@@ -126,6 +126,7 @@ the start command and run `npm run db:deploy` from the terminal yourself.
 | `P1001 Can't reach database server` | start | Wrong host, or you used the non-pooled endpoint |
 | `DEMO_MODE must not be enabled in production` | start | `DEMO_MODE` is still `true` |
 | `AUTH_SECRET is required in production` | start | The variable is missing |
+| `Cannot find module '@tailwindcss/postcss'` (or `tsx`) | build | devDependencies were skipped because `NODE_ENV=production` was set during install. The committed `.npmrc` (`include=dev`) prevents this — make sure it is in the deployed branch |
 | Type or lint errors | build | Should not happen — the build passes from a clean clone; re-pull |
 
 ---
