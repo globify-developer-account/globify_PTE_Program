@@ -25,6 +25,7 @@ const TRAIT_LABELS: Record<string, string> = {
   coherenceCohesion: 'Coherence and cohesion',
   lexicalResource: 'Lexical resource',
   grammaticalRangeAccuracy: 'Grammatical range and accuracy',
+  fluencyCoherence: 'Fluency and coherence',
 }
 
 function bandTone(score: number): { label: string; className: string } {
@@ -72,6 +73,13 @@ export function AttemptResult({
           </div>
           {result.source === 'AI' ? <AiEstimateBadge /> : null}
         </div>
+
+        {isIelts && result.source === 'RULE' && result.detail ? (
+          <p className="mt-4 text-sm text-ink-600">
+            {result.detail.correctItems} of {result.detail.totalItems} correct. On a full 40-question paper, that rate
+            of correct answers is worth about band {headline}.
+          </p>
+        ) : null}
 
         {result.simulated ? (
           <p className="mt-4 flex items-start gap-2 rounded-lg bg-ink-100 p-3 text-xs text-ink-600">
@@ -134,6 +142,34 @@ export function AttemptResult({
             ))}
           </ul>
         </div>
+      ) : null}
+
+      {/* Listening review: the recording again, with its script */}
+      {result.transcript ? (
+        <details className="surface-card p-6">
+          <summary className="cursor-pointer text-sm font-semibold text-navy-900">
+            Listen again with the transcript
+          </summary>
+          {question.audioUrl ? (
+            // Review is not test conditions, so this is an ordinary player the
+            // student can pause and replay, unlike the play-once prompt.
+            <audio controls preload="none" src={question.audioUrl} className="mt-4 w-full">
+              Your browser cannot play this recording.
+            </audio>
+          ) : null}
+          <div className="mt-4 space-y-2 text-sm leading-relaxed text-ink-600">
+            {result.transcript.split('\n').map((line, index) => {
+              const match = line.match(/^([^:]{1,40}):\s*(.*)$/)
+              return match ? (
+                <p key={index}>
+                  <span className="font-semibold text-navy-900">{match[1]}:</span> {match[2]}
+                </p>
+              ) : (
+                <p key={index}>{line}</p>
+              )
+            })}
+          </div>
+        </details>
       ) : null}
 
       {/* AI feedback */}

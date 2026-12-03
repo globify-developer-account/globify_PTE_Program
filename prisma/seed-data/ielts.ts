@@ -1,14 +1,15 @@
+import { IELTS_QUESTION_TYPES } from '../../src/lib/exams/ielts/question-types'
+
 /**
  * IELTS seed content.
  *
  * Every prompt, figure and sample here was written for Globify. IELTS past
  * papers are copyrighted and must never be copied into this bank — see the
- * content note in docs/ if you are commissioning more.
+ * content policy in docs/IELTS.md if you are commissioning more.
  *
- * Only the Writing tasks are seeded. The Reading, Listening and Speaking task
- * types exist in src/lib/exams/ielts/question-types.ts so content can be
- * planned against them, but they have no renderer yet, so seeding them would
- * put tasks in front of students that the practice engine cannot draw.
+ * These six Writing prompts predate the main bank. Everything else — Reading,
+ * Listening, Speaking and the rest of Writing — lives in content/ielts and is
+ * built by src/lib/exams/ielts/bank.ts.
  */
 
 export interface IeltsSeedQuestionType {
@@ -26,53 +27,27 @@ export interface IeltsSeedQuestionType {
   order: number
 }
 
-export const IELTS_SEED_QUESTION_TYPES: IeltsSeedQuestionType[] = [
-  {
-    code: 'IELTS_WRITING_TASK1_ACADEMIC',
-    name: 'Writing Task 1 — Academic',
-    shortName: 'W1A',
-    section: 'WRITING',
-    renderer: 'writing-text',
-    description:
-      'Describe and compare the information in a graph, table, chart, process or map in at least 150 words.',
-    skills: ['taskAchievement', 'coherenceCohesion', 'lexicalResource', 'grammaticalRangeAccuracy'],
-    time: 20 * 60,
-    prep: null,
-    audio: false,
-    text: true,
-    order: 101,
-  },
-  {
-    code: 'IELTS_WRITING_TASK1_GENERAL',
-    name: 'Writing Task 1 — General Training',
-    shortName: 'W1G',
-    section: 'WRITING',
-    renderer: 'writing-text',
-    description:
-      'Write a letter of at least 150 words in the register the prompt calls for.',
-    skills: ['taskAchievement', 'coherenceCohesion', 'lexicalResource', 'grammaticalRangeAccuracy'],
-    time: 20 * 60,
-    prep: null,
-    audio: false,
-    text: true,
-    order: 102,
-  },
-  {
-    code: 'IELTS_WRITING_TASK2',
-    name: 'Writing Task 2 — Essay',
-    shortName: 'W2',
-    section: 'WRITING',
-    renderer: 'writing-text',
-    description:
-      'Write a discursive essay of at least 250 words responding to a point of view, argument or problem.',
-    skills: ['taskResponse', 'coherenceCohesion', 'lexicalResource', 'grammaticalRangeAccuracy'],
-    time: 40 * 60,
-    prep: null,
-    audio: false,
-    text: true,
-    order: 103,
-  },
-]
+/**
+ * The IELTS task catalogue as QuestionType rows. Derived from the catalogue so
+ * the two cannot drift; only types with a renderer are seeded. Display order
+ * starts at 101 to keep IELTS rows after PTE ones in any mixed listing.
+ */
+export const IELTS_SEED_QUESTION_TYPES: IeltsSeedQuestionType[] = IELTS_QUESTION_TYPES.filter(
+  (type) => type.implemented,
+).map((type) => ({
+  code: type.code,
+  name: type.name,
+  shortName: type.shortName,
+  section: type.section,
+  renderer: type.renderer,
+  description: type.description,
+  skills: [...type.skills],
+  time: type.defaultTimeLimitSeconds,
+  prep: type.defaultPreparationSeconds,
+  audio: type.requiresAudioResponse,
+  text: type.requiresTextResponse,
+  order: 100 + type.displayOrder,
+}))
 
 export interface IeltsSeedQuestion {
   code: string

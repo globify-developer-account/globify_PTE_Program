@@ -21,7 +21,24 @@ export function WritingTextRenderer({ question, value, onChange, disabled }: Ren
     <div className="space-y-5">
       {question.audioUrl ? <PromptAudio src={question.audioUrl} label="Lecture audio" /> : null}
 
-      {question.passage ? (
+      {question.imageUrl ? (
+        // IELTS Academic Task 1: the figure is the task. Its data in words
+        // stays available for screen-reader users and for checking a value.
+        <div className="space-y-2">
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img
+            src={question.imageUrl}
+            alt={question.title}
+            className="w-full rounded-xl border border-hairline bg-white object-contain p-3"
+          />
+          {question.passage ? (
+            <details className="rounded-xl border border-hairline bg-white px-4 py-3 text-sm">
+              <summary className="cursor-pointer font-medium text-ink-600">The figure&apos;s data in words</summary>
+              <p className="mt-2 whitespace-pre-line leading-relaxed text-ink-600">{question.passage}</p>
+            </details>
+          ) : null}
+        </div>
+      ) : question.passage ? (
         <div className="rounded-xl border border-hairline bg-white p-6">
           <p className="whitespace-pre-line text-[15px] leading-[1.8] text-ink-700">{question.passage}</p>
         </div>
@@ -53,7 +70,7 @@ export function WritingTextRenderer({ question, value, onChange, disabled }: Ren
             {words} word{words === 1 ? '' : 's'}
             {min !== null || max !== null ? (
               <span className="ml-1 font-normal text-ink-400">
-                (required {min ?? 0}–{max ?? '∞'})
+                {max === null ? `(at least ${min})` : `(required ${min ?? 0}–${max})`}
               </span>
             ) : null}
           </span>

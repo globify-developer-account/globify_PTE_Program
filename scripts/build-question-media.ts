@@ -8,7 +8,6 @@ import { PrismaClient } from '@prisma/client'
 import { SEED_QUESTIONS } from '../prisma/seed-data/questions'
 import { renderChartSvg, chartSchema, type Chart } from '../src/lib/content/charts'
 import {
-  mediaSlug,
   needsPromptAudio,
   needsPromptImage,
   questionAudioPath,
@@ -18,7 +17,10 @@ import {
 } from '../src/lib/content/media'
 import { importSpec } from '../src/lib/content/question-generation'
 import { openaiSpeechProvider } from '../src/lib/ai/speech/providers/openai'
+import { renderPlanSvg } from '../src/lib/content/plans'
+import type { IeltsQuestionDraft } from '../src/lib/exams/ielts/bank'
 import { attachBuiltMedia, publicFile, readContentItems } from './lib/question-media'
+import { loadIeltsBank } from './lib/ielts-content'
 
 /**
  * Builds the prompt media for the question bank.
@@ -28,11 +30,15 @@ import { attachBuiltMedia, publicFile, readContentItems } from './lib/question-m
  *   npm run content:media -- --type WRITE_FROM_DICTATION
  *   npm run content:media -- --attach      also link built files to database rows
  *
- * Sources are the seed bank (prisma/seed-data/questions.ts) and every file in
- * content/questions. Output goes to public/media/questions and is committed, so
- * it deploys with the app: nothing is synthesised at request time.
+ * Sources are the seed bank (prisma/seed-data/questions.ts), every file in
+ * content/questions and the IELTS bank in content/ielts. Output goes to
+ * public/media/questions and is committed, so it deploys with the app: nothing
+ * is synthesised at request time.
  *
- * Describe Image figures are drawn from each item's `chart` data.
+ * Describe Image and IELTS Academic Task 1 figures are drawn from each item's
+ * `chart` data; IELTS maps, plans and diagrams from its `figure`. An IELTS
+ * Listening recording is built once per script and shared by every task on it,
+ * with the announcer's introduction in a voice of its own.
  *
  * Recordings are spoken from each item's transcript with one of two engines:
  *   --engine openai  OpenAI text-to-speech (needs AI_SPEECH_API_KEY). Natural voices.
@@ -90,6 +96,13 @@ function collectJobs(): MediaJob[] {
 
   const only = values.type?.split(',').map((code) => code.trim().toUpperCase())
   return only ? jobs.filter((job) => only.includes(job.typeCode)) : jobs
+}
+
+/** IELTS questions whose media is in scope for this run. */
+function collectIeltsDrafts(): IeltsQuestionDraft[] {
+  const drafts = loadIeltsBank()
+  const only = values.type?.split(',').map((code) => code.trim().toUpperCase())
+  return only ? drafts.filter((draft) => only.includes(draft.typeCode)) : drafts
 }
 
 // --- speech engines --------------------------------------------------------------------
@@ -153,7 +166,9 @@ function synthesizeWithSapi(utterances: Utterance[], workDir: string): void {
   if (result.status !== 0) throw new Error('The Windows speech engine failed.')
 }
 
-const OPENAI_VOICES = ['alloy', 'nova', 'onyx']
+/** Voice 3 is the IELTS announcer; on the Windows engine it is the second voice, pitched down. */
+const OPENAI_VOICES = ['alloy', 'nova', 'onyx', 'fable']
+const ANNOUNCER_VOICE = 3
 
 async function synthesizeWithOpenAi(utterances: Utterance[]): Promise<void> {
   for (const utterance of utterances) {
@@ -234,43 +249,88 @@ async function main() {
     writeFileSync(file, renderChartSvg(job.chart), 'utf8')
     drawn += 1
   }
+
+  const ieltsDrafts = collectIeltsDrafts()
+  for (const draft of ieltsDrafts) {
+    if (!draft.imagePath) continue
+    const file = publicFile(draft.imagePath)
+    if (existsSync(file) && !force) continue
+    const svg = draft.media.plan
+      ? renderPlanSvg(draft.media.plan)
+      : draft.media.chart
+        ? renderChartSvg(draft.media.chart)
+        : null
+    if (!svg) continue
+    mkdirSync(dirname(file), { recursive: true })
+    writeFileSync(file, svg, 'utf8')
+    drawn += 1
+  }
   console.log(`Figures: ${drawn} drawn.`)
 
   // Recordings
-  const pending = jobs.filter(
-    (job) =>
-      needsPromptAudio(job.typeCode) &&
-      job.transcript &&
-      (force || !existsSync(publicFile(questionAudioPath(job.typeCode, job.title)))),
-  )
+  interface Recording {
+    out: string
+    label: string
+    segments: Array<{ voice: number; text: string }>
+    endsWithBeep: boolean
+  }
+  const recordings: Recording[] = []
+
   const missingTranscript = jobs.filter((job) => needsPromptAudio(job.typeCode) && !job.transcript)
   for (const job of missingTranscript) console.warn(`  no transcript: ${job.typeCode} "${job.title}"`)
 
-  if (pending.length > 0) {
+  for (const job of jobs) {
+    if (!needsPromptAudio(job.typeCode) || !job.transcript) continue
+    const path = questionAudioPath(job.typeCode, job.title)
+    if (!force && existsSync(publicFile(path))) continue
+    const script = speechScript(job.transcript)
+    const offset = script.segments.length === 1 ? narratorVoice(job.title) : 0
+    recordings.push({
+      out: publicFile(path),
+      label: path,
+      segments: script.segments.map((segment: SpeechSegment) => ({ voice: segment.voice + offset, text: segment.text })),
+      endsWithBeep: script.endsWithBeep,
+    })
+  }
+
+  // One IELTS recording per script, however many tasks share it.
+  const ieltsScripts = new Map<string, IeltsQuestionDraft>()
+  for (const draft of ieltsDrafts) {
+    if (draft.audioPath && draft.media.speech && !ieltsScripts.has(draft.audioPath)) ieltsScripts.set(draft.audioPath, draft)
+  }
+  for (const [path, draft] of ieltsScripts) {
+    if (!force && existsSync(publicFile(path))) continue
+    const speech = draft.media.speech!
+    recordings.push({
+      out: publicFile(path),
+      label: path,
+      segments: [{ voice: ANNOUNCER_VOICE, text: speech.intro }, ...speech.turns],
+      endsWithBeep: false,
+    })
+  }
+
+  if (recordings.length > 0) {
     const engine = chooseEngine()
-    console.log(`Recordings: synthesising ${pending.length} with ${engine}…`)
+    console.log(`Recordings: synthesising ${recordings.length} with ${engine}…`)
     const workDir = mkdtempSync(join(tmpdir(), 'question-media-'))
 
     try {
-      const plans = pending.map((job, jobIndex) => {
-        const script = speechScript(job.transcript!)
-        const offset = script.segments.length === 1 ? narratorVoice(job.title) : 0
-        const utterances = script.segments.map((segment: SpeechSegment, segmentIndex) => ({
-          out: join(workDir, `${jobIndex}-${segmentIndex}-${mediaSlug(job.title).slice(0, 20)}.${engine === 'sapi' ? 'wav' : 'mp3'}`),
-          voice: segment.voice + offset,
+      const plans = recordings.map((recording, recordingIndex) => ({
+        recording,
+        utterances: recording.segments.map((segment, segmentIndex) => ({
+          out: join(workDir, `${recordingIndex}-${segmentIndex}.${engine === 'sapi' ? 'wav' : 'mp3'}`),
+          voice: segment.voice,
           text: segment.text,
-        }))
-        return { job, script, utterances }
-      })
+        })),
+      }))
 
       const all = plans.flatMap((plan) => plan.utterances)
       if (engine === 'sapi') synthesizeWithSapi(all, workDir)
       else await synthesizeWithOpenAi(all)
 
       for (const plan of plans) {
-        const out = publicFile(questionAudioPath(plan.job.typeCode, plan.job.title))
-        encode(plan.utterances.map((utterance) => utterance.out), plan.script.endsWithBeep, out)
-        console.log(`  ${questionAudioPath(plan.job.typeCode, plan.job.title)}`)
+        encode(plan.utterances.map((utterance) => utterance.out), plan.recording.endsWithBeep, plan.recording.out)
+        console.log(`  ${plan.recording.label}`)
       }
     } finally {
       rmSync(workDir, { recursive: true, force: true })
@@ -284,6 +344,7 @@ async function main() {
     try {
       const attached = await attachBuiltMedia(prisma)
       console.log(`Attached ${attached.audio} recording(s) and ${attached.images} figure(s) to questions.`)
+      console.log('IELTS questions pick up their media on import: npm run content:ielts:import')
     } finally {
       await prisma.$disconnect()
     }

@@ -28,6 +28,8 @@
     "sync:question-types": "tsx scripts/sync-question-types.ts",
     "content:generate": "tsx scripts/generate-questions.ts",
     "content:media": "tsx scripts/build-question-media.ts",
+    "content:ielts:check": "tsx scripts/validate-ielts-content.ts",
+    "content:ielts:import": "tsx scripts/import-ielts.ts",
     "accounts:create": "tsx scripts/create-accounts.ts",
     "migration:build": "tsx scripts/build-migration.ts"
   },

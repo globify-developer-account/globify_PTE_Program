@@ -1,0 +1,788 @@
+{
+  "kind": "reading",
+  "passages": [
+    {
+      "id": "seed-dormancy",
+      "title": "Waiting for the right moment: the science of seed dormancy",
+      "variant": "ACADEMIC",
+      "difficulty": "EASY",
+      "tags": ["science", "biology", "plants"],
+      "labelled": false,
+      "isPremium": false,
+      "paragraphs": [
+        "Every year, a single field poppy can scatter tens of thousands of tiny seeds, and a mature birch tree may release hundreds of thousands more. Yet only a small fraction of these will ever become plants, and many of the seeds that do succeed will not appear in the first spring after they fall. To a casual observer, a seed lying in the soil looks entirely lifeless. In reality, many seeds are in a carefully regulated state known as dormancy, in which they postpone germination even when water, warmth and oxygen are all available. Botanists once regarded this delay as something of a puzzle, but they now see it as one of the most important survival strategies in the plant kingdom.",
+        "It is important to distinguish dormancy from simple inactivity. The seeds sold in packets for vegetable gardens are usually quiescent rather than dormant: plant breeders have deliberately selected varieties that sprout within days of being sown, because farmers and gardeners want reliable, even crops. A dormant seed, by contrast, will refuse to germinate even in ideal conditions until some internal barrier has been removed. In some species the barrier is physical. The seeds of many wild legumes, for example, are enclosed in a coat so hard and waterproof that water cannot reach the embryo until the coat has been cracked, worn down by sand and grit, or softened by the acids in an animal's digestive system. In other species the barrier is chemical: growth-inhibiting compounds in the embryo or its surrounding tissues must break down before development can begin.",
+        "One of the most widespread forms of dormancy is broken by cold. Many plants from temperate regions produce seeds that will germinate only after they have spent several weeks at low temperatures while moist. The logic of this arrangement is easy to see. A seed that fell in late summer and sprouted immediately would produce a tender seedling just as the first frosts arrived, and it would almost certainly die. By requiring a long period of chilling, the seed in effect measures the length of the winter and emerges only in spring, when a full growing season lies ahead. Gardeners imitate the process, which is known as stratification, by storing seeds in damp sand in a refrigerator for a month or two before they sow them.",
+        "In regions where wildfires occur regularly, such as parts of Australia, southern Africa and California, a very different signal has evolved. The seeds of certain shrubs and herbs lie buried in the soil for years, sometimes decades, until a fire passes over them. Some respond to the heat itself, which splits their coats. Others respond to the chemicals in smoke. Towards the end of the twentieth century, botanists discovered that compounds released when plant material burns can trigger germination in species that had previously been almost impossible to grow from seed, and smoke treatments are now widely used in the restoration of damaged land. For these plants, fire is not simply a disaster. It removes competing vegetation, releases nutrients into the soil and opens the canopy to sunlight, giving seedlings the best possible start.",
+        "Light can also act as a trigger. Many small seeds, including those of numerous common weeds, will germinate only after being exposed to light, particularly light that is rich in red wavelengths. Because a small seed carries very limited food reserves, it cannot afford to start growing deep underground, where its shoot might run out of energy before reaching the surface. Light tells the seed that it lies close to the top of the soil. This explains a familiar experience for anyone who works the land: when soil is dug or ploughed, buried weed seeds are brought up into the daylight, and a fresh crop of weeds appears within weeks. Some farmers have experimented with cultivating their fields at night to reduce this effect, although the results have so far been inconsistent.",
+        "Perhaps the most intriguing aspect of dormancy is that it often varies among seeds produced by the same parent. A single plant may release some seeds that germinate at once and others that remain dormant for one, two or many years. Ecologists compare this to the behaviour of a cautious investor who spreads money across several investments instead of risking everything on one. If a drought kills every seedling that emerges this year, the family line survives in the seeds still waiting underground. Over time, these accumulate to form what is called a soil seed bank, which in farmland may contain thousands of viable seeds in every square metre.",
+        "How long can a seed stay alive? For most species the answer is a few years at most, but there are remarkable exceptions. In 2005, scientists succeeded in germinating a date palm seed that had been recovered from the ruins of an ancient fortress in Israel; radiocarbon dating showed it to be roughly 2,000 years old. Such cases are rare, and they depend on unusually dry and stable conditions. Nevertheless, they have encouraged the work of seed banks around the world, which store millions of seeds at low temperature and humidity as insurance against the loss of plant species in the wild. Understanding dormancy is essential to this effort, for a stored seed is of little value if, when the time comes, nobody knows how to persuade it to grow."
+      ],
+      "tasks": [
+        {
+          "typeCode": "IELTS_READING_TFNG",
+          "items": [
+            {
+              "text": "Most of the seeds released by a plant will eventually grow into new plants.",
+              "answer": "FALSE",
+              "explanation": "Paragraph 1: 'only a small fraction of these will ever become plants'. The statement says the opposite."
+            },
+            {
+              "text": "Seeds sold commercially for growing vegetables have generally been bred to germinate quickly.",
+              "answer": "TRUE",
+              "explanation": "Paragraph 2: seeds 'sold in packets for vegetable gardens' come from varieties that breeders 'deliberately selected' to 'sprout within days of being sown'."
+            },
+            {
+              "text": "Being eaten by an animal can make it easier for some seeds with hard coats to take in water.",
+              "answer": "TRUE",
+              "explanation": "Paragraph 2: water cannot reach the embryo of some legume seeds until the coat has been 'softened by the acids in an animal's digestive system'."
+            },
+            {
+              "text": "Seeds that need a cold period germinate best if they are kept dry during that time.",
+              "answer": "FALSE",
+              "explanation": "Paragraph 3: such seeds need 'several weeks at low temperatures while moist', and gardeners store them 'in damp sand'. Dry conditions contradict this."
+            },
+            {
+              "text": "Scientists in Australia were the first to discover that smoke can trigger germination.",
+              "answer": "NOT GIVEN",
+              "explanation": "Paragraph 4 names Australia only as one region where wildfires are common. It says 'botanists discovered' the effect of smoke but does not say where, so we cannot tell."
+            },
+            {
+              "text": "The majority of seeds have a relatively short lifespan.",
+              "answer": "TRUE",
+              "explanation": "Paragraph 7: 'For most species the answer is a few years at most'."
+            },
+            {
+              "text": "The ancient date palm seed had been kept in storage for many years before scientists tried to germinate it.",
+              "answer": "NOT GIVEN",
+              "explanation": "Paragraph 7 says the seed was recovered from an ancient fortress and germinated in 2005, but says nothing about how long it was kept before the attempt."
+            }
+          ]
+        },
+        {
+          "typeCode": "IELTS_READING_COMPLETION",
+          "instructions": "Complete the summary below.\nChoose ONE WORD ONLY from the passage for each answer.",
+          "maxWords": 1,
+          "allowNumber": false,
+          "templateTitle": "Light, risk and the soil seed bank",
+          "template": "# Light, risk and the soil seed bank\nBecause many small seeds, such as those of weeds, carry only modest food {{1}}, it would be risky for them to begin growing far below the surface. They therefore germinate only once they detect {{2}}, which shows that they are near the top of the soil. This is why a field that has recently been {{3}} often produces a fresh crop of weeds.\nSeeds from the same plant may also stay dormant for different lengths of time, a strategy that ecologists compare to the approach of a careful {{4}}. Thanks to the seeds that remain underground, a plant's line can survive even if a {{5}} kills all the seedlings that appear in one particular year.",
+          "items": [
+            {
+              "answer": "reserves",
+              "explanation": "Paragraph 5: 'a small seed carries very limited food reserves'."
+            },
+            {
+              "answer": ["light", "daylight"],
+              "explanation": "Paragraph 5: many small seeds 'will germinate only after being exposed to light'; 'Light tells the seed that it lies close to the top of the soil'."
+            },
+            {
+              "answer": ["ploughed", "dug"],
+              "explanation": "Paragraph 5: 'when soil is dug or ploughed, buried weed seeds are brought up into the daylight, and a fresh crop of weeds appears'. Either word fits the gap."
+            },
+            {
+              "answer": "investor",
+              "explanation": "Paragraph 6: 'Ecologists compare this to the behaviour of a cautious investor'. 'Careful' in the summary paraphrases 'cautious'."
+            },
+            {
+              "answer": "drought",
+              "explanation": "Paragraph 6: 'If a drought kills every seedling that emerges this year, the family line survives in the seeds still waiting underground.'"
+            }
+          ]
+        },
+        {
+          "typeCode": "IELTS_READING_MCQ",
+          "items": [
+            {
+              "text": "What does the writer say about dormancy in the first paragraph?",
+              "options": [
+                { "id": "A", "text": "It is a sign that a seed has failed to develop properly." },
+                { "id": "B", "text": "It is now considered to be a valuable adaptation." },
+                { "id": "C", "text": "It occurs only when conditions for growth are poor." },
+                { "id": "D", "text": "It has only recently been observed by botanists." }
+              ],
+              "answer": "B",
+              "explanation": "Paragraph 1: botanists 'now see it as one of the most important survival strategies'. C is wrong because dormant seeds wait 'even when water, warmth and oxygen are all available'. D is wrong: botanists 'once regarded' it as a puzzle, so it has long been known. A is not suggested."
+            },
+            {
+              "text": "Why do many temperate plants produce seeds that need a period of cold?",
+              "options": [
+                { "id": "A", "text": "to make the seed coat soft enough for water to enter" },
+                { "id": "B", "text": "to allow chemicals that block growth to build up" },
+                { "id": "C", "text": "to ensure that seedlings appear at the start of the growing season" },
+                { "id": "D", "text": "to protect the seeds from being eaten during the winter" }
+              ],
+              "answer": "C",
+              "explanation": "Paragraph 3: the seed 'emerges only in spring, when a full growing season lies ahead', avoiding frosts. Softening of seed coats (A) is linked to legumes in paragraph 2, and growth-inhibiting chemicals (B) must break down, not build up."
+            },
+            {
+              "text": "Which of the following is NOT mentioned as a way in which fire helps seedlings?",
+              "options": [
+                { "id": "A", "text": "It reduces competition from other plants." },
+                { "id": "B", "text": "It adds nutrients to the soil." },
+                { "id": "C", "text": "It allows more sunlight to reach the ground." },
+                { "id": "D", "text": "It kills insects that feed on young plants." }
+              ],
+              "answer": "D",
+              "explanation": "Paragraph 4 lists three benefits: fire 'removes competing vegetation' (A), 'releases nutrients into the soil' (B) and 'opens the canopy to sunlight' (C). Insects are not mentioned."
+            },
+            {
+              "text": "What point does the writer make in the final paragraph?",
+              "options": [
+                { "id": "A", "text": "Seed banks depend on knowing how to end dormancy." },
+                { "id": "B", "text": "Most seeds can survive for centuries if they are kept dry." },
+                { "id": "C", "text": "Seed banks mainly store species that grow in dry regions." },
+                { "id": "D", "text": "Radiocarbon dating can help old seeds to germinate." }
+              ],
+              "answer": "A",
+              "explanation": "Paragraph 7: 'a stored seed is of little value if, when the time comes, nobody knows how to persuade it to grow'. B is wrong because long survival is 'rare'; radiocarbon dating (D) was used only to find the seed's age."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pneumatic-post",
+      "title": "Messages by air: the rise and fall of the pneumatic post",
+      "variant": "ACADEMIC",
+      "difficulty": "MEDIUM",
+      "tags": ["history", "technology", "communication"],
+      "labelled": true,
+      "isPremium": false,
+      "paragraphs": [
+        "In the closing decades of the nineteenth century, a resident of Paris, Berlin or Vienna could post a letter in the morning and expect it to be read on the other side of the city within a couple of hours. The letter would not have been carried through the streets by a postman. Instead, it would have been sealed inside a metal canister and fired through a network of underground tubes by compressed air. For roughly a hundred years, these pneumatic post systems formed a hidden layer of urban infrastructure, and in some cities they survived well into the age of the computer.",
+        "The networks grew out of a very specific problem. By the 1850s, the electric telegraph could carry a message between cities almost instantly, but within a single city the system was badly congested. Telegrams arriving at a central office had to be copied out and carried by messenger boys to branch offices or to their final addresses, and the busier the city became, the slower this last stage was. Additional telegraph wires were expensive to install, and each could carry only one message at a time, whereas a single tube could deliver dozens of written messages in one canister. The historian Tomas Ruehl argues that it was the state of the streets, rather than any shortage of telegraph capacity, that made the tubes so attractive. 'Horse-drawn traffic in the great capitals had reached a point of near paralysis,' he writes. 'A message underground could not be held up by an overturned cart.'",
+        "The technology was simple in principle. Canisters of leather-covered metal, or later of steel fitted with felt rings to form a tight seal, were placed in iron tubes laid beneath the pavements; in Paris, many of the tubes ran through the sewers. Air was pumped in behind a canister to push it forward, or drawn out ahead of it to pull it along. In the early networks the pressure was produced by steam engines in pumping stations; later, electric motors took over. A canister could cover a kilometre in a minute or two, several times faster than a messenger on foot. Most networks were arranged in a star or ring pattern around a central office, with intermediate stations where operators removed the canisters by hand, checked their destinations and sent them on along the next section of tube.",
+        "In several cities the service was soon opened to the public. In Paris, which eventually built several hundred kilometres of tube, customers could buy lightweight letter-cards that were sent by pneumatic post and then delivered by hand from the receiving station; Parisians nicknamed them 'petits bleus' after their colour. For decades they were the usual way to arrange a meeting, cancel an appointment or send an urgent apology on the same day. The cultural historian Miriam Okafor believes the service changed the style as well as the speed of correspondence. 'Because the cards were small and a reply might come within the hour,' she observes, 'writers abandoned the elaborate openings and closings of the formal letter. What survives in the archives reads less like nineteenth-century prose than like an exchange of text messages.'",
+        "Behind the efficient image, the systems were often troublesome. Canisters jammed when tubes were distorted by building work or subsidence, or when a letter had been folded too thickly. Finding a stuck canister beneath a busy street was a serious challenge. One technique was to send a sharp pulse of air into the blocked tube and time how long its echo took to return, which told engineers roughly how far away the obstruction lay before they began digging. Leaks could reduce pressure across whole sections of a network, slowing every canister within them. Rafael Quintero, who has studied maintenance records from four European networks, suggests that modern enthusiasts hold a romanticised picture. 'In some districts breakdowns were a weekly event,' he notes. 'The pneumatic post was fast when it worked, but customers learned not to depend on it entirely.'",
+        "The decline of the pneumatic post was gradual. The spread of the telephone in the early twentieth century reduced the need for short written messages, and motor vans made surface delivery faster. Yet many networks lingered for decades: the Paris system did not close until 1984, and the network in Prague continued to operate until severe floods in 2002 damaged it beyond economic repair. The economic historian Annika Sterling believes this longevity had little to do with sentiment. 'The expensive part was digging the trenches and laying the tubes,' she points out. 'Once that had been paid for, running costs were modest, and closing the system would have saved surprisingly little.' In the end, she argues, it was the fax machine and then electronic mail that removed any remaining reason to keep the tubes open.",
+        "Pneumatic tubes have not vanished altogether. Hospitals use them to send blood samples and medicines between wards and laboratories, and some banks and supermarkets still use them to move cash from tills to a secure office. For Okafor, the old city networks deserve to be remembered as more than a curiosity. Their practice of dividing traffic into separate canisters and passing each from station to station until it reached its destination was, she argues, 'a mechanical rehearsal for the packet-switched networks that carry our digital data today'. Not everyone is so enthusiastic. The engineer Hugh Bramley, who has assessed recent proposals to move parcels beneath cities through large underground tubes, doubts that such schemes will succeed. 'The physics is not the problem,' he says. 'The problem is the cost of tunnelling under a modern city.'"
+      ],
+      "tasks": [
+        {
+          "typeCode": "IELTS_READING_MATCHING_HEADINGS",
+          "bank": [
+            { "id": "i", "text": "The hidden difficulties of a celebrated system" },
+            { "id": "ii", "text": "An inventor's original proposal" },
+            { "id": "iii", "text": "A technology that lives on in new settings" },
+            { "id": "iv", "text": "Why surface delivery was no longer good enough" },
+            { "id": "v", "text": "The rising cost of building beneath modern cities" },
+            { "id": "vi", "text": "A service that changed how people wrote" },
+            { "id": "vii", "text": "Mechanical principles and network layout" },
+            { "id": "viii", "text": "Public objections to work beneath the streets" },
+            { "id": "ix", "text": "Why the end came slowly" }
+          ],
+          "items": [
+            {
+              "text": "Paragraph B",
+              "answer": "iv",
+              "explanation": "B explains that telegrams were slowed by messenger boys in a congested city and that, according to Ruehl, the streets made tubes attractive. Heading v is tempting because wires were 'expensive', but the paragraph is about why delivery needed to change."
+            },
+            {
+              "text": "Paragraph C",
+              "answer": "vii",
+              "explanation": "C describes the canisters, how air pushed or pulled them, and the 'star or ring pattern' of the network. No inventor is named, so ii does not fit."
+            },
+            {
+              "text": "Paragraph D",
+              "answer": "vi",
+              "explanation": "D describes public use of the 'petits bleus' and Okafor's view that the service changed 'the style as well as the speed of correspondence'."
+            },
+            {
+              "text": "Paragraph E",
+              "answer": "i",
+              "explanation": "E begins 'Behind the efficient image, the systems were often troublesome' and covers jams, leaks and breakdowns. Building work is mentioned only as a cause of damage, not public objections (viii)."
+            },
+            {
+              "text": "Paragraph F",
+              "answer": "ix",
+              "explanation": "F: 'The decline of the pneumatic post was gradual'; networks 'lingered for decades', and Sterling explains why closure took so long."
+            },
+            {
+              "text": "Paragraph G",
+              "answer": "iii",
+              "explanation": "G: tubes 'have not vanished altogether' and are used in hospitals, banks and supermarkets. Bramley mentions tunnelling costs, but this is only one detail, so v is a distractor."
+            }
+          ]
+        },
+        {
+          "typeCode": "IELTS_READING_MATCHING_FEATURES",
+          "instructions": "Look at the following statements and the list of people below.\nMatch each statement with the correct person, A–E.\nYou may use any letter more than once.",
+          "bankTitle": "List of people",
+          "allowReuse": true,
+          "bank": [
+            { "id": "A", "text": "Miriam Okafor" },
+            { "id": "B", "text": "Tomas Ruehl" },
+            { "id": "C", "text": "Annika Sterling" },
+            { "id": "D", "text": "Rafael Quintero" },
+            { "id": "E", "text": "Hugh Bramley" }
+          ],
+          "items": [
+            {
+              "text": "The tubes appealed to cities chiefly because traffic made it hard to move messages above ground.",
+              "answer": "B",
+              "explanation": "Paragraph B: Ruehl argues 'it was the state of the streets, rather than any shortage of telegraph capacity, that made the tubes so attractive'."
+            },
+            {
+              "text": "The pneumatic post encouraged a briefer and less formal style of writing.",
+              "answer": "A",
+              "explanation": "Paragraph D: Okafor says writers 'abandoned the elaborate openings and closings of the formal letter'."
+            },
+            {
+              "text": "Present-day admirers of the networks tend to overestimate how dependable they were.",
+              "answer": "D",
+              "explanation": "Paragraph E: Quintero says 'modern enthusiasts hold a romanticised picture' and that breakdowns were 'a weekly event' in some districts."
+            },
+            {
+              "text": "Some networks stayed open because keeping them running cost relatively little.",
+              "answer": "C",
+              "explanation": "Paragraph F: Sterling says 'running costs were modest, and closing the system would have saved surprisingly little'. Bramley also talks about cost, but about tunnelling for new schemes."
+            },
+            {
+              "text": "The way the networks routed messages anticipated a modern form of communication.",
+              "answer": "A",
+              "explanation": "Paragraph G: Okafor calls the system 'a mechanical rehearsal for the packet-switched networks that carry our digital data today'."
+            }
+          ]
+        },
+        {
+          "typeCode": "IELTS_READING_SHORT_ANSWER",
+          "maxWords": 2,
+          "allowNumber": false,
+          "items": [
+            {
+              "text": "What type of machine produced the air pressure in the earliest networks?",
+              "answer": "steam engines",
+              "explanation": "Paragraph C: 'In the early networks the pressure was produced by steam engines in pumping stations'."
+            },
+            {
+              "text": "What did engineers time in order to work out where a canister had become stuck?",
+              "answer": ["echo", "its echo", "the echo"],
+              "explanation": "Paragraph E: engineers would 'time how long its echo took to return', which showed 'how far away the obstruction lay'."
+            },
+            {
+              "text": "What brought the Prague network to an end?",
+              "answer": ["floods", "severe floods"],
+              "explanation": "Paragraph F: the Prague network operated 'until severe floods in 2002 damaged it beyond economic repair'."
+            },
+            {
+              "text": "Apart from banks and supermarkets, what kind of institution still uses pneumatic tubes?",
+              "answer": ["hospitals", "hospital"],
+              "explanation": "Paragraph G: 'Hospitals use them to send blood samples and medicines between wards and laboratories'."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "difficult-learning",
+      "title": "Why good learning should feel hard",
+      "variant": "ACADEMIC",
+      "difficulty": "MEDIUM",
+      "tags": ["education", "psychology", "memory"],
+      "labelled": false,
+      "isPremium": false,
+      "paragraphs": [
+        "Anyone who has trained in a gym knows that muscles grow stronger only when they are asked to do more than is comfortable. Lifting a weight that feels effortless may be pleasant, but it changes very little. Curiously, we rarely apply the same logic to the mind. Students, teachers and the designers of educational products all tend to assume that the best learning is smooth and enjoyable, and that a lesson which leaves learners confused or uncertain has somehow failed. I want to argue that this assumption is not merely mistaken but often the reverse of the truth.",
+        "The heart of the problem is that we are poor judges of our own learning. When we read a chapter for the second or third time, the material feels familiar, and that sense of familiarity is easily mistaken for understanding. Ask a student who has just reread their notes whether they have mastered a topic and they will usually say yes; test them a week later and their confidence turns out to have been misplaced. Highlighting, copying out notes and listening again to recorded lectures share the same weakness. They feel productive because they are easy, and they are easy because they demand very little of memory.",
+        "Decades of research in cognitive psychology point to a different approach. The single most reliable finding is that trying to recall information strengthens memory far more than studying it again. A student who closes the book and attempts to write down everything they remember will typically forget less over the following weeks than one who spends the same time rereading, even though the first student feels less confident at the end of the session. This is why I believe teachers should make frequent, low-stakes quizzes a routine part of their lessons, not as a way of grading pupils but as a way of making them retrieve what they have learnt. Whether formal examinations should play such a large role in education is a separate question, and not one I intend to address here.",
+        "A second finding concerns timing. Material studied in a single long session is learnt quickly but forgotten quickly too, whereas the same amount of study spread over several days or weeks produces much more durable memories. The reason seems to be that, after a gap, recalling information requires effort, and it is precisely this effort that consolidates it. Yet spacing is unpopular, because a student who crams the night before an examination can see the results immediately, while the benefits of spacing appear only later, when nobody is checking.",
+        "A third, and perhaps the least intuitive, finding concerns the order of practice. Mathematics textbooks traditionally present a set of problems of one type, followed by a set of another type. Mixing the types together, so that learners cannot predict which method each problem will require, makes practice slower and more frustrating. But it forces learners to do something that blocked practice never asks of them: to decide which method a problem calls for in the first place. In an examination, of course, that decision is exactly what they will have to make.",
+        "I should be clear that not every difficulty is a desirable one. A task is useful only if the learner already has the knowledge needed to succeed at it with effort. A beginner faced with a problem far beyond their current level learns nothing except that the subject seems impossible, and frustration of that kind is more likely to drive students away than to strengthen their memories. The skill of good teaching lies in pitching the challenge correctly: hard enough to demand effort, but not so hard that effort is pointless.",
+        "Why, then, are effective techniques so little used? Part of the answer lies in the incentives that surround education. Universities increasingly ask students to rate their courses, and students, understandably, tend to reward teachers whose lessons feel clear and comfortable. A lecturer who sets regular tests and mixes up the material may produce better long-term results while receiving worse reviews, and few lecturers can afford to ignore their reviews for long. Much educational software follows a similar commercial logic: apps compete for attention by making every step feel rewarding, with points, badges and constant encouragement. There is nothing wrong with enjoyment, but an app that never makes its users struggle may be keeping them busy rather than teaching them.",
+        "None of this means that learning should be made deliberately unpleasant. It means that we should stop treating ease as a sign of progress. If students understood that the moments when they feel least certain are often the moments when they are learning most, they might be more willing to put down the highlighter and pick up a blank sheet of paper."
+      ],
+      "tasks": [
+        {
+          "typeCode": "IELTS_READING_YNNG",
+          "items": [
+            {
+              "text": "People are generally good at judging how much they have learnt.",
+              "answer": "NO",
+              "explanation": "Paragraph 2: 'we are poor judges of our own learning'; students who say they have mastered a topic are often wrong a week later."
+            },
+            {
+              "text": "Teachers should regularly give short tests that do not count towards students' grades.",
+              "answer": "YES",
+              "explanation": "Paragraph 3: 'I believe teachers should make frequent, low-stakes quizzes a routine part of their lessons, not as a way of grading pupils'."
+            },
+            {
+              "text": "Formal examinations currently play too large a part in education.",
+              "answer": "NOT GIVEN",
+              "explanation": "Paragraph 3: the writer calls this 'a separate question, and not one I intend to address here', so we cannot know their view."
+            },
+            {
+              "text": "Any task that learners find difficult is likely to help them learn.",
+              "answer": "NO",
+              "explanation": "Paragraph 6: 'not every difficulty is a desirable one'; a task far beyond a learner's level 'learns nothing except that the subject seems impossible'."
+            },
+            {
+              "text": "Students' ratings of their courses can discourage lecturers from using effective methods.",
+              "answer": "YES",
+              "explanation": "Paragraph 7: a lecturer who uses effective methods 'may produce better long-term results while receiving worse reviews', and 'few lecturers can afford to ignore their reviews for long'."
+            },
+            {
+              "text": "Most educational apps are designed by people who know little about how memory works.",
+              "answer": "NOT GIVEN",
+              "explanation": "Paragraph 7 blames 'commercial logic' for apps that make every step feel rewarding, but says nothing about what their designers know about memory."
+            }
+          ]
+        },
+        {
+          "typeCode": "IELTS_READING_SENTENCE_ENDINGS",
+          "bank": [
+            { "id": "A", "text": "teaches learners to identify which method a problem requires." },
+            { "id": "B", "text": "is more likely to discourage the learner than to help." },
+            { "id": "C", "text": "is the most effective way to prepare for an examination." },
+            { "id": "D", "text": "often confuses a feeling of familiarity with real understanding." },
+            { "id": "E", "text": "produces learning that fades rapidly." },
+            { "id": "F", "text": "should only be attempted by advanced students." },
+            { "id": "G", "text": "tends to produce longer-lasting memories than rereading does." }
+          ],
+          "items": [
+            {
+              "text": "A student who rereads their notes several times",
+              "answer": "D",
+              "explanation": "Paragraph 2: when material feels familiar, 'that sense of familiarity is easily mistaken for understanding'."
+            },
+            {
+              "text": "Trying to write down everything you can remember about a topic",
+              "answer": "G",
+              "explanation": "Paragraph 3: a student who 'attempts to write down everything they remember will typically forget less over the following weeks than one who spends the same time rereading'."
+            },
+            {
+              "text": "Studying a topic in one long session",
+              "answer": "E",
+              "explanation": "Paragraph 4: material studied in 'a single long session is learnt quickly but forgotten quickly too'. C is tempting, but the writer says only that crammers 'see the results immediately', not that it is the most effective method."
+            },
+            {
+              "text": "Mixing different types of problem in one practice session",
+              "answer": "A",
+              "explanation": "Paragraph 5: mixing 'forces learners ... to decide which method a problem calls for in the first place'. Nothing limits it to advanced students (F)."
+            },
+            {
+              "text": "A task that is far beyond a learner's current level",
+              "answer": "B",
+              "explanation": "Paragraph 6: frustration of that kind 'is more likely to drive students away than to strengthen their memories'."
+            }
+          ]
+        },
+        {
+          "typeCode": "IELTS_READING_MCQ",
+          "items": [
+            {
+              "text": "Why does the writer mention training in a gym?",
+              "options": [
+                { "id": "A", "text": "to show that physical and mental exercise should be combined" },
+                { "id": "B", "text": "to suggest that students need more physical activity" },
+                { "id": "C", "text": "to explain why many people find studying tiring" },
+                { "id": "D", "text": "to illustrate the idea that improvement requires discomfort" }
+              ],
+              "answer": "D",
+              "explanation": "Paragraph 1: muscles 'grow stronger only when they are asked to do more than is comfortable', and the writer then applies 'the same logic to the mind'. The comparison is an analogy, not advice about exercise."
+            },
+            {
+              "text": "Which TWO study methods does the writer recommend?",
+              "choose": 2,
+              "options": [
+                { "id": "A", "text": "highlighting the most important points in a text" },
+                { "id": "B", "text": "testing yourself without looking at your notes" },
+                { "id": "C", "text": "completing all the problems of one type before moving on" },
+                { "id": "D", "text": "listening again to recorded lectures" },
+                { "id": "E", "text": "spreading study sessions over a period of time" }
+              ],
+              "answer": ["B", "E"],
+              "explanation": "B: paragraph 3 praises the student who 'closes the book and attempts to write down everything they remember'. E: paragraph 4 says study 'spread over several days or weeks produces much more durable memories'. A and D are criticised in paragraph 2; C describes blocked practice, criticised in paragraph 5."
+            },
+            {
+              "text": "What is the writer's main purpose in the passage?",
+              "options": [
+                { "id": "A", "text": "to describe how research into memory has developed" },
+                { "id": "B", "text": "to criticise the way examinations are designed" },
+                { "id": "C", "text": "to argue that effective learning often involves effort that feels unproductive" },
+                { "id": "D", "text": "to compare the study habits of school pupils and university students" }
+              ],
+              "answer": "C",
+              "explanation": "Paragraphs 1 and 8: the writer argues against the assumption that learning should be smooth and says 'we should stop treating ease as a sign of progress'. Research findings are used as evidence, not described historically (A), and the writer declines to discuss examinations (B)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "green-roofs",
+      "title": "Gardens overhead: how green roofs work",
+      "variant": "ACADEMIC",
+      "difficulty": "MEDIUM",
+      "tags": ["environment", "architecture", "cities"],
+      "labelled": true,
+      "isPremium": false,
+      "paragraphs": [
+        "Seen from above, most cities are a patchwork of hard, dark surfaces: asphalt, paving and, above all, roofs. In densely built districts, roofs can account for a large share of the total ground area, yet for most of their lives they do nothing except keep the weather out. Covering them with plants is not a new idea. Houses in rural Scandinavia were roofed with turf laid over birch bark for many centuries, an arrangement that kept out the rain and helped to hold in heat. The modern green roof, however, is an engineered system, developed largely in Germany from the 1970s onwards, and it is now spreading through cities in Europe, North America and East Asia.",
+        "Specialists distinguish between two main categories. Intensive green roofs are essentially gardens on top of buildings. They have deep soil, sometimes more than a metre, and can support lawns, shrubs and even small trees, but they are heavy, need regular watering and care, and can only be built on structures designed to carry the extra load. Extensive green roofs are far more common. Their growing layer is typically between five and fifteen centimetres deep, they are planted with tough, low-growing species, and they are not intended to be walked on except by maintenance staff. Because they are light, they can often be added to existing buildings without major strengthening.",
+        "An extensive roof may look like a simple carpet of plants, but beneath the surface it consists of a series of carefully ordered layers, each with its own function. The plants themselves are usually sedums, small succulents that store water in their fleshy leaves and can survive weeks of drought. They are rooted in the substrate, a lightweight growing medium made mostly of crushed brick, pumice or expanded clay. Designers deliberately keep the proportion of organic matter, such as compost, low, because organic material gradually decomposes, causing the layer to shrink and settle over time. Around the edges of the roof, the plants and substrate give way to a strip of gravel about half a metre wide, which runs alongside the parapet wall. This strip acts as a firebreak and lets inspectors reach the edge of the roof without trampling the vegetation.",
+        "Below the substrate lies a thin fleece made of synthetic fibres. Its job is to act as a filter, allowing water to pass downwards while stopping fine particles from being washed into the layer beneath. That layer is the drainage panel, a sheet of moulded plastic shaped rather like an egg box. Its upward-facing cups fill with water during rain and hold it in reserve, so that the plants can draw on it in dry weather, while any excess spills over and flows away towards the roof outlets. Underneath the drainage panel is a layer of felt, made from recycled textiles, which protects the lower layers from damage during installation. Next comes the root barrier, a tough plastic sheet that roots cannot penetrate, and finally the waterproof membrane, which seals the concrete or timber roof deck at the very bottom of the structure.",
+        "The most widely cited benefit of green roofs concerns rainwater. When rain falls on a conventional roof, almost all of it runs straight into the drains, and in heavy storms the sudden flow can overwhelm the sewers. A green roof absorbs part of the rainfall and releases the rest slowly. In a five-year study of experimental roofs on a university campus in northern England, researchers found that the roofs retained around two thirds of summer rainfall but less than a fifth in winter. The difference arises because in summer the substrate dries out between showers, whereas in winter it is often still saturated from the previous rain. Even when retention was low, however, the roofs delayed the peak of the runoff by several minutes, easing pressure on the drainage system.",
+        "Green roofs also influence temperature. On a hot day, a dark conventional roof can become far hotter than the surrounding air, heating the rooms below and the street around it. Plants and moist substrate stay much cooler, because water evaporating from them absorbs heat. In winter, by contrast, the insulating effect is modest, since wet substrate is a poor insulator. Green roofs can also support wildlife, including bees, beetles and spiders. Some ecologists favour a variation known as the brown roof, in which the substrate is made from crushed rubble taken from the building site and left to be colonised naturally. The aim is to recreate the habitat of abandoned industrial land, which in some cities supports rare insects that have few other places to live.",
+        "Despite their advantages, green roofs remain more expensive to install than conventional roofs, and their reputation for needing little maintenance can be misleading: they still need weeding, occasional fertiliser and regular checks on the outlets. A leak in the membrane is also harder to locate when it is hidden beneath several layers of material. Nevertheless, a number of cities in Europe and North America now require new buildings with flat roofs to include them, and others offer grants or tax reductions to owners who install them voluntarily. Supporters argue that, once all the public benefits are counted, the real question is not whether cities can afford green roofs, but whether they can afford to go without them."
+      ],
+      "tasks": [
+        {
+          "typeCode": "IELTS_READING_MATCHING_INFORMATION",
+          "allowReuse": true,
+          "items": [
+            {
+              "text": "a comparison of the depth of growing material in two types of roof",
+              "answer": "B",
+              "explanation": "Paragraph B: intensive roofs have soil 'sometimes more than a metre' deep, while the growing layer of extensive roofs is 'between five and fifteen centimetres deep'."
+            },
+            {
+              "text": "a mention of financial support for building owners",
+              "answer": "G",
+              "explanation": "Paragraph G: some cities 'offer grants or tax reductions to owners who install them voluntarily'."
+            },
+            {
+              "text": "a reason for keeping compost to a minimum in one of the layers",
+              "answer": "C",
+              "explanation": "Paragraph C: organic matter such as compost is kept low 'because organic material gradually decomposes, causing the layer to shrink and settle'."
+            },
+            {
+              "text": "a reference to a design intended to imitate former industrial sites",
+              "answer": "F",
+              "explanation": "Paragraph F: the brown roof aims 'to recreate the habitat of abandoned industrial land'."
+            },
+            {
+              "text": "a description of how rainwater is held in reserve beneath the growing layer",
+              "answer": "D",
+              "explanation": "Paragraph D: the cups of the drainage panel 'fill with water during rain and hold it in reserve, so that the plants can draw on it in dry weather'. The sedums in C store water in their own leaves, not beneath the growing layer."
+            },
+            {
+              "text": "an explanation of why a roof holds back less rain at one time of year",
+              "answer": "E",
+              "explanation": "Paragraph E: retention is lower in winter because the substrate 'is often still saturated from the previous rain'."
+            }
+          ]
+        },
+        {
+          "typeCode": "IELTS_READING_DIAGRAM_LABEL",
+          "maxWords": 1,
+          "allowNumber": false,
+          "figure": {
+            "title": "Layers of an extensive green roof",
+            "columns": 12,
+            "rows": 10,
+            "areas": [
+              { "x": 0, "y": 0, "w": 2, "h": 8, "label": "Parapet wall", "tone": "building" },
+              { "x": 2, "y": 0, "w": 2, "h": 3, "label": "{{1}}", "tone": "path" },
+              { "x": 4, "y": 0, "w": 8, "h": 2, "label": "Sedum plants", "tone": "green" },
+              { "x": 4, "y": 2, "w": 8, "h": 1, "label": "{{2}}", "tone": "plain" },
+              { "x": 2, "y": 3, "w": 10, "h": 1, "label": "{{3}}", "tone": "room" },
+              { "x": 2, "y": 4, "w": 10, "h": 1, "label": "Drainage panel (water-holding cups)", "tone": "water" },
+              { "x": 2, "y": 5, "w": 10, "h": 1, "label": "{{4}}", "tone": "room" },
+              { "x": 2, "y": 6, "w": 10, "h": 1, "label": "Root barrier", "tone": "plain" },
+              { "x": 2, "y": 7, "w": 10, "h": 1, "label": "{{5}}", "tone": "plain" },
+              { "x": 0, "y": 8, "w": 12, "h": 1, "label": "Roof deck (concrete or timber)", "tone": "building" }
+            ],
+            "captions": [{ "x": 6, "y": 9.6, "text": "Cross-section, not to scale" }],
+            "compass": false
+          },
+          "items": [
+            {
+              "answer": "gravel",
+              "explanation": "Paragraph C: at the edges, 'the plants and substrate give way to a strip of gravel about half a metre wide, which runs alongside the parapet wall'."
+            },
+            {
+              "answer": "substrate",
+              "explanation": "Paragraph C: the sedums 'are rooted in the substrate, a lightweight growing medium'."
+            },
+            {
+              "answer": "fleece",
+              "explanation": "Paragraph D: 'Below the substrate lies a thin fleece made of synthetic fibres', which sits above the drainage panel."
+            },
+            {
+              "answer": "felt",
+              "explanation": "Paragraph D: 'Underneath the drainage panel is a layer of felt'. Do not confuse it with the fleece, which lies above the panel."
+            },
+            {
+              "answer": "membrane",
+              "explanation": "Paragraph D: below the root barrier comes 'finally the waterproof membrane, which seals the concrete or timber roof deck'."
+            }
+          ]
+        },
+        {
+          "typeCode": "IELTS_READING_TFNG",
+          "items": [
+            {
+              "text": "Roofs covered with plants were in use centuries before the modern green roof was developed.",
+              "answer": "TRUE",
+              "explanation": "Paragraph A: Scandinavian houses 'were roofed with turf ... for many centuries', while the modern green roof dates 'from the 1970s onwards'."
+            },
+            {
+              "text": "Extensive green roofs are designed to be used as gardens by the occupants of a building.",
+              "answer": "FALSE",
+              "explanation": "Paragraph B: extensive roofs 'are not intended to be walked on except by maintenance staff'. It is intensive roofs that are 'essentially gardens'."
+            },
+            {
+              "text": "The drainage panels used in green roofs are usually made from recycled materials.",
+              "answer": "NOT GIVEN",
+              "explanation": "Paragraph D says only that the panel is 'moulded plastic'. It is the felt layer that is 'made from recycled textiles'; nothing is said about the panel's source material."
+            },
+            {
+              "text": "In winter, the roofs in the study still delayed the moment when the heaviest flow of water reached the drains.",
+              "answer": "TRUE",
+              "explanation": "Paragraph E: retention was low in winter, but 'Even when retention was low, however, the roofs delayed the peak of the runoff by several minutes'."
+            },
+            {
+              "text": "Green roofs keep buildings significantly warmer in cold weather.",
+              "answer": "FALSE",
+              "explanation": "Paragraph F: 'In winter, by contrast, the insulating effect is modest, since wet substrate is a poor insulator.'"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "economics-of-waiting",
+      "title": "The price of patience: what queues reveal",
+      "variant": "ACADEMIC",
+      "difficulty": "HARD",
+      "tags": ["economics", "business", "psychology"],
+      "labelled": true,
+      "isPremium": true,
+      "paragraphs": [
+        "It is often claimed that the average person in a wealthy country spends somewhere between six months and two years of their life waiting in line. Figures of this kind circulate widely, but their origins are almost impossible to trace, and they should be treated with considerable caution. What is beyond dispute is that queues are more than an irritation. They are a way of distributing something scarce, whether a table in a popular restaurant or an appointment with a doctor, according to who is willing to give up time rather than who is willing to pay money. Seen in this light, the humble queue is as much an economic institution as a market, and it raises many of the same questions about efficiency and fairness.",
+        "The scientific study of queues began not in shops but in the telephone exchanges of Copenhagen. In the early twentieth century, the Danish mathematician Agner Krarup Erlang set out to calculate how many operators and lines an exchange needed in order to keep callers from waiting too long. His work, and the field of queueing theory that grew from it, produced a result that many managers still find counter-intuitive. Waiting times do not rise steadily as a system gets busier; they rise slowly at first and then extremely sharply as the system approaches its full capacity. A checkout operating at 95 per cent of capacity will generate queues many times longer than one operating at 75 per cent. Organisations that pride themselves on keeping every employee constantly occupied are, in my view, almost guaranteeing that their customers will wait.",
+        "Queueing theory also shows that a single line feeding several service points is more efficient than a separate line for each. With one line, no server stands idle while customers wait elsewhere, and no customer is delayed because they happened to choose a line behind someone with a complicated transaction. Customers also judge the single line to be fairer, since people are served strictly in order of arrival. Why, then, do so many supermarkets persist with separate lines? One reason is space: a single winding queue requires more floor space and is awkward to fit around displays of goods. Another is appearance. A single line of thirty people looks far more discouraging than five lines of six, even though it moves faster, and some retailers fear that customers will turn away at the sight of it.",
+        "Much of the discomfort of waiting is psychological rather than a matter of minutes. Time spent with nothing to do feels longer than occupied time; a wait of unknown length feels longer than one whose end is in sight; and a delay that nobody explains is more irritating than one that is accounted for. Businesses have long exploited these effects. According to a popular story, which may well be exaggerated, the owners of an office building received so many complaints about slow lifts that they installed mirrors beside them, and the complaints stopped because people were occupied looking at themselves. Whether or not this is literally true, the principle behind it is sound, and it explains the spread of countdown clocks at pedestrian crossings and of estimated waiting times on telephone helplines.",
+        "A more controversial development is the open sale of places in the line. Theme parks sell passes that allow visitors to bypass the main queue for rides, airports offer paid fast-track lanes through security, and in some cities people can hire professional queuers to hold their place for tickets or official appointments. Many economists defend such arrangements, arguing that they allow those who value their time most highly to pay those who value it less, leaving both better off. Critics reply that the queue embodies a principle of equality, in which everyone's time counts the same regardless of wealth, and that selling places undermines it. My own position lies between the two. Where the queue is for a ride or a concert, I see no harm in letting people pay to skip it. Where it is for medical treatment or a public service to which everyone is equally entitled, allowing money to buy a better place seems to me plainly wrong.",
+        "Technology is transforming queues in ways that are less visible but no less significant. Restaurants send a text message when a table is ready, theme parks issue virtual return times, and many public services now operate entirely through online booking. Such systems free people from physically standing in line, but they can create new forms of disadvantage. Those without smartphones, reliable internet access or the confidence to use them may find themselves effectively pushed to the back. Virtual queues are also invisible: a person waiting for a call-back or a hospital appointment usually has no idea how many others are ahead of them, which removes the one consolation of a physical queue.",
+        "If there is a single lesson in all this, it is that the success of a queue should not be judged by speed alone. People will tolerate surprisingly long waits if they believe the system is fair, and will resent short ones if they suspect that others are being given an advantage. Organisations that design queues, whether in supermarkets, hospitals or online, would do better to focus on fairness and transparency than on shaving a few seconds from the average wait."
+      ],
+      "tasks": [
+        {
+          "typeCode": "IELTS_READING_MATCHING_HEADINGS",
+          "bank": [
+            { "id": "i", "text": "Hidden queues and new forms of exclusion" },
+            { "id": "ii", "text": "How shoppers decide which line to join" },
+            { "id": "iii", "text": "Why busier systems slow down disproportionately" },
+            { "id": "iv", "text": "A disputed market in waiting time" },
+            { "id": "v", "text": "The true cost of early telephone services" },
+            { "id": "vi", "text": "Fairness as the real measure of success" },
+            { "id": "vii", "text": "Balancing efficiency against appearances" },
+            { "id": "viii", "text": "Measuring how long people really spend in queues" },
+            { "id": "ix", "text": "Altering the experience of waiting rather than its length" }
+          ],
+          "items": [
+            {
+              "text": "Paragraph B",
+              "answer": "iii",
+              "explanation": "B: waiting times 'rise slowly at first and then extremely sharply as the system approaches its full capacity'. The telephone exchanges are only the setting of Erlang's research; prices are never discussed, so v is wrong."
+            },
+            {
+              "text": "Paragraph C",
+              "answer": "vii",
+              "explanation": "C: a single line is 'more efficient', but some retailers avoid it because it 'looks far more discouraging'. Choosing between lines is mentioned only in passing, so ii is a distractor."
+            },
+            {
+              "text": "Paragraph D",
+              "answer": "ix",
+              "explanation": "D: 'Much of the discomfort of waiting is psychological rather than a matter of minutes', illustrated by the mirrors and countdown clocks, which change how the wait feels, not how long it is."
+            },
+            {
+              "text": "Paragraph E",
+              "answer": "iv",
+              "explanation": "E discusses 'the open sale of places in the line', which economists defend and critics oppose: a market that is disputed."
+            },
+            {
+              "text": "Paragraph F",
+              "answer": "i",
+              "explanation": "F: virtual queues 'can create new forms of disadvantage' for people without smartphones, and they are 'invisible'."
+            },
+            {
+              "text": "Paragraph G",
+              "answer": "vi",
+              "explanation": "G: 'the success of a queue should not be judged by speed alone'; organisations should 'focus on fairness and transparency'."
+            }
+          ]
+        },
+        {
+          "typeCode": "IELTS_READING_YNNG",
+          "items": [
+            {
+              "text": "Claims about the total time people spend queuing during their lives are generally trustworthy.",
+              "answer": "NO",
+              "explanation": "Paragraph A: the writer says such figures 'should be treated with considerable caution' because their origins are 'almost impossible to trace'."
+            },
+            {
+              "text": "Organisations that try to keep all their staff fully occupied are likely to make customers wait.",
+              "answer": "YES",
+              "explanation": "Paragraph B: such organisations 'are, in my view, almost guaranteeing that their customers will wait'."
+            },
+            {
+              "text": "Supermarkets that introduce a single queue usually lose customers as a result.",
+              "answer": "NOT GIVEN",
+              "explanation": "Paragraph C says only that 'some retailers fear' customers will turn away. The writer does not say whether this actually happens."
+            },
+            {
+              "text": "There is nothing wrong with allowing people to pay to avoid queues for entertainment.",
+              "answer": "YES",
+              "explanation": "Paragraph E: 'Where the queue is for a ride or a concert, I see no harm in letting people pay to skip it.'"
+            },
+            {
+              "text": "Patients should be allowed to pay for an earlier place in a queue for medical treatment.",
+              "answer": "NO",
+              "explanation": "Paragraph E: where a queue is 'for medical treatment', allowing money to buy a better place 'seems to me plainly wrong'."
+            }
+          ]
+        },
+        {
+          "typeCode": "IELTS_READING_COMPLETION",
+          "maxWords": 2,
+          "allowNumber": false,
+          "items": [
+            {
+              "text": "Queueing theory originated in research into the operation of ___ in Copenhagen.",
+              "answer": ["telephone exchanges", "exchanges"],
+              "explanation": "Paragraph B: 'The scientific study of queues began not in shops but in the telephone exchanges of Copenhagen.'"
+            },
+            {
+              "text": "One practical drawback of a single queue is that it takes up more ___ than separate lines.",
+              "answer": ["floor space", "space"],
+              "explanation": "Paragraph C: 'a single winding queue requires more floor space and is awkward to fit around displays of goods'."
+            },
+            {
+              "text": "The idea behind the story about the lifts also explains why ___ have been introduced at pedestrian crossings.",
+              "answer": "countdown clocks",
+              "explanation": "Paragraph D: the principle 'explains the spread of countdown clocks at pedestrian crossings'."
+            },
+            {
+              "text": "People who do not own ___ may be put at a disadvantage by virtual queuing systems.",
+              "answer": "smartphones",
+              "explanation": "Paragraph F: 'Those without smartphones, reliable internet access or the confidence to use them may find themselves effectively pushed to the back.'"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "history-of-blue",
+      "title": "Beyond the sea: the long search for the perfect blue",
+      "variant": "ACADEMIC",
+      "difficulty": "HARD",
+      "tags": ["art", "history", "chemistry"],
+      "labelled": false,
+      "isPremium": true,
+      "paragraphs": [
+        "For much of human history, blue was the most difficult of all colours for artists to obtain. Reds, yellows and browns could be made from coloured earths found almost everywhere, and black could be produced simply by burning wood or bone. Blue, however, is rare among minerals that can be ground into a stable pigment, and the few natural sources that existed were remote, difficult to process or both. The story of how craftsmen and chemists overcame this scarcity is in many ways a history of chemistry itself, and it shows how deeply the availability of a material can shape what artists choose to depict.",
+        "The first solution was found in ancient Egypt, at least 4,500 years ago. Egyptian craftsmen discovered that heating sand, a copper compound such as malachite and limestone, together with a little natural salt that helped the ingredients to fuse, produced a brilliant blue crystalline material. Ground into a powder, this Egyptian blue is regarded as the oldest known synthetic pigment, and it was used to decorate tombs, statues and wall paintings throughout the Mediterranean world. Remarkably, the knowledge of how to make it appears to have been lost after the end of the Roman period, and its composition was not understood again until chemists analysed it in the nineteenth century. More recently, researchers have found that Egyptian blue gives off infrared light when illuminated, a glow invisible to the human eye but easily recorded with a modified camera. This has allowed museum scientists to detect tiny traces of the pigment on sculptures that appear to have lost all their colour.",
+        "In medieval Europe, the finest blue came from much further away. Ultramarine, whose name means beyond the sea, was made from lapis lazuli, a semi-precious stone mined for thousands of years in the mountains of what is now Afghanistan. Turning the stone into pigment was laborious. Simply crushing it produced a dull, greyish powder, because the blue mineral is mixed with other substances in the rock. Instead, the ground stone was kneaded into a dough with wax, resin and oil, and then worked by hand in a weak alkaline solution, which drew the blue particles out and left the impurities behind. The best grade of pigment was extremely expensive, and painters generally reserved it for the most important figures in a picture, above all the robes of the Virgin Mary. Surviving contracts between patrons and painters sometimes specify the quality of ultramarine to be used, and even its price per ounce, to ensure that the artist did not quietly substitute azurite, a copper mineral whose blue was cheaper and less intense.",
+        "The first modern synthetic blue was discovered by accident. In Berlin, early in the eighteenth century, a colour-maker attempting to produce a red pigment used a batch of potash that, unknown to him, had been contaminated with animal blood. Instead of red, the mixture turned a deep blue. The new pigment, which became known as Prussian blue, was cheap to make, intense and easy to use, and within a few decades it was being sold across Europe. Its influence reached far beyond European painting. When it arrived in Japan in large quantities in the nineteenth century, printmakers adopted it eagerly, since it gave them a strong blue that did not fade as quickly as the plant-based colours they had used before. Later, Prussian blue formed the basis of a cheap photographic process for copying engineering and architectural drawings, which produced white lines on a blue background and is the reason such copies came to be called blueprints.",
+        "Ultramarine remained costly until chemists could reproduce it. Analysis in the early nineteenth century revealed that the blue mineral in lapis lazuli was composed of common elements, including sodium, aluminium, silicon and sulphur, and this opened the possibility that it might be manufactured. In 1824 a French industrial society offered a prize of 6,000 francs to anyone who could devise a commercial method of making artificial ultramarine at low cost. The prize was awarded in 1828 to the chemist Jean-Baptiste Guimet, although a German professor claimed, with some justification, to have achieved the same result independently. Factory production soon followed, using china clay, soda, sulphur and charcoal, and the price of ultramarine fell to a tiny fraction of its former level.",
+        "Not every artist welcomed the change. Some painters continued to pay for the natural pigment, complaining that the factory product was too uniform and lacked the depth of colour that came from the irregular particles of ground stone. Others embraced the new blue, and its low price allowed it to be used on a scale that would once have been unthinkable: in house paints, printed wallpaper and even laundry products designed to make white fabrics look brighter. Yet the search has not ended. In 2009, chemists in the United States who were investigating materials for electronics produced a vivid new blue compound by chance, reportedly the first new inorganic blue pigment to be discovered in around two hundred years. As with Prussian blue three centuries earlier, an unexpected result had turned out to be the most valuable outcome of the experiment."
+      ],
+      "tasks": [
+        {
+          "typeCode": "IELTS_READING_MATCHING_FEATURES",
+          "instructions": "Look at the following statements and the list of pigments below.\nMatch each statement with the correct pigment, A–D.\nYou may use any letter more than once.",
+          "bankTitle": "List of pigments",
+          "allowReuse": true,
+          "bank": [
+            { "id": "A", "text": "Egyptian blue" },
+            { "id": "B", "text": "natural ultramarine" },
+            { "id": "C", "text": "Prussian blue" },
+            { "id": "D", "text": "synthetic ultramarine" }
+          ],
+          "items": [
+            {
+              "text": "Written agreements were sometimes used to stop painters from replacing it with something cheaper.",
+              "answer": "B",
+              "explanation": "Paragraph 3: contracts 'specify the quality of ultramarine to be used, and even its price per ounce' so that the artist 'did not quietly substitute azurite'."
+            },
+            {
+              "text": "Its development was encouraged by the offer of a reward.",
+              "answer": "D",
+              "explanation": "Paragraph 5: in 1824 'a French industrial society offered a prize of 6,000 francs' for a cheap method of making artificial ultramarine."
+            },
+            {
+              "text": "It can be detected by means of light that people are unable to see.",
+              "answer": "A",
+              "explanation": "Paragraph 2: Egyptian blue 'gives off infrared light', which is 'invisible to the human eye', allowing scientists 'to detect tiny traces of the pigment'."
+            },
+            {
+              "text": "It was discovered by someone who was trying to make a different colour.",
+              "answer": "C",
+              "explanation": "Paragraph 4: a colour-maker 'attempting to produce a red pigment' accidentally made Prussian blue. The 2009 discovery in paragraph 6 was also accidental, but it is not one of the options."
+            },
+            {
+              "text": "Knowledge of how to make it was lost for many centuries.",
+              "answer": "A",
+              "explanation": "Paragraph 2: 'the knowledge of how to make it appears to have been lost after the end of the Roman period' and was not understood again until the nineteenth century."
+            }
+          ]
+        },
+        {
+          "typeCode": "IELTS_READING_SENTENCE_ENDINGS",
+          "bank": [
+            { "id": "A", "text": "gave local artists a blue that kept its colour better than the materials they had used before." },
+            { "id": "B", "text": "resulted in a pigment of disappointing colour." },
+            { "id": "C", "text": "seemed to them too even in colour and lacking in depth." },
+            { "id": "D", "text": "raised the possibility of producing the pigment in a factory." },
+            { "id": "E", "text": "was quickly approved by the leading academies of art." },
+            { "id": "F", "text": "caused a sharp rise in the price of the natural stone." }
+          ],
+          "items": [
+            {
+              "text": "Crushing lapis lazuli without any further treatment",
+              "answer": "B",
+              "explanation": "Paragraph 3: 'Simply crushing it produced a dull, greyish powder, because the blue mineral is mixed with other substances in the rock.'"
+            },
+            {
+              "text": "The arrival of Prussian blue in Japan",
+              "answer": "A",
+              "explanation": "Paragraph 4: Japanese printmakers adopted it 'since it gave them a strong blue that did not fade as quickly as the plant-based colours they had used before'."
+            },
+            {
+              "text": "The finding that the blue mineral in lapis lazuli consisted of common elements",
+              "answer": "D",
+              "explanation": "Paragraph 5: this discovery 'opened the possibility that it might be manufactured'. F is wrong: the price of ultramarine later fell, and no rise in the price of the stone is mentioned."
+            },
+            {
+              "text": "Some painters kept buying natural ultramarine because the synthetic version",
+              "answer": "C",
+              "explanation": "Paragraph 6: they complained 'that the factory product was too uniform and lacked the depth of colour' of ground stone. B is tempting, but the dull grey powder in paragraph 3 refers to crushed lapis lazuli, not the synthetic pigment."
+            }
+          ]
+        },
+        {
+          "typeCode": "IELTS_READING_COMPLETION",
+          "instructions": "Complete the table below.\nChoose ONE WORD AND/OR A NUMBER from the passage for each answer.",
+          "maxWords": 1,
+          "allowNumber": true,
+          "templateTitle": "Four historic blue pigments",
+          "template": "| Pigment | How it was made or obtained | Period | Notable point |\n| Egyptian blue | by heating sand, a copper compound and {{1}} | at least 4,500 years ago | oldest known synthetic pigment |\n| Natural ultramarine | from lapis lazuli mined in {{2}} | medieval Europe | usually kept for the most important {{3}} in a painting |\n| Prussian blue | made in a colour-maker's workshop in Berlin | early eighteenth century | used to copy technical drawings, known as {{4}} |\n| Synthetic ultramarine | factory process using china clay, soda, sulphur and charcoal | prize awarded in {{5}} | price fell to a fraction of its former level |",
+          "items": [
+            {
+              "answer": "limestone",
+              "explanation": "Paragraph 2: Egyptian craftsmen heated 'sand, a copper compound such as malachite and limestone'."
+            },
+            {
+              "answer": "Afghanistan",
+              "explanation": "Paragraph 3: lapis lazuli was 'mined for thousands of years in the mountains of what is now Afghanistan'."
+            },
+            {
+              "answer": "figures",
+              "explanation": "Paragraph 3: painters 'reserved it for the most important figures in a picture'."
+            },
+            {
+              "answer": "blueprints",
+              "explanation": "Paragraph 4: the copying process for engineering and architectural drawings 'is the reason such copies came to be called blueprints'."
+            },
+            {
+              "answer": "1828",
+              "explanation": "Paragraph 5: 'The prize was awarded in 1828'. The prize was offered in 1824, but the table asks when it was awarded."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

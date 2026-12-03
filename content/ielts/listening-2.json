@@ -1,0 +1,382 @@
+{
+  "kind": "listening",
+  "recordings": [
+    {
+      "id": "repair-cafe-research",
+      "title": "Researching a community repair café",
+      "part": 3,
+      "difficulty": "MEDIUM",
+      "tags": ["sociology", "sustainability"],
+      "intro": "You will hear two students, Leah and Tom, discussing their research project on a community repair café with their tutor, Dr Whitfield.",
+      "speakers": [
+        { "name": "Dr Whitfield", "voice": 2 },
+        { "name": "Leah", "voice": 1 },
+        { "name": "Tom", "voice": 0 }
+      ],
+      "turns": [
+        { "speaker": "Dr Whitfield", "text": "Come in, Leah, Tom, have a seat. I've read your outline for the repair café project, and it's looking promising. Before we get into the detail, though, remind me why you settled on the café in Millbrook." },
+        { "speaker": "Leah", "text": "Well, originally we wanted to compare two, the one in Millbrook and the one by the railway station. But the station café only opens every other month, so we'd have had about three sessions to observe before the deadline. Millbrook runs every Saturday morning." },
+        { "speaker": "Tom", "text": "People assume we chose it because it's just round the corner from campus, but honestly, that didn't come into it. And Janet, the organiser, has been really welcoming, though to be fair, the organiser at the station was just as keen to have us." },
+        { "speaker": "Dr Whitfield", "text": "Fair enough. Now, your research question. At the moment it reads: does the repair café reduce household waste in Millbrook?" },
+        { "speaker": "Tom", "text": "We know it's a bit ambitious." },
+        { "speaker": "Dr Whitfield", "text": "It's not that it's been done before. As far as I know, nobody in this department has looked at repair cafés at all. And you don't need a second café to compare it with, either. My concern is that you simply can't measure waste that never reaches the bin. I'd turn the question round and ask what actually brings people through the door. What are they hoping to get out of it?" },
+        { "speaker": "Leah", "text": "So, motivation rather than outcomes. Yes, that sounds far more manageable." },
+        { "speaker": "Dr Whitfield", "text": "Good. And you're planning to observe the sessions themselves. Any worries about that?" },
+        { "speaker": "Tom", "text": "I thought the visitors might behave differently if they knew they were being watched, but Janet says they're used to it. A local reporter was in there only last month." },
+        { "speaker": "Leah", "text": "For me it isn't the visitors, and it isn't the noise either, because Tom's borrowed a decent microphone from the media department. It's the volunteers. Some of them are retired engineers who are very proud of what they do, and I don't want them to think we're there to mark their work." },
+        { "speaker": "Dr Whitfield", "text": "That's a sensible thing to raise. Make it clear at the start that you're interested in the conversations, not in the quality of the repairs. So, what's next on your timetable? Have you sent off the ethics form?" },
+        { "speaker": "Leah", "text": "We submitted it last Thursday, so that's done." },
+        { "speaker": "Dr Whitfield", "text": "Then before anything else, try the questionnaire out on five or six people. You'll be amazed how many questions turn out to be confusing. The background reading can wait. You've already done a fair amount." },
+        { "speaker": "Tom", "text": "Actually, we've cut the questionnaire down quite a lot. I originally wanted to ask how much people would be prepared to pay for a repair, but Leah pointed out that the service is free, so any answer would be pure guesswork." },
+        { "speaker": "Leah", "text": "And we dropped the question about how far people had travelled. We'd have needed their postcodes, and that felt a bit intrusive." },
+        { "speaker": "Dr Whitfield", "text": "So what have you kept?" },
+        { "speaker": "Leah", "text": "We still ask whether they'd tried to fix the item themselves before bringing it in. That's actually quite revealing about motivation." },
+        { "speaker": "Tom", "text": "And we ask how they first heard about the café, whether from friends, posters or online. There's no point asking what they've brought, because that's all recorded anyway." },
+        { "speaker": "Dr Whitfield", "text": "Which brings us to your other sources of data. The logbook first." },
+        { "speaker": "Tom", "text": "Right. Every item that comes in gets an entry: what it is, what's wrong with it and whether it was fixed. Janet's kept it for three years." },
+        { "speaker": "Leah", "text": "We assumed at first it would just be useful background, but it's so detailed that it's going to be the core of the whole project. Everything else will really be there to support it. We haven't started analysing it yet, though." },
+        { "speaker": "Dr Whitfield", "text": "And the interviews with the volunteers?" },
+        { "speaker": "Leah", "text": "They've all agreed to take part, so there's no problem there. The difficulty is that I've got lab sessions on Saturday mornings this term." },
+        { "speaker": "Tom", "text": "So I'll be conducting all of the interviews on my own." },
+        { "speaker": "Dr Whitfield", "text": "What about the café's social media page? You mentioned the comments." },
+        { "speaker": "Tom", "text": "We were quite excited about those at first. There are hundreds of them." },
+        { "speaker": "Leah", "text": "But when we looked closely, a lot are from people who've never actually been, and quite a few are posted by the volunteers themselves. So if we relied on them, we'd get a rather distorted view of what visitors really think." },
+        { "speaker": "Dr Whitfield", "text": "I agree. Treat them with great caution. And the council's recycling figures?" },
+        { "speaker": "Tom", "text": "I'd hoped to use those to track changes in waste over time, maybe at the end, if we had a few spare weeks." },
+        { "speaker": "Dr Whitfield", "text": "They cover the whole district, so they won't tell you anything about the café itself." },
+        { "speaker": "Leah", "text": "No, we accept that. They'll go in the introduction, just to set the scene, and that's all." },
+        { "speaker": "Dr Whitfield", "text": "Finally, the photographs." },
+        { "speaker": "Leah", "text": "Janet suggested we photograph people holding the things they'd had mended. They'd be great for our presentation. But because faces would be visible, every person in the picture would have to sign a consent form before we could use any of them." },
+        { "speaker": "Tom", "text": "Which is fine. We've already drafted the form." },
+        { "speaker": "Dr Whitfield", "text": "Good. Email me the revised research question by Friday, and we'll meet again in a fortnight." }
+      ],
+      "tasks": [
+        {
+          "typeCode": "IELTS_LISTENING_MCQ",
+          "items": [
+            {
+              "text": "Why did the students choose the repair café in Millbrook?",
+              "options": [
+                { "id": "A", "text": "It is the nearest one to the university." },
+                { "id": "B", "text": "It holds sessions more frequently." },
+                { "id": "C", "text": "Its organiser was keener to help them." }
+              ],
+              "answer": "B",
+              "explanation": "Leah: 'the station café only opens every other month, so we'd have had about three sessions ... Millbrook runs every Saturday morning'. Tom rejects A ('that didn't come into it') and C ('the organiser at the station was just as keen to have us')."
+            },
+            {
+              "text": "What does the tutor suggest about the students' research question?",
+              "options": [
+                { "id": "A", "text": "It should focus on why people visit the café." },
+                { "id": "B", "text": "It needs a comparison with a second café." },
+                { "id": "C", "text": "It repeats work done by earlier students." }
+              ],
+              "answer": "A",
+              "explanation": "Dr Whitfield: 'I'd turn the question round and ask what actually brings people through the door.' He rules out C ('nobody in this department has looked at repair cafés at all') and B ('you don't need a second café to compare it with')."
+            },
+            {
+              "text": "What is Leah's main concern about observing the sessions?",
+              "options": [
+                { "id": "A", "text": "Visitors may behave differently." },
+                { "id": "B", "text": "Background noise may affect the recordings." },
+                { "id": "C", "text": "Volunteers may feel their work is being judged." }
+              ],
+              "answer": "C",
+              "explanation": "Leah: 'it isn't the visitors, and it isn't the noise either ... It's the volunteers ... I don't want them to think we're there to mark their work.' The worry about visitors (A) is Tom's, not Leah's."
+            },
+            {
+              "text": "What does the tutor advise the students to do next?",
+              "options": [
+                { "id": "A", "text": "test the questionnaire on a small group" },
+                { "id": "B", "text": "apply for ethics approval" },
+                { "id": "C", "text": "do more background reading" }
+              ],
+              "answer": "A",
+              "explanation": "Dr Whitfield: 'before anything else, try the questionnaire out on five or six people.' The ethics form has already been submitted (B), and 'The background reading can wait' (C)."
+            },
+            {
+              "text": "Which TWO things will the questionnaire ask visitors about?",
+              "options": [
+                { "id": "A", "text": "the amount they would pay for a repair" },
+                { "id": "B", "text": "the distance they have travelled" },
+                { "id": "C", "text": "earlier attempts to repair the item" },
+                { "id": "D", "text": "the type of item they have brought" },
+                { "id": "E", "text": "how they found out about the café" }
+              ],
+              "choose": 2,
+              "answer": ["C", "E"],
+              "explanation": "Leah: 'We still ask whether they'd tried to fix the item themselves before bringing it in.' Tom: 'we ask how they first heard about the café'. The payment question (A) and the distance question (B) were dropped, and there is 'no point asking what they've brought' (D)."
+            }
+          ]
+        },
+        {
+          "typeCode": "IELTS_LISTENING_MATCHING",
+          "instructions": "What comment do the speakers make about each of the following sources of data? Choose the correct letter, A–G, for each source. There are more comments than sources, so you will not use them all.",
+          "bankTitle": "Comments",
+          "bank": [
+            { "id": "A", "text": "will provide the main body of data" },
+            { "id": "B", "text": "will be used only as background" },
+            { "id": "C", "text": "cannot be used without written consent" },
+            { "id": "D", "text": "may give a misleading impression" },
+            { "id": "E", "text": "will be carried out by one student alone" },
+            { "id": "F", "text": "will be used only if time allows" },
+            { "id": "G", "text": "has already been partly analysed" }
+          ],
+          "items": [
+            {
+              "text": "the café's repair logbook",
+              "answer": "A",
+              "explanation": "Leah: 'it's going to be the core of the whole project. Everything else will really be there to support it.' She first thought it would be background (B), and 'We haven't started analysing it yet' rules out G."
+            },
+            {
+              "text": "interviews with volunteers",
+              "answer": "E",
+              "explanation": "Leah has lab sessions on Saturday mornings, so Tom says: 'I'll be conducting all of the interviews on my own.' Consent (C) is not an issue: 'They've all agreed to take part'."
+            },
+            {
+              "text": "comments on social media",
+              "answer": "D",
+              "explanation": "Leah: many comments are from people who have never been or from the volunteers themselves, so 'we'd get a rather distorted view of what visitors really think.'"
+            },
+            {
+              "text": "council recycling figures",
+              "answer": "B",
+              "explanation": "Leah: 'They'll go in the introduction, just to set the scene, and that's all.' Tom's idea of using them 'if we had a few spare weeks' (F) is rejected by the tutor."
+            },
+            {
+              "text": "photographs of visitors",
+              "answer": "C",
+              "explanation": "Leah: 'every person in the picture would have to sign a consent form before we could use any of them.'"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "music-memory-study",
+      "title": "Reviewing a memory experiment",
+      "part": 3,
+      "difficulty": "MEDIUM",
+      "tags": ["psychology", "research-methods"],
+      "intro": "You will hear two psychology students, Nadia and Ollie, discussing an experiment they carried out for their research methods course.",
+      "speakers": [
+        { "name": "Nadia", "voice": 1 },
+        { "name": "Ollie", "voice": 0 }
+      ],
+      "turns": [
+        { "speaker": "Nadia", "text": "Hi, Ollie. Have you got a few minutes to go through the experiment before we start writing it up?" },
+        { "speaker": "Ollie", "text": "Sure. I've got all the score sheets here. Twenty-four participants altogether, eight in each condition, which isn't bad, considering how slowly things got going." },
+        { "speaker": "Nadia", "text": "I know. When the notice on the student union website still hadn't been approved after three weeks, I thought we'd never get anyone." },
+        { "speaker": "Ollie", "text": "And then the library told us we weren't allowed to approach people in the study areas, which I suppose is fair enough. In the end, nearly all of them came from knocking on doors in our own hall of residence." },
+        { "speaker": "Nadia", "text": "They did. Although that raises a point for the write-up. Most of the participants knew each other, so they could have chatted about the word lists." },
+        { "speaker": "Ollie", "text": "We did ask everyone not to discuss it, and the lists were different for each condition anyway. I'm not too worried about that. What bothers me is that the lists were too easy. Some people scored eighteen out of twenty." },
+        { "speaker": "Nadia", "text": "A handful did, but the average was only eleven, so the scores weren't all bunched at the top. No, I think the real weakness is when we ran the sessions. Some people did the test at nine in the morning and others at ten at night, and you can't tell me tiredness had no effect." },
+        { "speaker": "Ollie", "text": "Hmm, that's true. We should have fixed a time slot. OK, that goes in the limitations section." },
+        { "speaker": "Nadia", "text": "Now, the results. I've worked out the averages for the three conditions. Lyrics produced the lowest scores, by quite a margin." },
+        { "speaker": "Ollie", "text": "Well, that's exactly what we predicted. The words in the song compete with the words you're trying to learn." },
+        { "speaker": "Nadia", "text": "Right. But what I didn't expect is that the instrumental group did no better than the group who worked in silence. The averages are almost identical." },
+        { "speaker": "Ollie", "text": "Really? I was sure the piano music would give people a boost. So much for my theory. Did you check whether there was any difference between men and women?" },
+        { "speaker": "Nadia", "text": "We never recorded that, remember? We decided it wasn't relevant." },
+        { "speaker": "Ollie", "text": "Oh, yes. What about the woman who left halfway through? I'd still like to include her results for the lists she did finish. It seems a shame to waste them." },
+        { "speaker": "Nadia", "text": "But if we include half a set of scores, it'll distort the averages for those conditions. And we can't ask her to come back and do it again, because she's already seen some of the words." },
+        { "speaker": "Ollie", "text": "So we just leave her out completely?" },
+        { "speaker": "Nadia", "text": "Yes, and say so in the report, with the reason. That's the honest approach." },
+        { "speaker": "Ollie", "text": "Fair enough. Then there's the discussion section. You wanted to give students advice about revising with music, didn't you?" },
+        { "speaker": "Nadia", "text": "I did, but with only twenty-four people, I don't think we can tell anyone how to study." },
+        { "speaker": "Ollie", "text": "No. And we've already compared our findings with the published research in the introduction, so we only need a short paragraph on that. I think most of the discussion should be about how the experiment could be done better next time: the timing, the sample, all of that." },
+        { "speaker": "Nadia", "text": "Agreed. That's what the marking criteria seem to reward, anyway. Right, the poster session. Do you know where it's being held? Someone told me the library foyer." },
+        { "speaker": "Ollie", "text": "That was the original plan, but so many groups signed up that they've moved it to the sports hall." },
+        { "speaker": "Nadia", "text": "Plenty of room, then. And it's on a Wednesday afternoon, when most first-years have no lectures, so we should get a decent crowd. Now, how should we show the results? I was thinking of a pie chart for each condition." },
+        { "speaker": "Ollie", "text": "Pie charts show proportions, though, and we're comparing average scores. A bar chart would make the comparison much clearer, with one bar for each condition." },
+        { "speaker": "Nadia", "text": "Yes, OK, you're right. A bar chart it is. Before we print anything, though, I'd like someone to check the statistics. I'm not completely confident about the significance test." },
+        { "speaker": "Ollie", "text": "We could ask our tutor, but she's away until the week after. Actually, my flatmate is doing a maths degree, and he's offered to look over our calculations." },
+        { "speaker": "Nadia", "text": "Perfect. And one more idea. What if we set up a laptop next to the poster with a short version of the memory test, so visitors can try it for themselves with headphones on?" },
+        { "speaker": "Ollie", "text": "That would definitely get people to stop. As long as we keep it to five words rather than twenty, it'll only take a minute each. Let's do it." }
+      ],
+      "tasks": [
+        {
+          "typeCode": "IELTS_LISTENING_MCQ",
+          "items": [
+            {
+              "text": "How did the students find most of their participants?",
+              "options": [
+                { "id": "A", "text": "through a notice on the student union website" },
+                { "id": "B", "text": "by approaching people in the library" },
+                { "id": "C", "text": "by asking people in their hall of residence" }
+              ],
+              "answer": "C",
+              "explanation": "Ollie: 'nearly all of them came from knocking on doors in our own hall of residence.' The website notice 'still hadn't been approved after three weeks' (A), and the library said they 'weren't allowed to approach people' (B)."
+            },
+            {
+              "text": "Which weakness in the method does Nadia think is the most serious?",
+              "options": [
+                { "id": "A", "text": "The sessions took place at different times of day." },
+                { "id": "B", "text": "The word lists were too easy." },
+                { "id": "C", "text": "Many participants knew each other." }
+              ],
+              "answer": "A",
+              "explanation": "Nadia: 'I think the real weakness is when we ran the sessions. Some people did the test at nine in the morning and others at ten at night'. She rejects Ollie's view that the lists were too easy (B), and Ollie dismisses the point about participants knowing each other (C)."
+            },
+            {
+              "text": "What surprised the students about their results?",
+              "options": [
+                { "id": "A", "text": "Music with lyrics led to the lowest scores." },
+                { "id": "B", "text": "Instrumental music did not improve scores." },
+                { "id": "C", "text": "Men and women performed differently." }
+              ],
+              "answer": "B",
+              "explanation": "Nadia: 'what I didn't expect is that the instrumental group did no better than the group who worked in silence.' The low scores with lyrics were 'exactly what we predicted' (A), and they 'never recorded' gender (C)."
+            },
+            {
+              "text": "What do the students decide to do about the participant who left early?",
+              "options": [
+                { "id": "A", "text": "ask her to repeat the test" },
+                { "id": "B", "text": "include the scores she completed" },
+                { "id": "C", "text": "exclude her results completely" }
+              ],
+              "answer": "C",
+              "explanation": "Ollie: 'So we just leave her out completely?' Nadia: 'Yes, and say so in the report'. Including partial scores (B) would 'distort the averages', and she cannot repeat the test (A) 'because she's already seen some of the words'."
+            },
+            {
+              "text": "What will most of the discussion section focus on?",
+              "options": [
+                { "id": "A", "text": "ways of improving the experiment" },
+                { "id": "B", "text": "comparison with published research" },
+                { "id": "C", "text": "advice for students on how to revise" }
+              ],
+              "answer": "A",
+              "explanation": "Ollie: 'most of the discussion should be about how the experiment could be done better next time', and Nadia agrees. Published research needs 'only ... a short paragraph' (B), and the sample is too small to 'tell anyone how to study' (C)."
+            }
+          ]
+        },
+        {
+          "typeCode": "IELTS_LISTENING_SHORT_ANSWER",
+          "maxWords": 2,
+          "items": [
+            {
+              "text": "Where will the poster session be held?",
+              "answer": "sports hall",
+              "explanation": "Ollie: 'they've moved it to the sports hall.' The library foyer 'was the original plan'."
+            },
+            {
+              "text": "What type of chart will the students use to show their results?",
+              "answer": "bar chart",
+              "explanation": "Ollie: 'A bar chart would make the comparison much clearer'; Nadia: 'A bar chart it is.' Nadia's pie chart idea is rejected."
+            },
+            {
+              "text": "Who has offered to check the students' calculations?",
+              "answer": ["flatmate", "Ollie's flatmate", "his flatmate", "flat mate"],
+              "explanation": "Their tutor is away, so Ollie says: 'my flatmate is doing a maths degree, and he's offered to look over our calculations.'"
+            },
+            {
+              "text": "What will visitors be able to try at the students' poster?",
+              "answer": "memory test",
+              "explanation": "Nadia: 'a laptop next to the poster with a short version of the memory test, so visitors can try it for themselves'."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "moss-pollution-monitoring",
+      "title": "Mosses as monitors of air pollution",
+      "part": 4,
+      "difficulty": "HARD",
+      "tags": ["environment", "biology"],
+      "intro": "You will hear part of a lecture on the use of mosses to monitor air pollution.",
+      "speakers": [{ "name": "Lecturer", "voice": 1 }],
+      "turns": [
+        { "speaker": "Lecturer", "text": "Good morning, everyone. In today's lecture I'm going to look at a rather humble group of plants, the mosses, and at how scientists have turned them into a remarkably useful tool for measuring air pollution. I'll begin by explaining why mosses are suited to the job, then look at the two main ways they're used, and finish with a case study and some of the method's limitations.\n\nLet's start with the problem that mosses help to solve. The standard way to measure air quality is with a monitoring station, a set of instruments that samples the air continuously. These stations produce very precise data, but they're also extremely expensive, both to install and to keep running. As a result, even wealthy countries have relatively few of them, and the gaps between them can be enormous. A source of pollution sitting between two stations may simply go unnoticed." },
+        { "speaker": "Lecturer", "text": "So why mosses? The key point is that, unlike most plants, mosses have no roots. Flowering plants draw most of their water and minerals up from the soil, but a moss takes in almost everything it needs from rain, mist and dust landing directly on its surface. In other words, what a moss contains largely reflects what has fallen on it from the atmosphere.\n\nTwo features of their structure make this possible. First, the leaves of most mosses are just a single cell thick, so there's very little to stop substances passing in. Second, mosses lack the waxy coating that protects the leaves of most other plants. And once metals such as copper or zinc get inside, they become bound to the cell walls, where they can remain for years. A moss, then, is effectively a natural record of pollution." },
+        { "speaker": "Lecturer", "text": "Scientists use mosses in two different ways. The first, known as passive monitoring, involves collecting moss that's growing naturally. That sounds simple, but the sampling rules are strict. Collectors avoid anywhere the moss might have picked up pollution from a very local source, so samples are taken well away from roads, and also from under trees, because rainwater dripping off leaves carries extra material. Back in the laboratory, the samples are cleaned, and the brown, older parts are cut off. Only the green tips are analysed, as these represent roughly the last three years of growth.\n\nThe best-known example of this approach is a Europe-wide survey that's been carried out every five years since nineteen ninety, with samples taken from several thousand sites in more than twenty countries. Levels of several metals have gone down over that period, but by far the most dramatic drop has been in lead, which closely matches the years when leaded petrol was being phased out. It's a nice illustration of how mosses can show whether environmental policies are actually working." },
+        { "speaker": "Lecturer", "text": "The second approach, active monitoring, is used where moss doesn't grow naturally, and that includes the centres of many cities. Here, the researchers bring the moss to the place they want to study. Moss, usually a type of peat moss, is gathered from a clean area, washed and dried, and then packed into small mesh bags. These bags are hung from lamp posts or fences at the sites being studied, typically for several weeks. Because the researchers know exactly where, and for how long, each bag was exposed, the results can be compared very precisely from one street to the next." },
+        { "speaker": "Lecturer", "text": "Now for a case study which shows what mosses can do. Some years ago, researchers in a city in the north-west of the United States set out to map the city's air pollution in general. They collected moss growing on the trunks of several hundred trees across the city. Most of the results were fairly unremarkable, but there were two sharp hotspots of cadmium, a metal that's harmful to human health, and both were close to factories producing coloured glass. None of the city's monitoring stations was near either factory, so the problem had never been detected. Once the findings were made public, official air monitors were set up near the factories, and the companies changed their practices." },
+        { "speaker": "Lecturer", "text": "Finally, I don't want to give the impression that moss can replace conventional monitoring. It can't, for several reasons. The main one is that a moss records how much pollution has landed on it, which is not the same as how much is present in the air we breathe. Secondly, you might expect temperature to affect how much a moss absorbs, but in fact the biggest influence is rainfall, so mosses in wetter regions can appear more polluted than those in drier ones, even when the air quality is similar. And different species take up metals at different rates, so results from one species can't simply be compared with another.\n\nFor these reasons, most researchers see mosses as a screening tool, a cheap way of finding out where to put the expensive equipment. And as the case study shows, that alone can be extremely valuable. Next week, we'll look at lichens, which are used in a similar way but have some interesting differences." }
+      ],
+      "tasks": [
+        {
+          "typeCode": "IELTS_LISTENING_COMPLETION",
+          "instructions": "Complete the notes below.\nWrite ONE WORD ONLY for each answer.",
+          "maxWords": 1,
+          "allowNumber": false,
+          "templateTitle": "Mosses as monitors of air pollution",
+          "template": "# Background\n- Conventional monitoring stations give precise data but are {{1}}, so large areas are not covered\n# Why mosses are suitable\n- They have no {{2}}, so they take in water and minerals from the atmosphere, not the soil\n- Their leaves are usually only one {{3}} thick\n- They lack a waxy protective coating\n- Metals become fixed to the cell {{4}} and can remain there for years\n# Passive monitoring\n- Uses moss that is growing naturally\n- Samples are collected well away from trees and {{5}}\n- Only the green {{6}} are analysed (about three years' growth)\n- A European survey, repeated every five years since 1990, recorded its most dramatic fall in {{7}}\n# Active monitoring\n- Used where moss does not grow naturally, e.g. city centres\n- Cleaned peat moss is packed into mesh {{8}} and hung from lamp posts or fences\n# Case study: a North American city\n- Moss from tree trunks revealed two hotspots of {{9}} near glass factories\n# Limitations\n- Moss shows how much pollution has been deposited, not how much is in the air\n- The amount absorbed depends most on {{10}}\n- Different species absorb metals at different rates",
+          "items": [
+            { "answer": "expensive", "explanation": "'These stations produce very precise data, but they're also extremely expensive, both to install and to keep running.'" },
+            { "answer": "roots", "explanation": "'unlike most plants, mosses have no roots ... a moss takes in almost everything it needs from rain, mist and dust'." },
+            { "answer": "cell", "explanation": "'the leaves of most mosses are just a single cell thick'." },
+            { "answer": "walls", "explanation": "'once metals such as copper or zinc get inside, they become bound to the cell walls, where they can remain for years.'" },
+            { "answer": "roads", "explanation": "'samples are taken well away from roads, and also from under trees'." },
+            { "answer": "tips", "explanation": "'Only the green tips are analysed, as these represent roughly the last three years of growth.'" },
+            { "answer": "lead", "explanation": "'Levels of several metals have gone down over that period, but by far the most dramatic drop has been in lead'." },
+            { "answer": "bags", "explanation": "'packed into small mesh bags. These bags are hung from lamp posts or fences'." },
+            { "answer": "cadmium", "explanation": "'there were two sharp hotspots of cadmium ... both were close to factories producing coloured glass.'" },
+            { "answer": "rainfall", "explanation": "'you might expect temperature to affect how much a moss absorbs, but in fact the biggest influence is rainfall'. Temperature is the distractor." }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "indigo-leaf-to-cloth",
+      "title": "Indigo: from leaf to cloth",
+      "part": 4,
+      "difficulty": "HARD",
+      "isPremium": true,
+      "tags": ["history", "chemistry", "textiles"],
+      "intro": "You will hear part of a lecture on the history and production of the dye indigo.",
+      "speakers": [{ "name": "Lecturer", "voice": 0 }],
+      "turns": [
+        { "speaker": "Lecturer", "text": "Good afternoon. Today's lecture continues our series on materials that changed the world, and our subject is indigo, the dye that gives blue jeans their colour. I want to cover three things: how indigo was traditionally made, how it's used to dye cloth, and how its production has changed over the last century and a half.\n\nFirst, a little background. Blue is surprisingly rare in nature, and for most of history it was one of the hardest colours to produce in fabric. The richest source is a tropical shrub called Indigofera, which has been grown for dye in India for thousands of years. Several other plants contain the same chemical, most notably woad, which was the main source of blue in Europe for centuries. However, woad yields far less dye from the same weight of leaves, and once traders began shipping indigo from Asia in large quantities, European woad growers struggled to compete." },
+        { "speaker": "Lecturer", "text": "So, how was indigo made? I'll describe the method used in the large indigo works of Bengal in the nineteenth century, which was fairly typical. The plants were cut early in the morning and taken straight to the factory, where they were packed into a large brick tank known as the steeping vat. Water was let in, and because the plants tended to float, they were held down with heavy wooden beams. They were then left to soak for anywhere between ten and fifteen hours, depending on the temperature. During this time the leaves ferment, and a colourless chemical is released from them into the water, which gradually turns a murky yellow.\n\nThe next stage is where the blue actually appears. The liquid was run off into a second, lower tank, the beating vat. Here, teams of workers stood in the liquid and beat it with paddles, often for two or three hours. The point of all this effort was to mix in as much oxygen as possible, because it's the reaction with oxygen that turns the dissolved chemical into blue indigo. In some later factories, machines took over this exhausting job, but the principle was the same." },
+        { "speaker": "Lecturer", "text": "Indigo doesn't dissolve in water, so as it forms, tiny blue particles clump together and sink, leaving a thick blue sludge at the bottom of the tank. The water above was drained away, and the sludge was then boiled. This stopped any further fermentation, which would have spoiled the colour, and it also removed some impurities. Finally, the paste was strained through cloth, pressed to squeeze out the remaining water, and cut into small cakes, which were left to dry slowly before being packed for export." },
+        { "speaker": "Lecturer", "text": "Now, having made your cakes of indigo, you face a problem. As I said, indigo won't dissolve in water, and a dye that won't dissolve can't get into the fibres of a cloth. The solution, discovered independently in many parts of the world, is to change it chemically, in a process known as reduction, into a form that does dissolve. Traditionally, this was done by fermentation in an alkaline vat, using ingredients such as wheat bran. What's remarkable is what happens next. When the cloth is lifted out of the vat, it isn't blue at all, but a rather sickly yellowish green. Then, as it meets the air, it turns blue before your eyes, and the colour is locked into the fibres. To get a deep navy, dyers don't leave the cloth in the vat for longer. Instead, they dip it again and again, sometimes a dozen times or more, building up the colour layer by layer.\n\nInterestingly, indigo mostly coats the outside of each thread rather than soaking right through, which is why indigo-dyed cloth fades so attractively with wear. That property is exactly what makes it the dye of choice for denim, which today accounts for the vast majority of all the indigo used." },
+        { "speaker": "Lecturer", "text": "That brings me to the last part of the story. Natural indigo was hugely profitable, and in the nineteenth century chemists across Europe competed to make it in the laboratory. The German chemist Adolf von Baeyer managed it in around eighteen eighty, but his method was far too costly to use on a large scale. It took many more years of research, and enormous investment, before a German company was able to put synthetic indigo on the market, in eighteen ninety-seven. It was cheaper, purer and more consistent than the plant product, and within about fifteen years the natural indigo trade had largely collapsed. Today, almost all indigo is synthetic.\n\nThat might sound like a straightforward success story, but synthetic indigo has its costs. Its manufacture relies on chemicals derived from oil, and the process of dissolving it for dyeing uses substances that can pollute rivers near textile factories. So researchers are now looking for cleaner alternatives. One of the most promising involves bacteria that have been genetically engineered to produce a form of the dye, which could, in principle, allow denim to be coloured with far fewer harsh chemicals. Whether this can be done cheaply enough to compete is another question, and that's where we'll pick up next week." }
+      ],
+      "tasks": [
+        {
+          "typeCode": "IELTS_LISTENING_COMPLETION",
+          "instructions": "Complete the flow-chart below.\nWrite ONE WORD ONLY for each answer.",
+          "maxWords": 1,
+          "allowNumber": false,
+          "templateTitle": "Making indigo in nineteenth-century Bengal",
+          "template": "-> Freshly cut plants are packed into the steeping vat and held under water with {{1}}\n-> Plants soak for 10–15 hours; the leaves ferment and the water turns yellow\n-> The liquid is moved to the beating vat, where workers beat it with {{2}}\n-> The beating adds {{3}}, which converts the dissolved chemical into indigo\n-> Blue particles sink and form a thick {{4}}\n-> This is {{5}} to halt fermentation and remove impurities\n-> The paste is strained, pressed and cut into {{6}}, then dried",
+          "items": [
+            { "answer": "beams", "explanation": "'because the plants tended to float, they were held down with heavy wooden beams.'" },
+            { "answer": "paddles", "explanation": "'teams of workers stood in the liquid and beat it with paddles, often for two or three hours.'" },
+            { "answer": "oxygen", "explanation": "'The point of all this effort was to mix in as much oxygen as possible, because it's the reaction with oxygen that turns the dissolved chemical into blue indigo.'" },
+            { "answer": "sludge", "explanation": "'tiny blue particles clump together and sink, leaving a thick blue sludge at the bottom of the tank.'" },
+            { "answer": "boiled", "explanation": "'the sludge was then boiled. This stopped any further fermentation ... and it also removed some impurities.'" },
+            { "answer": "cakes", "explanation": "'the paste was strained through cloth, pressed ... and cut into small cakes, which were left to dry slowly'." }
+          ]
+        },
+        {
+          "typeCode": "IELTS_LISTENING_SHORT_ANSWER",
+          "maxWords": 3,
+          "allowNumber": true,
+          "items": [
+            {
+              "text": "What colour is cloth when it is first lifted out of the indigo vat?",
+              "answer": ["yellowish green", "green", "sickly yellowish green"],
+              "explanation": "'When the cloth is lifted out of the vat, it isn't blue at all, but a rather sickly yellowish green.' It turns blue only as it meets the air."
+            },
+            {
+              "text": "Which fabric now accounts for most of the indigo that is used?",
+              "answer": "denim",
+              "explanation": "'That property is exactly what makes it the dye of choice for denim, which today accounts for the vast majority of all the indigo used.'"
+            },
+            {
+              "text": "In which year did synthetic indigo first go on sale?",
+              "answer": ["1897", "eighteen ninety-seven"],
+              "explanation": "'a German company was able to put synthetic indigo on the market, in eighteen ninety-seven' (1897). Around 1880 is when Baeyer first made it in the laboratory, not when it went on sale."
+            },
+            {
+              "text": "What are researchers genetically engineering in order to produce indigo with fewer harsh chemicals?",
+              "answer": ["bacteria", "engineered bacteria", "genetically engineered bacteria"],
+              "explanation": "'One of the most promising involves bacteria that have been genetically engineered to produce a form of the dye'."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

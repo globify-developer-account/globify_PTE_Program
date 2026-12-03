@@ -13,6 +13,7 @@ import { QUESTION_TYPES } from '../src/lib/pte/question-types'
 import { SEED_VOCAB_BOOKS } from './seed-data/vocab'
 import { SEED_LIVE_CLASSES } from './seed-data/classes'
 import { builtMediaFor } from '../scripts/lib/question-media'
+import { loadIeltsBank, syncIeltsQuestionTypes, upsertIeltsBank } from '../scripts/lib/ielts-content'
 
 /**
  * Seeds a complete, demonstrable installation: the task catalogue, a question
@@ -238,28 +239,7 @@ async function main() {
       update: data,
     })
   }
-  for (const type of IELTS_SEED_QUESTION_TYPES) {
-    const data = {
-      name: type.name,
-      shortName: type.shortName,
-      exam: 'IELTS' as const,
-      section: type.section as PteSection,
-      renderer: type.renderer,
-      description: type.description,
-      skills: [...type.skills],
-      defaultTimeLimitSeconds: type.time,
-      defaultPreparationSeconds: type.prep,
-      requiresAudioResponse: type.audio,
-      requiresTextResponse: type.text,
-      isActive: true,
-      displayOrder: type.order,
-    }
-    await prisma.questionType.upsert({
-      where: { code: type.code },
-      create: { code: type.code, ...data },
-      update: data,
-    })
-  }
+  await syncIeltsQuestionTypes(prisma)
   console.log(`  ${QUESTION_TYPES.length} PTE + ${IELTS_SEED_QUESTION_TYPES.length} IELTS question types`)
 
   // 3. Categories
@@ -428,7 +408,16 @@ async function main() {
       update: data,
     })
   }
-  console.log(`  ${SEED_QUESTIONS.length} PTE + ${IELTS_SEED_QUESTIONS.length} IELTS questions`)
+  // The IELTS bank in content/ielts: Reading, Listening, Speaking and the rest
+  // of Writing. Built and checked before anything is written.
+  const ieltsBank = loadIeltsBank()
+  const ieltsImport = await upsertIeltsBank(prisma, ieltsBank, { createdById: admin.id, categoryId })
+  console.log(
+    `  ${SEED_QUESTIONS.length} PTE + ${IELTS_SEED_QUESTIONS.length + ieltsBank.length} IELTS questions`,
+  )
+  if (ieltsImport.missingMedia.length > 0) {
+    console.log(`  ${ieltsImport.missingMedia.length} IELTS question(s) await media — run npm run content:media`)
+  }
 
   // 7b. Dictation & shadowing drills
   //

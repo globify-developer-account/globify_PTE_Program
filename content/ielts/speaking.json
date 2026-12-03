@@ -1,0 +1,463 @@
+{
+  "kind": "speaking",
+  "items": [
+    {
+      "id": "work-or-studies",
+      "typeCode": "IELTS_SPEAKING_PART1",
+      "title": "Your work or studies",
+      "difficulty": "EASY",
+      "tags": ["part-1", "work", "study"],
+      "isPremium": false,
+      "questions": [
+        "Are you working at the moment, or are you a student?",
+        "What does a typical day of work or study involve for you?",
+        "Why did you choose that job or that subject?",
+        "Which part of it do you find most enjoyable?",
+        "Is there anything about it you would like to change?",
+        "Do you think you'll still be doing the same thing in five years' time?"
+      ],
+      "tips": "Answer the question directly in your first sentence, then add one reason and one concrete detail, such as the name of a module, a task you did yesterday or a colleague you work with. If you are asked why you chose something, contrast it briefly with an option you turned down. Use the present continuous for current projects and 'I'm hoping to' or 'I'd like to' for the future question, so the examiner hears a range of tenses."
+    },
+    {
+      "id": "where-you-live",
+      "typeCode": "IELTS_SPEAKING_PART1",
+      "title": "Where you live",
+      "difficulty": "EASY",
+      "tags": ["part-1", "home", "neighbourhood"],
+      "isPremium": false,
+      "questions": [
+        "What kind of home do you live in at the moment?",
+        "How long have you lived there?",
+        "What do you like most about the area around your home?",
+        "If you could change one thing about your home, what would it be?",
+        "Is your neighbourhood a good place for children to grow up?",
+        "Would you like to live somewhere different in the future?"
+      ],
+      "tips": "Describe rather than list: instead of 'it's quiet and convenient', give one picture, such as the bakery on the corner or the noise from the main road. For 'how long' questions use the present perfect ('I've lived there since…') and then add what has changed in that time. When asked about moving, give a realistic condition: 'If I got a job in another city, I'd probably…'."
+    },
+    {
+      "id": "daily-routine",
+      "typeCode": "IELTS_SPEAKING_PART1",
+      "title": "Your daily routine",
+      "difficulty": "EASY",
+      "tags": ["part-1", "routine", "lifestyle"],
+      "isPremium": false,
+      "questions": [
+        "What time do you usually get up on a weekday?",
+        "Which part of your day do you enjoy the most?",
+        "Is your routine at the weekend very different from your weekday one?",
+        "Do you prefer to plan your day or keep it flexible?",
+        "Has your daily routine changed much since you were a child?",
+        "Is there anything in your routine you would like to give up?"
+      ],
+      "tips": "Routine questions invite the present simple, so add variety by contrasting with the past ('when I was at school I used to…') or with an exception ('unless I've got an early meeting'). Give frequency precisely, such as 'three mornings a week' or 'almost never', rather than just 'sometimes'. One small, specific habit, like checking messages before getting out of bed, makes an answer memorable."
+    },
+    {
+      "id": "food-and-cooking",
+      "typeCode": "IELTS_SPEAKING_PART1",
+      "title": "Food and cooking",
+      "difficulty": "EASY",
+      "tags": ["part-1", "food", "cooking"],
+      "isPremium": false,
+      "questions": [
+        "What sort of food do you eat most often?",
+        "Do you cook for yourself, or does someone else usually cook?",
+        "Who taught you to cook, if anyone?",
+        "Is there a dish from your country that you think everyone should try?",
+        "Do you prefer eating at home or eating out?",
+        "Have your eating habits changed in the last few years?"
+      ],
+      "tips": "Name actual dishes and ingredients and, if a dish is not well known, explain it in a few words ('it's a kind of flatbread stuffed with spiced potato'). Paraphrasing like this shows lexical resource without needing rare vocabulary. For preference questions, give both sides briefly before choosing: 'Eating out is more fun, but at home I know exactly what's going into the food.'"
+    },
+    {
+      "id": "music",
+      "typeCode": "IELTS_SPEAKING_PART1",
+      "title": "Music",
+      "difficulty": "EASY",
+      "tags": ["part-1", "music", "leisure"],
+      "isPremium": true,
+      "questions": [
+        "What kind of music do you listen to most?",
+        "At what times of day do you usually listen to music?",
+        "Did you learn to play an instrument when you were younger?",
+        "Do you prefer listening to music alone or with other people?",
+        "When did you last see live music, and what was it like?",
+        "Has your taste in music changed as you've got older?"
+      ],
+      "tips": "Avoid one-word genre answers; say what the music does for you, for example that it helps you concentrate, reminds you of a place or keeps you going at the gym. If you don't play an instrument, say so and add what you would like to learn or why you never did. A short anecdote about a performance, using the past simple and past continuous ('it was pouring with rain while we were queuing'), is a quick way to show grammatical range."
+    },
+    {
+      "id": "public-transport",
+      "typeCode": "IELTS_SPEAKING_PART1",
+      "title": "Using public transport",
+      "difficulty": "MEDIUM",
+      "tags": ["part-1", "transport", "travel"],
+      "isPremium": false,
+      "questions": [
+        "How do you usually get to work or to your place of study?",
+        "How good is public transport where you live?",
+        "Do you prefer travelling by bus or by train? Why?",
+        "What do you usually do while you're on a bus or train?",
+        "Did you use public transport much as a child?",
+        "What one thing would make public transport better in your town?"
+      ],
+      "tips": "Questions about quality invite you to evaluate, so give a balanced judgement with an example: 'The trains are reliable, but the buses stop at about eleven, which is a nuisance if you've been out.' Use comparatives naturally when choosing between options. For the improvement question, a conditional ('If they introduced a single ticket for buses and trains, more people would…') shows control of complex structures."
+    },
+    {
+      "id": "shopping-habits",
+      "typeCode": "IELTS_SPEAKING_PART1",
+      "title": "Shopping habits",
+      "difficulty": "MEDIUM",
+      "tags": ["part-1", "shopping", "consumer"],
+      "isPremium": true,
+      "questions": [
+        "Do you enjoy going shopping?",
+        "Do you buy more things online or in shops these days?",
+        "Is there a shop you go back to again and again?",
+        "Do you usually plan what to buy, or do you buy things on impulse?",
+        "What was the last thing you bought that you were really pleased with?",
+        "Do you think you spend more or less on shopping than you did a few years ago?"
+      ],
+      "tips": "Distinguish between kinds of shopping, such as groceries, clothes and electronics, because your answer is often different for each and saying so lets you extend naturally. Use topic vocabulary in context: 'an impulse buy', 'compare prices', 'next-day delivery', 'send it back'. For the 'last thing' question, switch to the past simple and give the reason it turned out to be a good buy."
+    },
+    {
+      "id": "weekends-free-time",
+      "typeCode": "IELTS_SPEAKING_PART1",
+      "title": "Weekends and free time",
+      "difficulty": "EASY",
+      "tags": ["part-1", "leisure", "hobbies"],
+      "isPremium": true,
+      "questions": [
+        "What do you usually do at the weekend?",
+        "Do you prefer to spend your free time with others or on your own?",
+        "Is there a hobby you've taken up recently?",
+        "Do you feel you have enough free time?",
+        "What did you do last weekend?",
+        "If you had a whole week free, how would you spend it?"
+      ],
+      "tips": "This topic tests tense control: present simple for habits, past simple for last weekend, present perfect for something you've recently taken up, and 'would' for the imaginary free week. Give one specific detail per answer, such as where you go or who with. If your weekends are quiet, say so honestly and explain why; a well-developed honest answer scores better than an invented exciting one."
+    },
+    {
+      "id": "repair-you-did-yourself",
+      "typeCode": "IELTS_SPEAKING_PART2",
+      "title": "A repair you did yourself",
+      "difficulty": "MEDIUM",
+      "tags": ["part-2", "practical-skills", "experience"],
+      "isPremium": false,
+      "cueCard": {
+        "topic": "Describe a time when you repaired something yourself instead of paying someone to do it.",
+        "bullets": [
+          "what the item was and what was wrong with it",
+          "how you found out what to do",
+          "what problems you had while fixing it"
+        ],
+        "closing": "and explain how you felt once it was working again."
+      },
+      "questions": [
+        "Do you often try to fix things yourself?",
+        "Is there anything you would never try to repair on your own?"
+      ],
+      "tips": "Spend the minute on notes, not full sentences. Write the object at the top, then two or three words for each bullet, for example 'machine / manual online / water everywhere'. The closing line is where you can develop your answer most, so jot down two feelings with a reason for each (relief: saved money; pride: never done it before). Decide on your opening sentence so you start fluently, and plan a time marker for each stage ('at first', 'once I'd…', 'in the end') to keep the story moving.",
+      "sampleAnswer": "The thing I'm going to describe is the time I fixed our washing machine, which, for someone as impractical as me, was quite an achievement.\n\nThis happened last spring. I'd put a load of towels on, and when I came back an hour later the drum was still full of water and the display was flashing an error code I'd never seen before. My first instinct was to ring a repair company, but the earliest appointment they could offer was nine days away, and they wanted a call-out fee just to look at it. So I thought, well, it can't hurt to investigate.\n\nI looked up the model number and managed to find the instruction manual online. It turned out the code meant the machine couldn't drain, and the manual said the most common cause was a blocked filter, hidden behind a little panel at the bottom on the front.\n\nGetting to it was the messy part. Nobody had warned me that when you unscrew the filter, all the water left inside comes pouring out, so I ended up kneeling in a small flood, frantically grabbing every towel I could find. Once I'd cleaned up, though, I found the culprit: a coin, two hair grips and a rather disgusting lump of fluff.\n\nWhen I put it all back together and the machine drained perfectly, I was absolutely delighted. I'd saved a fair amount of money, of course, but what really pleased me was proving to myself that I could sort out a problem like that on my own. I've definitely been slower to call for help since then."
+    },
+    {
+      "id": "small-local-business",
+      "typeCode": "IELTS_SPEAKING_PART2",
+      "title": "A small local business you like",
+      "difficulty": "MEDIUM",
+      "tags": ["part-2", "business", "community"],
+      "isPremium": false,
+      "cueCard": {
+        "topic": "Describe a small, independently run business in your area that you like to use.",
+        "bullets": [
+          "what the business is and where it is",
+          "who runs it",
+          "how often you go there and what you buy or use"
+        ],
+        "closing": "and explain why you prefer it to larger alternatives."
+      },
+      "questions": [
+        "Do you think this business will still be there in ten years?",
+        "Would you ever like to run a business like this yourself?"
+      ],
+      "tips": "Choose a business you genuinely know, so details come easily: a café, a tailor, a phone repair stall, a bookshop. In your notes, write a few descriptive words for the place itself (its smell, its size, the owner's manner), because concrete detail stops you running out of things to say. For the closing line, prepare a comparison with a chain or an online store, as comparisons naturally produce more complex sentences. Note one short anecdote, such as a time the owner helped you, to use if you finish the bullets early.",
+      "sampleAnswer": "I'd like to talk about a small bakery near where I live. It's on the corner of a fairly ordinary residential street, so you'd probably walk straight past it if it weren't for the smell. From about seven in the morning, the whole block smells of fresh bread.\n\nIt's run by a woman called Leila and her son. She started it about fifteen years ago, apparently baking in her own kitchen and selling to neighbours, and then she rented the shop once she had enough regular customers. Her son joined a few years ago, and he's the one who's brought in things like sourdough and some rather fancy pastries, which I suspect his mother doesn't entirely approve of!\n\nI go there two or three times a week, normally on my way to work. I'll pick up a loaf and, if I'm honest, quite often something sweet as well. On Saturdays it gets really busy and there's usually a queue out of the door, but nobody seems to mind, because it moves quickly and people chat while they're waiting.\n\nAs for why I prefer it to the supermarket, well, the obvious reason is quality: the bread was baked that morning, it doesn't come wrapped in plastic, and it actually tastes of something. But there's more to it than that. It feels like part of the neighbourhood. They put up notices for local events, they remember what you usually buy, and they've been known to give leftover bread to the shelter down the road at closing time. Even if it costs a bit more, I'd rather my money went to people like that than to a big chain."
+    },
+    {
+      "id": "learned-from-online-videos",
+      "typeCode": "IELTS_SPEAKING_PART2",
+      "title": "Something you learned from online videos",
+      "difficulty": "MEDIUM",
+      "tags": ["part-2", "learning", "technology"],
+      "isPremium": false,
+      "cueCard": {
+        "topic": "Describe something you learned to do by watching videos or tutorials online.",
+        "bullets": [
+          "what you learned",
+          "why you wanted to learn it",
+          "how you used the videos to learn"
+        ],
+        "closing": "and explain how well you can do it now."
+      },
+      "questions": [
+        "Do you think you would have learned this faster with a teacher?",
+        "Are you planning to learn anything else in this way?"
+      ],
+      "tips": "Use the minute to fix your story's shape: where you started, the method, and where you are now. Under the method bullet, write two or three concrete steps (how often you watched, how you practised, how you checked your progress), because process descriptions are easy to extend. For the closing line, plan an honest self-assessment with a 'but', such as 'competent but not polished', and one thing the videos could not teach you. That contrast shows the examiner you can evaluate, not just narrate.",
+      "sampleAnswer": "Something I learned mainly from online videos is how to swim front crawl properly. I could already swim, in the sense that I wouldn't drown, but my technique was terrible. I used to keep my head out of the water the whole time, and after two lengths I'd be completely out of breath.\n\nThe reason I wanted to improve was that a couple of friends had signed up for a charity swim in a lake, and they talked me into joining them. That gave me about four months, and I couldn't really afford lessons, so I decided to see how far I could get on my own.\n\nWhat I did was find a channel run by a former competitive swimmer who breaks the stroke down into very small steps. Each week I'd watch one video at home, sometimes three or four times, and then go to the pool and practise just that one thing, like breathing out under water or keeping my legs higher. At one point I even got a friend to film me from the side of the pool, which was a bit embarrassing but incredibly useful, because I could compare what I was doing with the video and see exactly where I was going wrong.\n\nAs for how good I am now, I'd say I'm competent rather than impressive. I managed the full swim, which was one and a half kilometres, and I can now do thirty lengths without stopping. My kick still isn't great, to be honest, and I think a real coach would spot things a video can't. But considering it cost me nothing apart from the pool entry, I'm pretty pleased with the result."
+    },
+    {
+      "id": "journey-longer-than-planned",
+      "typeCode": "IELTS_SPEAKING_PART2",
+      "title": "A journey that took longer than planned",
+      "difficulty": "MEDIUM",
+      "tags": ["part-2", "travel", "transport"],
+      "isPremium": false,
+      "cueCard": {
+        "topic": "Describe a journey you made that took much longer than you had expected.",
+        "bullets": [
+          "where you were going and why",
+          "how you were travelling and who you were with",
+          "what caused the delay",
+          "what you did while you were waiting"
+        ],
+        "closing": "and explain how you felt about the journey afterwards."
+      },
+      "questions": [
+        "Do you usually allow extra time when you travel?",
+        "Have you made the same journey again since then?"
+      ],
+      "tips": "This card is a narrative, so plan it as a timeline: write the start, the problem and the end on three lines, with one detail on each. Think about the past tenses you will need: the past continuous for background ('we were crawling along the motorway') and the past perfect for what had already happened ('the road had flooded'). Note a couple of feeling words for the closing line that go beyond 'bored' and 'angry', such as 'resigned', 'relieved' or 'exasperated', and decide whether you see the journey differently now.",
+      "sampleAnswer": "The journey I'm thinking of was a train trip I took last autumn to get to my cousin's wedding. She was getting married in a small town in the north, and I was supposed to arrive the evening before to help with the decorations. On paper, it was a three-and-a-half-hour journey with one change.\n\nI was travelling on my own, which turned out to matter, because I had nobody to complain to! Everything was fine for the first hour, but then the train slowed down, stopped in the middle of nowhere, and the driver announced that there'd been a signal failure further up the line. At first they said it would be twenty minutes. Then forty. In the end we sat in that field for nearly three hours, and of course I missed my connection as well.\n\nWhat did I do? Well, initially I just read and listened to podcasts, but after a while people started chatting, which you don't normally do on trains here. The woman opposite me shared a huge bag of oranges, and a student further down the carriage had a pack of cards, so a group of us ended up playing games until we finally moved again.\n\nI got to the town at about eleven at night, long after the decorations had been finished, and I felt pretty guilty about that. Looking back, though, I'm actually quite fond of the memory. It was frustrating at the time, obviously, but it was one of those rare situations where strangers start behaving like a little community, and I still keep in touch with one of the people I played cards with."
+    },
+    {
+      "id": "change-in-local-area",
+      "typeCode": "IELTS_SPEAKING_PART2",
+      "title": "A change in your local area",
+      "difficulty": "MEDIUM",
+      "tags": ["part-2", "neighbourhood", "cities"],
+      "isPremium": true,
+      "cueCard": {
+        "topic": "Describe a change that has taken place in the area where you live in recent years.",
+        "bullets": [
+          "what the change was",
+          "when it happened",
+          "how it has affected the people who live there"
+        ],
+        "closing": "and explain whether you think it was a change for the better."
+      },
+      "questions": [
+        "Did local people have a say in this change?",
+        "What other change would you like to see in your area?"
+      ],
+      "tips": "Pick a change you can picture clearly: a new road, a closed factory, a park, a block of flats. In your notes, write 'before' and 'after' with two details under each; contrasting them gives you comparative structures and the present perfect ('it has become much busier'). Think about different groups of people, such as shop owners, older residents and children, so the third bullet has substance. Decide your opinion for the closing line before you start, but leave room for a 'but' so it sounds considered.",
+      "sampleAnswer": "I'm going to talk about the old railway line near my home, which was turned into a walking and cycling path a few years ago.\n\nWhen I was growing up, the line had already been closed for ages, and the land along it was basically wasteland: overgrown, full of rubbish, and somewhere parents told you not to go. Then, about four years ago, the council announced that they'd convert it into a path running right through our district down to the river. The work took about eighteen months, and it opened, I think, in the summer of the year before last.\n\nThe difference it's made is quite remarkable. In the mornings you see people cycling to work on it, which means they avoid the main road, and in the evenings it's full of joggers, dog walkers and families with pushchairs. A couple of small cafés have opened where the path crosses the high street, and the old station building has been turned into a community space with an art class on Thursdays.\n\nHas it been entirely positive? Mostly, I'd say yes. It's given people somewhere safe and green to exercise, and it feels as if it's brought the neighbourhood together a bit. That said, not everyone's happy. Some of the residents whose gardens back onto the path complain about noise and a loss of privacy, and house prices nearby have gone up quite sharply, which is great if you own a home but less so if you're renting, like me. Even so, if we had to vote on it again, I'd definitely be in favour."
+    },
+    {
+      "id": "habit-you-tried-to-change",
+      "typeCode": "IELTS_SPEAKING_PART2",
+      "title": "A habit you tried to change",
+      "difficulty": "MEDIUM",
+      "tags": ["part-2", "habits", "health"],
+      "isPremium": true,
+      "cueCard": {
+        "topic": "Describe a habit you have tried to change.",
+        "bullets": [
+          "what the habit was",
+          "how long you had had it",
+          "what you did to try to change it"
+        ],
+        "closing": "and explain how successful you were."
+      },
+      "questions": [
+        "Did anyone help or encourage you?",
+        "Is there another habit you would like to change in the future?"
+      ],
+      "tips": "Choose a habit you're comfortable discussing: staying up late, checking your phone, snacking, always running late. In your notes, split 'what you did' into two attempts; a failed first attempt followed by a better second one gives the talk a natural structure. You'll need the past perfect ('I'd been doing it since…') and 'used to', so write them on your paper as a reminder. An honest, mixed result at the end often sounds more natural than complete success.",
+      "sampleAnswer": "The habit I want to talk about is looking at my phone in bed. You know, telling yourself you'll check one message, and then suddenly it's half past one in the morning.\n\nI'd been doing it for years, probably since I got my first smartphone at university, but it got much worse during a period when I was working from home and my days didn't have much structure. I'd go to bed at a reasonable time and then lie there scrolling for an hour or more, and I was constantly tired the next day.\n\nMy first attempt was simply to rely on willpower, which, predictably, didn't work at all. I'd last two or three nights and then slip straight back. So, about a year ago, I tried something more practical. I bought a cheap old-fashioned alarm clock, so I no longer had an excuse to keep my phone by the bed, and I started leaving it to charge in the kitchen. I also put a couple of novels on my bedside table, so that I had something else to reach for.\n\nHow successful has it been? Fairly, I'd say. The first week was surprisingly hard, because I kept reaching for a phone that wasn't there, but after that it got easier, and now I'm usually asleep within half an hour of going to bed. I've read more books in the last year than in the previous five. I won't pretend I'm cured, though. When I'm travelling and the phone has to stay by the bed, the old habit creeps back almost immediately, which shows how much depends on removing the temptation rather than just resisting it."
+    },
+    {
+      "id": "time-without-internet",
+      "typeCode": "IELTS_SPEAKING_PART2",
+      "title": "A time you were without the internet",
+      "difficulty": "MEDIUM",
+      "tags": ["part-2", "technology", "experience"],
+      "isPremium": false,
+      "cueCard": {
+        "topic": "Describe a time when you had to manage without the internet for a day or longer.",
+        "bullets": [
+          "when and where it happened",
+          "why you could not get online",
+          "what you did instead"
+        ],
+        "closing": "and explain how you felt about being offline."
+      },
+      "questions": [
+        "Would you choose to go offline for a day again?",
+        "Do you know anyone who spends very little time online?"
+      ],
+      "tips": "Plan two contrasting halves: the inconvenience (what you couldn't do) and the alternative (what you did instead). Write down three practical problems, such as maps, payments and messages, and two things you did, so you have more than enough material. Prepare a phrase that shows feelings changing over time, such as 'at first I was lost, but by the evening…', because a shift in feeling develops the closing line naturally.",
+      "sampleAnswer": "I'd like to describe a weekend I spent at a friend's family cabin up in the mountains, which happened to be in a valley with no mobile signal and no Wi-Fi at all. This was about eighteen months ago, in early summer.\n\nI knew in advance that the signal would be poor, but I'd assumed there'd be at least one spot where I could get online. There wasn't. Within about an hour of arriving, I realised I'd have no messages, no maps and no news for two and a half days, and I'll admit my first reaction was something close to panic. I kept taking my phone out of my pocket out of sheer habit.\n\nSo, what did we do instead? Quite a lot, actually. On the first afternoon we walked up to a lake that my friend's father had marked on an old paper map, and we got slightly lost, which led to a fair bit of arguing about which path was which. In the evenings we cooked together, played a very competitive board game, and sat outside talking much later than we would have done at home, because there was nothing to distract us.\n\nBy the second day I'd more or less stopped reaching for my phone, and I remember feeling unusually calm. I noticed things, like the birds and the light on the hills, that I'd normally have been too busy staring at a screen to see. That said, when we drove back and my phone suddenly buzzed with about two hundred notifications, part of me was relieved to be connected again. So my feelings were honestly quite mixed."
+    },
+    {
+      "id": "advice-that-did-not-work",
+      "typeCode": "IELTS_SPEAKING_PART2",
+      "title": "Advice that did not work out",
+      "difficulty": "MEDIUM",
+      "tags": ["part-2", "advice", "decisions"],
+      "isPremium": true,
+      "cueCard": {
+        "topic": "Describe a piece of advice you followed that did not work out as you had hoped.",
+        "bullets": [
+          "who gave you the advice",
+          "what the advice was",
+          "why you decided to follow it",
+          "what happened as a result"
+        ],
+        "closing": "and explain what you learned from the experience."
+      },
+      "questions": [
+        "Do you still ask this person for advice?",
+        "Who do you usually turn to for advice now?"
+      ],
+      "tips": "Keep the background short and the consequences long; the examiner wants development, not a lengthy set-up. In your notes, write the advice as a short quotation ('Just take the cheaper one'), because reporting it gives you reported speech naturally. Plan the lesson for the closing line before you begin, so the whole talk builds towards it. Be fair to the person who advised you: explaining why the advice seemed sensible at the time shows more nuanced thinking.",
+      "sampleAnswer": "The advice I'm thinking of came from my older brother, when I was looking for my first flat after graduating. I'd found two possibilities. One was small and fairly expensive, but only ten minutes from my office, and the other was bigger and much cheaper, but right on the edge of the city. My brother, who's always been very careful with money, told me to take the cheap one. He said I'd get used to the commute and save a fortune.\n\nI followed his advice partly because he's usually right about these things, and partly, if I'm honest, because I liked the idea of a spare room for friends to stay in. On paper it made complete sense: I'd worked out that I'd save around a fifth of my salary each month.\n\nWhat actually happened was that the commute was far worse than I'd imagined. It was supposed to take fifty minutes, but with the connections it was often well over an hour each way, and in winter the trains were regularly cancelled. I was leaving home before seven and getting back after seven, so I stopped going to the gym, I hardly saw my colleagues outside work, and the spare room barely got used, because nobody wanted to come out that far. After about nine months I gave in and moved somewhere more central.\n\nWhat I learned, I think, is that good advice for one person isn't necessarily good advice for another. My brother loves quiet evenings at home, so a long commute doesn't bother him. I'd underestimated how much I value my free time, and now I ask myself what matters to me, not just what makes financial sense."
+    },
+    {
+      "id": "repairing-and-reusing",
+      "typeCode": "IELTS_SPEAKING_PART3",
+      "title": "Repairing, reusing and throwing away",
+      "difficulty": "HARD",
+      "tags": ["part-3", "consumer-culture", "environment"],
+      "isPremium": false,
+      "questions": [
+        "What kinds of things do people in your country tend to repair, and what do they usually just replace?",
+        "How do attitudes to repairing things differ between older and younger generations?",
+        "Why do you think fewer people repair their own belongings than in the past?",
+        "Is it better for the economy if people buy new products or keep old ones for longer?",
+        "Should manufacturers be required to make their products easier to repair? Why or why not?",
+        "Do you think repair skills will become more or less important in the future?"
+      ],
+      "tips": "Part 3 rewards ideas that are developed and qualified, not personal stories. Use a simple pattern: state your view, give a reason, support it with a general example, then acknowledge another side ('Having said that, …'). On 'should' questions, consider who would gain and who would lose: consumers, manufacturers, the environment. When you speculate, hedge appropriately with phrases such as 'I suspect', 'it's quite likely that' or 'unless prices change dramatically'."
+    },
+    {
+      "id": "small-businesses-and-chains",
+      "typeCode": "IELTS_SPEAKING_PART3",
+      "title": "Small businesses and large chains",
+      "difficulty": "HARD",
+      "tags": ["part-3", "business", "community"],
+      "isPremium": false,
+      "questions": [
+        "What kinds of small, independent businesses are common in towns in your country?",
+        "How is shopping at a small local business different from shopping at a large chain?",
+        "Why do many small shops struggle to compete with online retailers?",
+        "Should local governments do anything to protect independent businesses? What could they do?",
+        "Is it a good thing that the same chain stores now appear in cities all over the world?",
+        "How do you think high streets and town centres will look in twenty years' time?"
+      ],
+      "tips": "Move from the concrete to the abstract. The first question lets you describe; from the second onwards, use comparison language ('whereas', 'by contrast', 'far more personal') and then evaluate consequences for jobs, communities and prices. For policy questions, offer one or two specific measures, such as lower business rates, pedestrianised streets or weekly markets, and say what they might achieve. In the final question, speculate in a measured way with 'will probably', 'might well' and 'I can imagine'."
+    },
+    {
+      "id": "learning-in-the-digital-age",
+      "typeCode": "IELTS_SPEAKING_PART3",
+      "title": "Learning skills in the digital age",
+      "difficulty": "HARD",
+      "tags": ["part-3", "learning", "education"],
+      "isPremium": false,
+      "questions": [
+        "What kinds of practical skills do people commonly learn online nowadays?",
+        "How does learning from a video compare with learning from a teacher in person?",
+        "Why do some people find it hard to stay motivated when they learn on their own?",
+        "Are formal qualifications still important now that so much can be learned for free?",
+        "Should schools spend more time teaching practical life skills rather than academic subjects?",
+        "How might the way adults learn new skills change over the next few decades?"
+      ],
+      "tips": "Avoid answering only from your own experience; widen it to 'people', 'learners' and 'employers'. When comparing video and face-to-face learning, give one clear advantage of each before deciding which suits which kind of skill. On the question about qualifications, distinguish between fields: a self-taught web designer is not the same as a self-taught surgeon. Signal speculation clearly ('It's hard to predict, but…') and give a reason for your prediction."
+    },
+    {
+      "id": "transport-and-travel-planning",
+      "typeCode": "IELTS_SPEAKING_PART3",
+      "title": "Transport and travel planning",
+      "difficulty": "HARD",
+      "tags": ["part-3", "transport", "travel"],
+      "isPremium": false,
+      "questions": [
+        "What are the most common causes of delays on journeys in your country?",
+        "How has the way people plan journeys changed since smartphones became common?",
+        "Why do some people still prefer to drive even when good public transport is available?",
+        "Is it better for a government to invest in roads or in railways? Why?",
+        "Should passengers receive compensation when public transport is late?",
+        "Do you think long-distance travel will become faster or slower in the future?"
+      ],
+      "tips": "Several of these questions ask you to weigh two options, so organise your answer: one point for each, then your conclusion with a reason. Use cause-and-effect language ('this leads to', 'as a result', 'which means that') when you explain delays or people's choices. Bring in a general example, such as a country, a city or a type of journey, rather than retelling your Part 2 story. For the last question, consider factors pulling in different directions, such as new technology on the one hand and environmental limits on flying on the other."
+    },
+    {
+      "id": "how-towns-and-cities-change",
+      "typeCode": "IELTS_SPEAKING_PART3",
+      "title": "How towns and cities change",
+      "difficulty": "HARD",
+      "tags": ["part-3", "cities", "planning"],
+      "isPremium": false,
+      "questions": [
+        "What changes have towns and cities in your country seen over the last twenty years?",
+        "In what ways is life in a city centre different from life in the suburbs?",
+        "Why do house prices often rise when an area is improved, and is that a problem?",
+        "Who should have the final say when a neighbourhood is redeveloped: residents, the local council or developers?",
+        "How important is it to preserve old buildings rather than replace them with modern ones?",
+        "What do you think cities will need to change to cope with hotter summers in the future?"
+      ],
+      "tips": "Show that you can look at an issue from more than one point of view: the resident, the planner, the business owner. Use language for weighing things up ('on the one hand', 'the trade-off is', 'that depends largely on') and support each claim with a brief, general example. When you speculate about the future, link it to a present trend ('given that more people are…, I'd expect…')."
+    },
+    {
+      "id": "habits-and-behaviour",
+      "typeCode": "IELTS_SPEAKING_PART3",
+      "title": "Habits and changing behaviour",
+      "difficulty": "HARD",
+      "tags": ["part-3", "habits", "health"],
+      "isPremium": true,
+      "questions": [
+        "What kinds of habits do people most often try to change?",
+        "Why are bad habits so much easier to start than to stop?",
+        "Are young people more likely than older people to change their habits? Why?",
+        "How much influence do advertising and social media have on our everyday habits?",
+        "Should governments use taxes or bans to change people's behaviour, for example on sugary drinks or smoking?",
+        "Do you think technology will make it easier or harder for people to form healthy habits in the future?"
+      ],
+      "tips": "These questions move from personal behaviour to public policy, so shift your language accordingly, from 'people tend to' to 'the state has a responsibility to'. When you discuss taxes or bans, weigh effectiveness against personal freedom and mention a measure you think worked or failed. Use hedging to avoid sweeping claims ('it's often the case that', 'for many people'), and remember that an answer explaining why something is difficult can be just as strong as one offering a solution."
+    },
+    {
+      "id": "technology-and-dependence",
+      "typeCode": "IELTS_SPEAKING_PART3",
+      "title": "Technology and dependence",
+      "difficulty": "HARD",
+      "tags": ["part-3", "technology", "society"],
+      "isPremium": false,
+      "questions": [
+        "In what ways do people in your country rely on the internet in daily life?",
+        "How has the internet changed the way friends and families keep in touch?",
+        "Why do some people deliberately limit the time they spend online?",
+        "Is it a problem that so many essential services, such as banking, are now mainly online?",
+        "Should children's access to the internet be controlled by parents, or by law?",
+        "What might happen to a society that became completely dependent on digital systems?"
+      ],
+      "tips": "Avoid answers that sound like a list of pros and cons with no conclusion; weigh them and say which matters more. On the question about essential services, think about who is left behind, such as older people, rural areas or people without bank accounts, as this adds depth. For the final speculative question, use conditionals ('If a major system failed, …'; 'were that to happen, …') and consider both the risks and the ways people might adapt."
+    },
+    {
+      "id": "advice-and-decision-making",
+      "typeCode": "IELTS_SPEAKING_PART3",
+      "title": "Advice and decision-making",
+      "difficulty": "HARD",
+      "tags": ["part-3", "advice", "decisions"],
+      "isPremium": true,
+      "questions": [
+        "Who do young people in your country usually turn to for advice about important decisions?",
+        "How is advice from friends different from advice given by professionals?",
+        "Why do people sometimes ignore good advice?",
+        "Is it wise to rely on online reviews and forums when making decisions? Why or why not?",
+        "Should parents make important decisions for their teenage children, or let them learn from their own mistakes?",
+        "Do you think people will rely more on artificial intelligence for advice in the future?"
+      ],
+      "tips": "Use this set to show a range of functions: describing patterns, comparing sources of advice, explaining behaviour and evaluating risk. When you explain why people ignore advice, offer more than one reason (pride, distrust, different priorities) and link them ('and on top of that'). On the parenting question, avoid an absolute answer; a conditional position ('it depends on how serious the consequences could be') often sounds the most mature. Speculate with caution and give a reason why your prediction might not come true."
+    }
+  ]
+}

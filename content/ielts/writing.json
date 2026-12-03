@@ -1,0 +1,264 @@
+{
+  "kind": "writing",
+  "items": [
+    {
+      "id": "sleep-by-age-group",
+      "typeCode": "IELTS_WRITING_TASK1_ACADEMIC",
+      "title": "Hours of sleep by age group",
+      "difficulty": "EASY",
+      "tags": ["academic", "task1", "bar chart", "health"],
+      "isPremium": false,
+      "prompt": "The chart below shows the average number of hours per night that people in six age groups in Country A slept in 2024. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.\n\nWrite at least 150 words.",
+      "chart": {
+        "type": "bar",
+        "title": "Average nightly sleep by age group, Country A, 2024",
+        "unit": "hours",
+        "yLabel": "Hours per night",
+        "categories": ["6–12 years", "13–17 years", "18–29 years", "30–44 years", "45–64 years", "65+ years"],
+        "series": [{ "name": "Hours of sleep", "values": [9.4, 7.6, 7.2, 6.6, 6.8, 7.4] }]
+      },
+      "sampleAnswer": "The bar chart compares the average amount of sleep that people in six age groups in Country A had each night in 2024.\n\nOverall, sleep fell steadily from childhood to early middle age and then recovered slightly in later life. Children were the only group to sleep for more than eight hours, while adults aged 30 to 44 slept the least.\n\nChildren aged 6 to 12 slept for an average of 9.4 hours a night, almost two hours more than teenagers aged 13 to 17, at 7.6 hours. The figure dropped again to 7.2 hours for young adults aged 18 to 29 and reached its lowest point, 6.6 hours, among those aged 30 to 44.\n\nAfter this, the trend reversed. People aged 45 to 64 slept slightly longer, at 6.8 hours, and those aged 65 and over averaged 7.4 hours, which was a little more than young adults and only 0.2 hours less than teenagers.\n\nIn short, the youngest group slept for the longest by a wide margin, whereas the difference between the other five groups was relatively small, at no more than one hour."
+    },
+    {
+      "id": "evening-course-enrolments",
+      "typeCode": "IELTS_WRITING_TASK1_ACADEMIC",
+      "title": "Evening course enrolments",
+      "difficulty": "MEDIUM",
+      "tags": ["academic", "task1", "bar chart", "education"],
+      "isPremium": false,
+      "prompt": "The chart below shows the number of students enrolled on five types of evening course at a community college in 2016 and 2024. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.\n\nWrite at least 150 words.",
+      "chart": {
+        "type": "bar",
+        "title": "Evening course enrolments at Hollin College, 2016 and 2024",
+        "unit": "students",
+        "yLabel": "Number of students",
+        "categories": ["Languages", "Computing", "Cookery", "Art and design", "Fitness"],
+        "series": [
+          { "name": "2016", "values": [340, 410, 120, 180, 260] },
+          { "name": "2024", "values": [395, 185, 230, 175, 430] }
+        ]
+      },
+      "sampleAnswer": "The bar chart compares the number of students enrolled on five types of evening course at Hollin College in 2016 and 2024.\n\nOverall, total enrolments rose from 1,310 to 1,415, but the popularity of individual subjects changed considerably. Computing fell from first place to fourth, while fitness moved to the top.\n\nThe most striking change was in computing, where enrolments more than halved, dropping from 410 to 185. By contrast, fitness classes attracted 430 students in 2024, up from 260 eight years earlier, and cookery almost doubled, climbing from 120 to 230.\n\nLanguages also grew, though more modestly, from 340 to 395 students, making them the second most popular choice in both years. Art and design was the only course whose numbers remained broadly stable, at 180 in 2016 and 175 in 2024, and it was the least popular subject in the later year.\n\nTaken together, the figures suggest that interest at the college has shifted away from technical skills and towards practical and leisure-based courses such as fitness and cookery."
+    },
+    {
+      "id": "national-park-visitors",
+      "typeCode": "IELTS_WRITING_TASK1_ACADEMIC",
+      "title": "Visitors to three national parks",
+      "difficulty": "MEDIUM",
+      "tags": ["academic", "task1", "line graph", "tourism"],
+      "isPremium": false,
+      "prompt": "The graph below shows the number of visitors to three national parks in Country B in each month of 2024. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.\n\nWrite at least 150 words.",
+      "chart": {
+        "type": "line",
+        "title": "Monthly visitors to three national parks in Country B, 2024",
+        "unit": "thousands",
+        "yLabel": "Visitors (thousands)",
+        "categories": ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"],
+        "series": [
+          { "name": "Highcrest (mountain)", "values": [52, 58, 41, 18, 14, 20, 26, 24, 15, 12, 22, 47] },
+          { "name": "Saltmarsh (coast)", "values": [6, 7, 10, 16, 28, 45, 63, 68, 37, 19, 9, 8] },
+          { "name": "Elderwood (forest)", "values": [9, 10, 18, 31, 35, 27, 25, 26, 30, 38, 17, 11] }
+        ]
+      },
+      "sampleAnswer": "The line graph shows how many people visited three national parks in Country B in each month of 2024.\n\nOverall, each park had a distinct seasonal pattern: the mountain park was busiest in winter, the coastal park in summer, and the forest park in spring and autumn. Saltmarsh recorded the highest monthly figure of the year.\n\nHighcrest, the mountain park, began the year with 52,000 visitors and peaked at 58,000 in February. Numbers then fell sharply to a low of 12,000 in October, apart from a small summer rise to 26,000 in July, before recovering to 47,000 in December.\n\nSaltmarsh showed almost the opposite trend. It attracted only 6,000 visitors in January, but numbers climbed steadily to 68,000 in August, the highest figure on the graph, and then dropped back to 8,000 by the end of the year.\n\nElderwood, the forest park, was the least seasonal of the three. Its visitor numbers rose from 9,000 in January to 35,000 in May, dipped to 25,000 in July and reached a second, higher peak of 38,000 in October, before falling to 11,000 in December."
+    },
+    {
+      "id": "first-home-buyer-age",
+      "typeCode": "IELTS_WRITING_TASK1_ACADEMIC",
+      "title": "Age of first-time home buyers",
+      "difficulty": "HARD",
+      "tags": ["academic", "task1", "line graph", "housing"],
+      "isPremium": true,
+      "prompt": "The graph below shows the average age at which people in three countries bought their first home between 1995 and 2025. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.\n\nWrite at least 150 words.",
+      "chart": {
+        "type": "line",
+        "title": "Average age of first-time home buyers, 1995–2025",
+        "unit": "years",
+        "yLabel": "Average age (years)",
+        "categories": ["1995", "2000", "2005", "2010", "2015", "2020", "2025"],
+        "series": [
+          { "name": "Country A", "values": [27, 28, 29, 31, 33, 34, 35] },
+          { "name": "Country B", "values": [30, 30, 31, 31, 32, 32, 33] },
+          { "name": "Country C", "values": [26, 25, 24, 26, 29, 31, 32] }
+        ]
+      }
+    },
+    {
+      "id": "island-resort-comparison",
+      "typeCode": "IELTS_WRITING_TASK1_ACADEMIC",
+      "title": "Four island resorts compared",
+      "difficulty": "HARD",
+      "tags": ["academic", "task1", "table", "tourism"],
+      "isPremium": true,
+      "prompt": "The table below gives information about visitor numbers, length of stay, daily spending and repeat visits at four island resorts in 2024. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.\n\nWrite at least 150 words.",
+      "chart": {
+        "type": "table",
+        "title": "Visitors and spending at four island resorts, 2024",
+        "columns": ["Resort", "Visitors (000s)", "Nights per stay", "Spend per day ($)", "Repeat visits (%)"],
+        "rows": [
+          ["Coral Point", 420, 4.5, 95, 38],
+          ["Seal Bay", 160, 9.2, 140, 61],
+          ["Palm Rock", 610, 3.1, 70, 22],
+          ["Westmere", 95, 11.8, 210, 74]
+        ]
+      },
+      "sampleAnswer": "The table compares four island resorts in terms of visitor numbers, length of stay, daily spending and the proportion of repeat visitors in 2024.\n\nOverall, the busiest resorts had the shortest stays, the lowest spending and the fewest returning guests, while the quietest resorts showed the opposite pattern.\n\nPalm Rock was by far the most popular destination, with 610,000 visitors, followed by Coral Point with 420,000. However, guests at Palm Rock stayed for only 3.1 nights on average and spent just $70 a day, and only 22% were repeat visitors. The equivalent figures for Coral Point were somewhat higher, at 4.5 nights, $95 and 38%.\n\nAt the other end of the scale, Westmere received only 95,000 visitors, but they stayed for 11.8 nights on average and spent $210 a day, three times as much as visitors to Palm Rock. Almost three quarters of its guests (74%) had been before. Seal Bay, with 160,000 visitors, fell between these extremes, with stays of 9.2 nights, daily spending of $140 and a repeat rate of 61%."
+    },
+    {
+      "id": "reusable-cup-scheme",
+      "typeCode": "IELTS_WRITING_TASK1_ACADEMIC",
+      "title": "A reusable cup scheme",
+      "difficulty": "MEDIUM",
+      "tags": ["academic", "task1", "process", "environment"],
+      "isPremium": false,
+      "prompt": "The diagram below shows how a reusable coffee cup scheme works in a city. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.\n\nWrite at least 150 words.",
+      "chart": {
+        "type": "process",
+        "title": "How a city-wide reusable coffee cup scheme works",
+        "cycle": true,
+        "steps": [
+          "Customer buys a drink in a reusable cup and pays a small deposit",
+          "Customer leaves the empty cup at any return point in the city",
+          "Cups are collected by electric van twice a day",
+          "Cups are washed at 85°C at a central cleaning unit",
+          "Each cup is inspected; damaged cups are sent for recycling",
+          "Clean cups are packed in boxes of 50 and stored",
+          "Boxes are delivered to partner cafés every morning"
+        ]
+      },
+      "sampleAnswer": "The diagram illustrates how a reusable coffee cup scheme operates across a city, from the moment a customer buys a drink to the point at which the cup returns to a café.\n\nOverall, the scheme is a continuous cycle of seven stages in which cups are used, returned, cleaned and checked before being redistributed. Only damaged cups leave the cycle.\n\nThe process begins when a customer buys a drink in a reusable cup and pays a small deposit. Once the drink is finished, the customer leaves the empty cup at any of the return points around the city. These cups are then collected twice a day by electric vans and taken to a central cleaning unit, where they are washed at 85°C.\n\nAfter washing, each cup is inspected. Any that are damaged are removed and sent for recycling, while the rest are packed into boxes of 50 and stored. Finally, the boxes are delivered to partner cafés every morning, so that the cups are ready to be used again by new customers and the cycle can begin once more."
+    },
+    {
+      "id": "night-roadworks-complaint",
+      "typeCode": "IELTS_WRITING_TASK1_GENERAL",
+      "title": "Complaint about night-time roadworks",
+      "difficulty": "MEDIUM",
+      "tags": ["general-training", "task1", "formal", "complaint"],
+      "isPremium": false,
+      "prompt": "For the past three weeks, road repairs have been carried out at night on the street where you live.\n\nWrite a letter to the local council. In your letter:\n• describe the work and when it takes place\n• explain how it is affecting you and your household\n• say what you would like the council to do\n\nWrite at least 150 words.\n\nYou do NOT need to write any addresses.\n\nBegin your letter as follows:\n\nDear Sir or Madam,",
+      "sampleAnswer": "Dear Sir or Madam,\n\nI am writing to complain about the road repairs that have been taking place at night on Linden Grove, where I live, for the past three weeks.\n\nThe work involves breaking up and resurfacing the road, and it is carried out every night from around 11 p.m. until 5 a.m. Heavy drills are used throughout this period, and floodlights shine directly into the bedrooms of the houses nearest the site.\n\nThis has had a serious effect on my household. My husband and I both start work early, and we have been managing only four or five hours of sleep a night. Our two young children are also waking repeatedly, and their teachers have noticed that they are tired in class. Furthermore, residents were given no warning before the work began.\n\nI appreciate that the repairs are necessary, but I would ask the council to move the noisiest work to daytime hours or, at the very least, to stop by midnight. I would also like to know when the project is expected to finish.\n\nI look forward to hearing from you.\n\nYours faithfully,\nAmira Hassan"
+    },
+    {
+      "id": "course-timetable-change",
+      "typeCode": "IELTS_WRITING_TASK1_GENERAL",
+      "title": "Request about a changed course timetable",
+      "difficulty": "HARD",
+      "tags": ["general-training", "task1", "formal", "request"],
+      "isPremium": true,
+      "prompt": "You have enrolled on a part-time evening course at a local college. The college has just changed the timetable, and the new class times clash with your work.\n\nWrite a letter to the course administrator. In your letter:\n• give details of the course and the change to the timetable\n• explain why the new times are a problem for you\n• ask what options are available to you\n\nWrite at least 150 words.\n\nYou do NOT need to write any addresses.\n\nBegin your letter as follows:\n\nDear Sir or Madam,"
+    },
+    {
+      "id": "park-clean-up-day",
+      "typeCode": "IELTS_WRITING_TASK1_GENERAL",
+      "title": "Asking a neighbour to help with a clean-up day",
+      "difficulty": "MEDIUM",
+      "tags": ["general-training", "task1", "semi-formal", "community"],
+      "isPremium": false,
+      "prompt": "You are organising a clean-up day for the park near your home and would like your neighbours to take part.\n\nWrite a letter to a neighbour you do not know well. In your letter:\n• explain what you are planning and why\n• say what kind of help you need\n• suggest a time when you could meet to discuss it\n\nWrite at least 150 words.\n\nYou do NOT need to write any addresses.\n\nBegin your letter as follows:\n\nDear …,"
+    },
+    {
+      "id": "training-course-feedback",
+      "typeCode": "IELTS_WRITING_TASK1_GENERAL",
+      "title": "Letter to your manager about a training course",
+      "difficulty": "MEDIUM",
+      "tags": ["general-training", "task1", "semi-formal", "work"],
+      "isPremium": true,
+      "prompt": "Your company recently paid for you to attend a two-day training course.\n\nWrite a letter to your manager. In your letter:\n• describe the course you attended\n• explain what you learned from it\n• say whether you would recommend it for other members of staff\n\nWrite at least 150 words.\n\nYou do NOT need to write any addresses.\n\nBegin your letter as follows:\n\nDear …,",
+      "sampleAnswer": "Dear Ms Clarke,\n\nThank you for arranging for me to attend the two-day project management course in Leeds last week. I thought you might like to hear how it went.\n\nThe course was run by a training company that specialises in the construction industry, and there were about fifteen participants from different firms. The first day covered planning and budgeting, while the second focused on managing risk and leading a team.\n\nI found the session on risk particularly useful. We practised identifying problems at the start of a project rather than reacting to them later, and I have already begun using the checklist we were given on the Harbour Road contract. I also picked up some practical tips on running shorter, more focused meetings.\n\nOn the whole, I would recommend the course to other site supervisors, especially those who have recently been promoted. However, it might be less suitable for more experienced managers, as some of the material was quite basic.\n\nIf it would be helpful, I would be happy to share my notes at the next team meeting.\n\nYours sincerely,\nDaniel Osei"
+    },
+    {
+      "id": "looking-after-a-flat",
+      "typeCode": "IELTS_WRITING_TASK1_GENERAL",
+      "title": "Asking a friend to look after your flat",
+      "difficulty": "EASY",
+      "tags": ["general-training", "task1", "informal", "home"],
+      "isPremium": false,
+      "prompt": "You are going abroad for two weeks, and a friend has agreed to stay in your flat while you are away.\n\nWrite a letter to your friend. In your letter:\n• explain what they need to do while you are away\n• tell them about anything they should be careful about\n• say how you would like to thank them\n\nWrite at least 150 words.\n\nYou do NOT need to write any addresses.\n\nBegin your letter as follows:\n\nDear …,",
+      "sampleAnswer": "Dear Sam,\n\nI can't thank you enough for agreeing to stay at my place while I'm in Portugal. It's a huge weight off my mind!\n\nThere isn't much to do, I promise. The most important thing is the plants on the balcony, which need a good watering every other evening, or every day if it gets really hot. Could you also put the bins out on Thursday nights and pick up any post from the mat? Just leave it on the kitchen table and I'll sort through it when I'm back.\n\nThere are a couple of things to watch out for. The front door sticks a bit, so you have to pull it firmly towards you before you turn the key. Also, the shower takes ages to warm up, so don't panic if it runs cold for the first minute or so.\n\nAs a thank-you, I'd love to take you out for dinner at that Lebanese place you keep talking about once I'm home. And of course, help yourself to anything in the fridge!\n\nHave a lovely fortnight, and text me if anything goes wrong.\n\nLove,\nPriya"
+    },
+    {
+      "id": "missing-a-friends-wedding",
+      "typeCode": "IELTS_WRITING_TASK1_GENERAL",
+      "title": "Missing an old friend's wedding",
+      "difficulty": "EASY",
+      "tags": ["general-training", "task1", "informal", "friends"],
+      "isPremium": false,
+      "prompt": "An old school friend has invited you to their wedding, but you will not be able to go.\n\nWrite a letter to your friend. In your letter:\n• congratulate them on their news\n• explain why you cannot attend the wedding\n• suggest another way you could celebrate together\n\nWrite at least 150 words.\n\nYou do NOT need to write any addresses.\n\nBegin your letter as follows:\n\nDear …,"
+    },
+    {
+      "id": "environmental-food-labels",
+      "typeCode": "IELTS_WRITING_TASK2",
+      "title": "Environmental labels on food",
+      "difficulty": "HARD",
+      "tags": ["task2", "opinion", "environment"],
+      "isPremium": false,
+      "prompt": "Some people think that all food products should carry a label showing how much damage their production causes to the environment, in the same way that labels already show nutritional information.\n\nTo what extent do you agree or disagree?\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.\n\nWrite at least 250 words.",
+      "sampleAnswer": "Most packaged food today lists its calories, fat and sugar, and it has been suggested that it should also show its environmental cost. I largely agree with this proposal, although I believe it will only work if the labels are simple and based on a single, trusted standard.\n\nThe strongest argument in favour is that consumers currently have almost no way of judging the environmental impact of what they buy. Two packets of coffee or two cuts of meat may look identical on the shelf, yet one may have required far more water, land or fuel to produce than the other. A clear label, perhaps a colour-coded score from A to E, would allow shoppers to make an informed choice in seconds. Nutritional labelling offers a useful comparison: when the sugar or salt content of a product is displayed prominently, manufacturers often have an incentive to reduce it.\n\nA second benefit is the pressure such labels would place on producers. If a company knew that a poor rating could cost it sales, it would have a strong reason to cut waste, switch to cleaner energy or source its ingredients more locally. In this way, the labels could change the behaviour of entire industries rather than just that of individual shoppers.\n\nNevertheless, there are real difficulties. Measuring the impact of a product is complex, and different methods can produce very different results. If every country or retailer used its own system, consumers would soon be confused, and some companies might exploit this confusion to make misleading claims. For this reason, any scheme would need to be designed and monitored by an independent body.\n\nIn conclusion, I agree that food should carry environmental labels, provided that a single, reliable rating system is introduced. Without that safeguard, the labels could do more harm than good."
+    },
+    {
+      "id": "daily-limits-on-tourists",
+      "typeCode": "IELTS_WRITING_TASK2",
+      "title": "Daily limits on tourist numbers",
+      "difficulty": "MEDIUM",
+      "tags": ["task2", "opinion", "tourism"],
+      "isPremium": true,
+      "prompt": "Some of the world's most popular tourist sites are now so crowded that they are being damaged. Some people believe that these places should strictly limit the number of visitors allowed each day, even if this means that many people will never be able to visit them.\n\nTo what extent do you agree or disagree?\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.\n\nWrite at least 250 words."
+    },
+    {
+      "id": "ai-tools-in-schools",
+      "typeCode": "IELTS_WRITING_TASK2",
+      "title": "AI writing tools in schools",
+      "difficulty": "MEDIUM",
+      "tags": ["task2", "discuss both views", "education", "technology"],
+      "isPremium": true,
+      "prompt": "Some people believe that students should be allowed to use artificial intelligence tools to help them research and write their school assignments. Others think these tools should be banned because they stop students from developing their own skills.\n\nDiscuss both these views and give your own opinion.\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.\n\nWrite at least 250 words.",
+      "sampleAnswer": "Artificial intelligence tools that can summarise information and draft whole essays in seconds are now widely available, and schools are divided over how to respond. While some argue that students should be free to use them, others want them banned. In my view, a complete ban is neither realistic nor desirable, but their use must be carefully structured.\n\nThose who support a ban have a serious point. Writing an essay is not simply a way of producing a finished text; it is how students learn to organise ideas, weigh evidence and express themselves precisely. If a program does this work for them, they may hand in polished assignments while understanding very little. There is also the question of fairness, since teachers can no longer be sure whose work they are marking.\n\nOn the other hand, supporters of these tools point out that AI will be part of almost every workplace that today's students enter. Just as calculators did not end the teaching of mathematics, AI need not end the teaching of writing. Used well, it can explain a difficult concept in simpler terms, suggest sources a student had not considered, or point out weaknesses in a draft, much as a patient tutor would.\n\nPersonally, I find the second view more convincing, provided that schools set clear rules. Students could be allowed to use AI for research and feedback, but be required to write their final work themselves, perhaps partly in class. Teachers could also assess the process rather than only the product, for example by asking students to explain how their ideas developed.\n\nIn conclusion, although concerns about lost skills are justified, banning AI would leave students unprepared for the future. The better approach is to teach them to use it responsibly."
+    },
+    {
+      "id": "staying-or-moving-away",
+      "typeCode": "IELTS_WRITING_TASK2",
+      "title": "Staying in your home town or moving away",
+      "difficulty": "EASY",
+      "tags": ["task2", "discuss both views", "lifestyle"],
+      "isPremium": false,
+      "prompt": "Some people believe it is best to spend their whole life in the town where they grew up, close to family and old friends. Others think that living in several different places during their life makes people more independent and open-minded.\n\nDiscuss both these views and give your own opinion.\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.\n\nWrite at least 250 words."
+    },
+    {
+      "id": "cashless-payments",
+      "typeCode": "IELTS_WRITING_TASK2",
+      "title": "The move towards cashless payments",
+      "difficulty": "MEDIUM",
+      "tags": ["task2", "advantages and disadvantages", "money", "technology"],
+      "isPremium": false,
+      "prompt": "In many countries, cash is rapidly being replaced by card and mobile phone payments, and some shops no longer accept coins and notes at all.\n\nDo the advantages of this development outweigh the disadvantages?\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.\n\nWrite at least 250 words."
+    },
+    {
+      "id": "loneliness-young-adults",
+      "typeCode": "IELTS_WRITING_TASK2",
+      "title": "Loneliness among young adults",
+      "difficulty": "MEDIUM",
+      "tags": ["task2", "causes and solutions", "society"],
+      "isPremium": false,
+      "prompt": "In many cities, a growing number of young adults say that they often feel lonely, even though they are more connected online than any previous generation.\n\nWhat are the causes of this problem, and what can be done to solve it?\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.\n\nWrite at least 250 words.",
+      "sampleAnswer": "Although young people today can contact hundreds of friends instantly, many say that they feel isolated. This essay will examine why this is the case and suggest some ways in which the situation could be improved.\n\nOne major cause is that online contact has replaced face-to-face meetings for many young adults. Messaging and social media make it easy to stay in touch, but these exchanges are often brief and superficial, and they rarely provide the sense of being understood that comes from spending time together. Moreover, social media tends to show other people's lives at their most exciting, which can leave users feeling that they are missing out. A second cause is the instability of modern city life. Many young people move away from home to study or work, rent short-term accommodation and change jobs frequently, so they have little opportunity to build lasting relationships with neighbours or colleagues.\n\nThere are, however, several ways to tackle the problem. Local authorities could invest in affordable spaces where people can meet regularly around a shared interest, such as sports clubs, community gardens or evening classes. Activities of this kind work well because friendships tend to develop through repeated contact rather than one-off events. Employers and universities also have a role to play, for instance by organising mentoring schemes or social groups for new arrivals. Finally, individuals themselves can make a difference by limiting their screen time and making a conscious effort to see friends in person.\n\nIn conclusion, loneliness among young adults stems largely from superficial online contact and the unsettled nature of urban life. Although there is no single solution, providing more places and opportunities for regular, face-to-face contact would go a long way towards addressing it."
+    },
+    {
+      "id": "villages-losing-services",
+      "typeCode": "IELTS_WRITING_TASK2",
+      "title": "Villages losing local services",
+      "difficulty": "HARD",
+      "tags": ["task2", "problems and solutions", "rural life"],
+      "isPremium": true,
+      "prompt": "In many countries, small towns and villages are losing their banks, post offices and shops as these services move online or to larger towns.\n\nWhat problems does this cause for local residents? How could these problems be solved?\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.\n\nWrite at least 250 words."
+    },
+    {
+      "id": "spending-on-pets",
+      "typeCode": "IELTS_WRITING_TASK2",
+      "title": "Spending on pets",
+      "difficulty": "EASY",
+      "tags": ["task2", "two-part question", "animals"],
+      "isPremium": false,
+      "prompt": "In many countries, people are spending far more money on their pets than in the past, on items such as luxury food, clothing and expensive medical treatment.\n\nWhy is this happening? Is this a positive or negative development?\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.\n\nWrite at least 250 words."
+    }
+  ]
+}

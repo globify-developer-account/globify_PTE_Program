@@ -229,6 +229,25 @@ export function rawToBand(
   throw new Error(`rawToBand does not apply to the ${section} section — it is assessed on criteria.`)
 }
 
+/**
+ * A band estimate for one practice task rather than a whole section.
+ *
+ * A task is a slice of the 40-question paper, so its rate of correct answers
+ * is scaled up to 40 and read off the same table. Six right out of eight
+ * reports what thirty right out of forty would earn. It is coarse — one task
+ * is a small sample — which is why it is only ever shown as an estimate.
+ */
+export function estimateTaskBand(
+  section: PteSection,
+  variant: IeltsVariant | null,
+  raw: number,
+  max: number,
+): number {
+  if (!(max > 0)) return BAND_MIN
+  const ratio = Math.min(1, Math.max(0, raw / max))
+  return rawToBand(section, variant, Math.round(ratio * ITEMS_PER_SECTION))
+}
+
 /** Formats a band the way IELTS reports it: one decimal place, always. */
 export function formatBand(band: number): string {
   return clampBand(band).toFixed(1)

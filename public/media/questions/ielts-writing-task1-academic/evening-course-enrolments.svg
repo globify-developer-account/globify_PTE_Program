@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="Evening course enrolments at Hollin College, 2016 and 2024">
+<rect width="800" height="500" fill="#ffffff"/>
+<text x="400" y="38" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="21" font-weight="600" fill="#0f172a" text-anchor="middle">Evening course enrolments at Hollin College, 2016 and 2024</text>
+<line x1="90" x2="760" y1="405" y2="405" stroke="#e2e8f0"/>
+<text x="80" y="410" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="13" fill="#475569" text-anchor="end">0</text>
+<line x1="90" x2="760" y1="338" y2="338" stroke="#e2e8f0"/>
+<text x="80" y="343" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="13" fill="#475569" text-anchor="end">100</text>
+<line x1="90" x2="760" y1="271" y2="271" stroke="#e2e8f0"/>
+<text x="80" y="276" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="13" fill="#475569" text-anchor="end">200</text>
+<line x1="90" x2="760" y1="204" y2="204" stroke="#e2e8f0"/>
+<text x="80" y="209" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="13" fill="#475569" text-anchor="end">300</text>
+<line x1="90" x2="760" y1="137" y2="137" stroke="#e2e8f0"/>
+<text x="80" y="142" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="13" fill="#475569" text-anchor="end">400</text>
+<line x1="90" x2="760" y1="70" y2="70" stroke="#e2e8f0"/>
+<text x="80" y="75" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="13" fill="#475569" text-anchor="end">500</text>
+<line x1="90" x2="760" y1="405" y2="405" stroke="#475569"/>
+<text x="22" y="237.5" transform="rotate(-90 22 237.5)" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="14" fill="#475569" text-anchor="middle">Number of students</text>
+<rect x="109.8" y="177.2" width="46.2" height="227.8" rx="2" fill="#2e5bff"/>
+<text x="132.9" y="171.2" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="12" fill="#0f172a" text-anchor="middle">340</text>
+<rect x="158" y="140.3" width="46.2" height="264.7" rx="2" fill="#e8590c"/>
+<text x="181.1" y="134.3" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="12" fill="#0f172a" text-anchor="middle">395</text>
+<rect x="243.8" y="130.3" width="46.2" height="274.7" rx="2" fill="#2e5bff"/>
+<text x="266.9" y="124.3" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="12" fill="#0f172a" text-anchor="middle">410</text>
+<rect x="292" y="281.1" width="46.2" height="124" rx="2" fill="#e8590c"/>
+<text x="315.1" y="275.1" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="12" fill="#0f172a" text-anchor="middle">185</text>
+<rect x="377.8" y="324.6" width="46.2" height="80.4" rx="2" fill="#2e5bff"/>
+<text x="400.9" y="318.6" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="12" fill="#0f172a" text-anchor="middle">120</text>
+<rect x="426" y="250.9" width="46.2" height="154.1" rx="2" fill="#e8590c"/>
+<text x="449.1" y="244.9" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="12" fill="#0f172a" text-anchor="middle">230</text>
+<rect x="511.8" y="284.4" width="46.2" height="120.6" rx="2" fill="#2e5bff"/>
+<text x="534.9" y="278.4" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="12" fill="#0f172a" text-anchor="middle">180</text>
+<rect x="560" y="287.8" width="46.2" height="117.3" rx="2" fill="#e8590c"/>
+<text x="583.1" y="281.8" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="12" fill="#0f172a" text-anchor="middle">175</text>
+<rect x="645.8" y="230.8" width="46.2" height="174.2" rx="2" fill="#2e5bff"/>
+<text x="668.9" y="224.8" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="12" fill="#0f172a" text-anchor="middle">260</text>
+<rect x="694" y="116.9" width="46.2" height="288.1" rx="2" fill="#e8590c"/>
+<text x="717.1" y="110.9" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="12" fill="#0f172a" text-anchor="middle">430</text>
+<text x="157" y="427" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="13" fill="#475569" text-anchor="middle">Languages</text>
+<text x="291" y="427" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="13" fill="#475569" text-anchor="middle">Computing</text>
+<text x="425" y="427" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="13" fill="#475569" text-anchor="middle">Cookery</text>
+<text x="559" y="427" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="13" fill="#475569" text-anchor="middle">Art and design</text>
+<text x="693" y="427" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="13" fill="#475569" text-anchor="middle">Fitness</text>
+<rect x="230" y="467" width="14" height="14" rx="3" fill="#2e5bff"/><text x="252" y="478" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="14" fill="#475569">2016</text>
+<rect x="400" y="467" width="14" height="14" rx="3" fill="#e8590c"/><text x="422" y="478" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="14" fill="#475569">2024</text>
+</svg>

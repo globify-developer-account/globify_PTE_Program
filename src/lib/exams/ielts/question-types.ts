@@ -12,10 +12,9 @@ import type { IeltsVariant, PteSection } from '@prisma/client'
  * unique lookup across both exams and every log line says which exam it came
  * from without a join.
  *
- * `implemented` marks the types whose renderer exists today. The rest are
- * defined here because the catalogue is the contract the content team works
- * against, but they are deliberately not seeded yet — the practice engine
- * shows an explicit "not supported" notice rather than a broken task.
+ * `implemented` marks the types whose renderer exists. Every type has one
+ * now; the flag stays so a future type can be catalogued before it is built,
+ * without the seed putting a task in front of students that cannot be drawn.
  */
 
 export const IELTS_QUESTION_TYPE_CODES = [
@@ -49,16 +48,18 @@ export const IELTS_QUESTION_TYPE_CODES = [
 export type IeltsQuestionTypeCode = (typeof IELTS_QUESTION_TYPE_CODES)[number]
 
 /**
- * Renderer keys the IELTS tasks need. Three of them are existing PTE renderers
- * reused as-is; the rest are new. They share one key space with the PTE
+ * Renderer keys the IELTS tasks need. Writing reuses the PTE writing renderer
+ * as-is; the rest are IELTS's own. They share one key space with the PTE
  * renderers so the practice engine keeps a single dispatch table.
+ *
+ * Multiple choice does not reuse the PTE choice renderer: an IELTS multiple
+ * choice task is several questions on one passage or recording, not one.
  */
 export type IeltsRendererKey =
   // Reused unchanged from the PTE engine.
   | 'writing-text'
-  | 'choice-single'
-  | 'choice-multiple'
-  // New for IELTS.
+  // IELTS's own.
+  | 'ielts-mcq'
   | 'ielts-tfng'
   | 'ielts-matching'
   | 'ielts-completion'
@@ -177,7 +178,7 @@ export const IELTS_QUESTION_TYPES: IeltsQuestionTypeDefinition[] = [
     autoScorable: false,
     wordLimitMin: null,
     taskWeight: 1,
-    implemented: false,
+    implemented: true,
     displayOrder: 4,
   },
   {
@@ -196,7 +197,7 @@ export const IELTS_QUESTION_TYPES: IeltsQuestionTypeDefinition[] = [
     autoScorable: false,
     wordLimitMin: null,
     taskWeight: 1,
-    implemented: false,
+    implemented: true,
     displayOrder: 5,
   },
   {
@@ -215,7 +216,7 @@ export const IELTS_QUESTION_TYPES: IeltsQuestionTypeDefinition[] = [
     autoScorable: false,
     wordLimitMin: null,
     taskWeight: 1,
-    implemented: false,
+    implemented: true,
     displayOrder: 6,
   },
 
@@ -236,7 +237,7 @@ export const IELTS_QUESTION_TYPES: IeltsQuestionTypeDefinition[] = [
     autoScorable: true,
     wordLimitMin: null,
     taskWeight: 1,
-    implemented: false,
+    implemented: true,
     displayOrder: 7,
   },
   {
@@ -255,7 +256,7 @@ export const IELTS_QUESTION_TYPES: IeltsQuestionTypeDefinition[] = [
     autoScorable: true,
     wordLimitMin: null,
     taskWeight: 1,
-    implemented: false,
+    implemented: true,
     displayOrder: 8,
   },
   {
@@ -274,7 +275,7 @@ export const IELTS_QUESTION_TYPES: IeltsQuestionTypeDefinition[] = [
     autoScorable: true,
     wordLimitMin: null,
     taskWeight: 1,
-    implemented: false,
+    implemented: true,
     displayOrder: 9,
   },
   {
@@ -293,7 +294,7 @@ export const IELTS_QUESTION_TYPES: IeltsQuestionTypeDefinition[] = [
     autoScorable: true,
     wordLimitMin: null,
     taskWeight: 1,
-    implemented: false,
+    implemented: true,
     displayOrder: 10,
   },
   {
@@ -312,7 +313,7 @@ export const IELTS_QUESTION_TYPES: IeltsQuestionTypeDefinition[] = [
     autoScorable: true,
     wordLimitMin: null,
     taskWeight: 1,
-    implemented: false,
+    implemented: true,
     displayOrder: 11,
   },
   {
@@ -331,7 +332,7 @@ export const IELTS_QUESTION_TYPES: IeltsQuestionTypeDefinition[] = [
     autoScorable: true,
     wordLimitMin: null,
     taskWeight: 1,
-    implemented: false,
+    implemented: true,
     displayOrder: 12,
   },
   {
@@ -351,7 +352,7 @@ export const IELTS_QUESTION_TYPES: IeltsQuestionTypeDefinition[] = [
     autoScorable: true,
     wordLimitMin: null,
     taskWeight: 1,
-    implemented: false,
+    implemented: true,
     displayOrder: 13,
   },
   {
@@ -370,7 +371,7 @@ export const IELTS_QUESTION_TYPES: IeltsQuestionTypeDefinition[] = [
     autoScorable: true,
     wordLimitMin: null,
     taskWeight: 1,
-    implemented: false,
+    implemented: true,
     displayOrder: 14,
   },
   {
@@ -379,7 +380,7 @@ export const IELTS_QUESTION_TYPES: IeltsQuestionTypeDefinition[] = [
     shortName: 'RMC',
     section: 'READING',
     variant: null,
-    renderer: 'choice-single',
+    renderer: 'ielts-mcq',
     description: 'Choose the best answer from the options given.',
     skills: ['detailReading', 'inference'],
     defaultTimeLimitSeconds: null,
@@ -389,7 +390,7 @@ export const IELTS_QUESTION_TYPES: IeltsQuestionTypeDefinition[] = [
     autoScorable: true,
     wordLimitMin: null,
     taskWeight: 1,
-    implemented: false,
+    implemented: true,
     displayOrder: 15,
   },
   {
@@ -408,7 +409,7 @@ export const IELTS_QUESTION_TYPES: IeltsQuestionTypeDefinition[] = [
     autoScorable: true,
     wordLimitMin: null,
     taskWeight: 1,
-    implemented: false,
+    implemented: true,
     displayOrder: 16,
   },
 
@@ -429,7 +430,7 @@ export const IELTS_QUESTION_TYPES: IeltsQuestionTypeDefinition[] = [
     autoScorable: true,
     wordLimitMin: null,
     taskWeight: 1,
-    implemented: false,
+    implemented: true,
     displayOrder: 17,
   },
   {
@@ -438,7 +439,7 @@ export const IELTS_QUESTION_TYPES: IeltsQuestionTypeDefinition[] = [
     shortName: 'LMC',
     section: 'LISTENING',
     variant: null,
-    renderer: 'choice-single',
+    renderer: 'ielts-mcq',
     description: 'Choose the best answer from the options given as you listen.',
     skills: ['listeningDetail', 'inference'],
     defaultTimeLimitSeconds: null,
@@ -448,7 +449,7 @@ export const IELTS_QUESTION_TYPES: IeltsQuestionTypeDefinition[] = [
     autoScorable: true,
     wordLimitMin: null,
     taskWeight: 1,
-    implemented: false,
+    implemented: true,
     displayOrder: 18,
   },
   {
@@ -467,7 +468,7 @@ export const IELTS_QUESTION_TYPES: IeltsQuestionTypeDefinition[] = [
     autoScorable: true,
     wordLimitMin: null,
     taskWeight: 1,
-    implemented: false,
+    implemented: true,
     displayOrder: 19,
   },
   {
@@ -486,7 +487,7 @@ export const IELTS_QUESTION_TYPES: IeltsQuestionTypeDefinition[] = [
     autoScorable: true,
     wordLimitMin: null,
     taskWeight: 1,
-    implemented: false,
+    implemented: true,
     displayOrder: 20,
   },
   {
@@ -505,7 +506,7 @@ export const IELTS_QUESTION_TYPES: IeltsQuestionTypeDefinition[] = [
     autoScorable: true,
     wordLimitMin: null,
     taskWeight: 1,
-    implemented: false,
+    implemented: true,
     displayOrder: 21,
   },
 ]

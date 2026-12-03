@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="Average nightly sleep by age group, Country A, 2024">
+<rect width="800" height="500" fill="#ffffff"/>
+<text x="400" y="38" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="21" font-weight="600" fill="#0f172a" text-anchor="middle">Average nightly sleep by age group, Country A, 2024</text>
+<line x1="90" x2="760" y1="405" y2="405" stroke="#e2e8f0"/>
+<text x="80" y="410" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="13" fill="#475569" text-anchor="end">0</text>
+<line x1="90" x2="760" y1="338" y2="338" stroke="#e2e8f0"/>
+<text x="80" y="343" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="13" fill="#475569" text-anchor="end">2</text>
+<line x1="90" x2="760" y1="271" y2="271" stroke="#e2e8f0"/>
+<text x="80" y="276" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="13" fill="#475569" text-anchor="end">4</text>
+<line x1="90" x2="760" y1="204" y2="204" stroke="#e2e8f0"/>
+<text x="80" y="209" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="13" fill="#475569" text-anchor="end">6</text>
+<line x1="90" x2="760" y1="137" y2="137" stroke="#e2e8f0"/>
+<text x="80" y="142" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="13" fill="#475569" text-anchor="end">8</text>
+<line x1="90" x2="760" y1="70" y2="70" stroke="#e2e8f0"/>
+<text x="80" y="75" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="13" fill="#475569" text-anchor="end">10</text>
+<line x1="90" x2="760" y1="405" y2="405" stroke="#475569"/>
+<text x="22" y="237.5" transform="rotate(-90 22 237.5)" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="14" fill="#475569" text-anchor="middle">Hours per night</text>
+<rect x="106.6" y="90.1" width="78.4" height="314.9" rx="2" fill="#2e5bff"/>
+<text x="145.8" y="84.1" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="12" fill="#0f172a" text-anchor="middle">9.4</text>
+<rect x="218.3" y="150.4" width="78.4" height="254.6" rx="2" fill="#2e5bff"/>
+<text x="257.5" y="144.4" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="12" fill="#0f172a" text-anchor="middle">7.6</text>
+<rect x="330" y="163.8" width="78.4" height="241.2" rx="2" fill="#2e5bff"/>
+<text x="369.2" y="157.8" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="12" fill="#0f172a" text-anchor="middle">7.2</text>
+<rect x="441.6" y="183.9" width="78.4" height="221.1" rx="2" fill="#2e5bff"/>
+<text x="480.8" y="177.9" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="12" fill="#0f172a" text-anchor="middle">6.6</text>
+<rect x="553.3" y="177.2" width="78.4" height="227.8" rx="2" fill="#2e5bff"/>
+<text x="592.5" y="171.2" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="12" fill="#0f172a" text-anchor="middle">6.8</text>
+<rect x="665" y="157.1" width="78.4" height="247.9" rx="2" fill="#2e5bff"/>
+<text x="704.2" y="151.1" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="12" fill="#0f172a" text-anchor="middle">7.4</text>
+<text x="145.8" y="427" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="13" fill="#475569" text-anchor="middle">6–12 years</text>
+<text x="257.5" y="427" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="13" fill="#475569" text-anchor="middle">13–17 years</text>
+<text x="369.2" y="427" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="13" fill="#475569" text-anchor="middle">18–29 years</text>
+<text x="480.8" y="427" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="13" fill="#475569" text-anchor="middle">30–44 years</text>
+<text x="592.5" y="427" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="13" fill="#475569" text-anchor="middle">45–64 years</text>
+<text x="704.2" y="427" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="13" fill="#475569" text-anchor="middle">65+ years</text>
+
+</svg>

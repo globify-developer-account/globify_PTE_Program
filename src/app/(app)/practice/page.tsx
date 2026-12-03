@@ -47,7 +47,7 @@ export default async function PracticePage() {
           <div className="min-w-0">
             <p className="text-sm font-medium text-navy-900">Preparing for IELTS instead?</p>
             <p className="mt-1 text-xs text-ink-500">
-              IELTS Writing Task 1 and Task 2 are scored against the four official criteria and reported as a band.
+              Listening, Reading, Writing and Speaking, in Academic or General Training, each reported as a band.
             </p>
           </div>
           <Link

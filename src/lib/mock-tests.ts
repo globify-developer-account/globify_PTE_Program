@@ -3,7 +3,7 @@ import type { PteSection, Prisma } from '@prisma/client'
 import { prisma } from './db'
 import { assertPremiumContent, assertQuota, consumeQuota, getEntitlements, type Entitlements } from './access'
 import { badRequest, notFound } from './http'
-import { toPublicQuestion, type PublicQuestion } from './practice'
+import { publicQuestionSelect, toPublicQuestion, type PublicQuestion } from './practice'
 import { SECTIONS } from './pte/question-types'
 import { notifyUser, NOTIFICATION_TYPES } from './notifications'
 import { refreshProgressForAttempt } from './progress'
@@ -155,34 +155,9 @@ export async function loadMockRun(sessionId: string, userId: string): Promise<Mo
   }
 }
 
-const questionSelectForMock = {
-  id: true,
-  code: true,
-  title: true,
-  prompt: true,
-  passage: true,
-  imageUrl: true,
-  audioUrl: true,
-  audioTranscript: true,
-  options: true,
-  difficulty: true,
-  timeLimitSeconds: true,
-  preparationSeconds: true,
-  wordLimitMin: true,
-  wordLimitMax: true,
-  isPremium: true,
-  questionType: {
-    select: {
-      code: true,
-      name: true,
-      shortName: true,
-      section: true,
-      renderer: true,
-      defaultTimeLimitSeconds: true,
-      defaultPreparationSeconds: true,
-    },
-  },
-} satisfies Prisma.QuestionSelect
+// A mock question reaches the browser through toPublicQuestion, exactly like a
+// practice one, so it is read with the same select.
+const questionSelectForMock = publicQuestionSelect
 
 // --- finishing ----------------------------------------------------------------
 

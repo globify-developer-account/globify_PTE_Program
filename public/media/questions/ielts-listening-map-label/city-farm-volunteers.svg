@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" width="800" height="520" role="img" aria-label="Hollybrook City Farm">
+<rect width="800" height="520" fill="#ffffff"/>
+<text x="400" y="38" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="21" font-weight="600" fill="#0f172a" text-anchor="middle">Hollybrook City Farm</text>
+<rect x="79" y="64" width="642" height="428" fill="#fbfdff" stroke="#cbd5e1" stroke-width="1.5"/>
+<rect x="81" y="66" width="210" height="103" rx="6" fill="#dcfce7" stroke="#4ade80" stroke-width="1.5"/>
+<text x="186" y="122.5" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="13.5" fill="#0f172a" text-anchor="middle">Orchard</text>
+<rect x="295" y="66" width="210" height="103" rx="6" fill="#e8eefc" stroke="#5b7bd5" stroke-width="1.5"/>
+<circle cx="400" cy="117.5" r="15" fill="#ffffff" stroke="#0f172a" stroke-width="2"/>
+<text x="400" y="123.5" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#0f172a" text-anchor="middle">A</text>
+<rect x="509" y="66" width="210" height="103" rx="6" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="614" y="122.5" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="13.5" fill="#0f172a" text-anchor="middle">Polytunnels</text>
+<rect x="81" y="173" width="156.5" height="103" rx="6" fill="#dbeafe" stroke="#60a5fa" stroke-width="1.5"/>
+<text x="159.3" y="229.5" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="13.5" fill="#0f172a" text-anchor="middle">Duck pond</text>
+<rect x="241.5" y="173" width="103" height="103" rx="6" fill="#e8eefc" stroke="#5b7bd5" stroke-width="1.5"/>
+<circle cx="293" cy="224.5" r="15" fill="#ffffff" stroke="#0f172a" stroke-width="2"/>
+<text x="293" y="230.5" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#0f172a" text-anchor="middle">B</text>
+<rect x="348.5" y="173" width="103" height="317" rx="6" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="400" y="336.5" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="13.5" fill="#0f172a" text-anchor="middle">Main path</text>
+<rect x="455.5" y="173" width="103" height="103" rx="6" fill="#e8eefc" stroke="#5b7bd5" stroke-width="1.5"/>
+<circle cx="507" cy="224.5" r="15" fill="#ffffff" stroke="#0f172a" stroke-width="2"/>
+<text x="507" y="230.5" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#0f172a" text-anchor="middle">C</text>
+<rect x="562.5" y="173" width="156.5" height="103" rx="6" fill="#dcfce7" stroke="#4ade80" stroke-width="1.5"/>
+<text x="640.8" y="229.5" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="13.5" fill="#0f172a" text-anchor="middle">Picnic area</text>
+<rect x="81" y="280" width="156.5" height="103" rx="6" fill="#e8eefc" stroke="#5b7bd5" stroke-width="1.5"/>
+<circle cx="159.3" cy="331.5" r="15" fill="#ffffff" stroke="#0f172a" stroke-width="2"/>
+<text x="159.3" y="337.5" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#0f172a" text-anchor="middle">D</text>
+<rect x="241.5" y="280" width="103" height="103" rx="6" fill="#e8eefc" stroke="#5b7bd5" stroke-width="1.5"/>
+<circle cx="293" cy="331.5" r="15" fill="#ffffff" stroke="#0f172a" stroke-width="2"/>
+<text x="293" y="337.5" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#0f172a" text-anchor="middle">E</text>
+<rect x="455.5" y="280" width="103" height="103" rx="6" fill="#f8fafc" stroke="#64748b" stroke-width="1.5"/>
+<text x="507" y="336.5" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="13.5" fill="#0f172a" text-anchor="middle">Café</text>
+<rect x="562.5" y="280" width="156.5" height="103" rx="6" fill="#e8eefc" stroke="#5b7bd5" stroke-width="1.5"/>
+<circle cx="640.8" cy="331.5" r="15" fill="#ffffff" stroke="#0f172a" stroke-width="2"/>
+<text x="640.8" y="337.5" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#0f172a" text-anchor="middle">F</text>
+<rect x="81" y="387" width="156.5" height="103" rx="6" fill="#f8fafc" stroke="#64748b" stroke-width="1.5"/>
+<text x="159.3" y="443.5" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="13.5" fill="#0f172a" text-anchor="middle">Visitor centre</text>
+<rect x="241.5" y="387" width="103" height="103" rx="6" fill="#e8eefc" stroke="#5b7bd5" stroke-width="1.5"/>
+<circle cx="293" cy="438.5" r="15" fill="#ffffff" stroke="#0f172a" stroke-width="2"/>
+<text x="293" y="444.5" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#0f172a" text-anchor="middle">G</text>
+<rect x="455.5" y="387" width="103" height="103" rx="6" fill="#e8eefc" stroke="#5b7bd5" stroke-width="1.5"/>
+<circle cx="507" cy="438.5" r="15" fill="#ffffff" stroke="#0f172a" stroke-width="2"/>
+<text x="507" y="444.5" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#0f172a" text-anchor="middle">H</text>
+<rect x="562.5" y="387" width="156.5" height="103" rx="6" fill="#f8fafc" stroke="#64748b" stroke-width="1.5"/>
+<text x="640.8" y="443.5" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="13.5" fill="#0f172a" text-anchor="middle">Farm shop</text>
+<text x="400" y="492" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="13" font-style="italic" fill="#475569" text-anchor="middle">Main entrance</text>
+<polygon points="756,22 748,46 756,40 764,46" fill="#0f172a"/>
+<text x="756" y="64" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#0f172a" text-anchor="middle">N</text>
+</svg>

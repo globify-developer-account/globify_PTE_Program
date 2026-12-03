@@ -27,6 +27,8 @@ export function hasAnswer(question: PublicQuestion, draft: AnswerDraft): boolean
     case 'speaking-read-aloud':
     case 'speaking-audio-prompt':
     case 'speaking-image-prompt':
+    case 'ielts-cue-card':
+    case 'ielts-interview':
       return draft.audio !== null
     case 'writing-text':
     case 'dictation':
@@ -41,6 +43,15 @@ export function hasAnswer(question: PublicQuestion, draft: AnswerDraft): boolean
       return Object.values(draft.selection.blanks ?? {}).some((value) => value.trim().length > 0)
     case 'highlight-words':
       return (draft.selection.wordIndexes ?? []).length > 0
+    // IELTS tasks hold one answer per question number. Any answered number
+    // makes the task submittable — blanks score zero, as on the paper.
+    case 'ielts-tfng':
+    case 'ielts-matching':
+    case 'ielts-completion':
+    case 'ielts-labelling':
+    case 'ielts-short-answer':
+    case 'ielts-mcq':
+      return Object.values(draft.selection.blanks ?? {}).some((value) => value.trim().length > 0)
     default:
       return false
   }

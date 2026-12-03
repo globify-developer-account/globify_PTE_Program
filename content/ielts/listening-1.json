@@ -1,0 +1,372 @@
+{
+  "kind": "listening",
+  "recordings": [
+    {
+      "id": "canoe-trip-booking",
+      "title": "Booking a family canoe trip",
+      "part": 1,
+      "difficulty": "EASY",
+      "tags": ["travel", "booking"],
+      "intro": "You will hear a man phoning a canoe company to book a guided river trip for his family.",
+      "speakers": [
+        { "name": "Receptionist", "voice": 1 },
+        { "name": "Daniel", "voice": 0 }
+      ],
+      "turns": [
+        { "speaker": "Receptionist", "text": "Good morning, Riverbend Canoe Trips, Sophie speaking. How can I help you?" },
+        { "speaker": "Daniel", "text": "Oh, hello. I'd like to book one of your guided trips for my family this summer. I've had a look at your website, but I wasn't sure which trip would suit us best." },
+        { "speaker": "Receptionist", "text": "No problem at all. Let me take a few details first, and then we can go through the options together. Could I have your name, please?" },
+        { "speaker": "Daniel", "text": "Yes, it's Daniel Thorncroft." },
+        { "speaker": "Receptionist", "text": "And could you spell your surname for me?" },
+        { "speaker": "Daniel", "text": "Sure. It's T-H-O-R-N-C-R-O-F-T." },
+        { "speaker": "Receptionist", "text": "Thank you. And could I have your postcode? We ask everyone for it for our insurance records." },
+        { "speaker": "Daniel", "text": "Of course. It's G L 7, 4 Q T." },
+        { "speaker": "Receptionist", "text": "G L 7, 4 Q P?" },
+        { "speaker": "Daniel", "text": "No, it's T at the end. T for Tom." },
+        { "speaker": "Receptionist", "text": "Sorry, got it. Q T. Now, how many people will there be in your group?" },
+        { "speaker": "Daniel", "text": "Five of us. Three adults, that's me, my wife and my father, and our two children. They're ten and twelve." },
+        { "speaker": "Receptionist", "text": "That's fine. Children have to be at least eight to come on our trips, so there's no problem there. So, we run three guided routes. The shortest is the Kingfisher Route, which is about five kilometres and takes most families a couple of hours. Then there's the Heron Route, which is nine kilometres, and finally the Otter Route, which goes all the way down to the weir. That one's fourteen kilometres." },
+        { "speaker": "Daniel", "text": "I was thinking of the Kingfisher, because of the children." },
+        { "speaker": "Receptionist", "text": "Have they done any canoeing before?" },
+        { "speaker": "Daniel", "text": "Actually, yes. They did a week of it on a school trip last year, and they absolutely loved it. I suppose they might find five kilometres a bit short." },
+        { "speaker": "Receptionist", "text": "In that case, I'd suggest the Heron. The Otter's really meant for experienced paddlers, because there's a section where you have to carry the canoes around the weir. But the Heron's very manageable, and there's a lovely spot to stop for lunch halfway." },
+        { "speaker": "Daniel", "text": "Right. The Heron sounds perfect, then." },
+        { "speaker": "Receptionist", "text": "Great. And which date were you thinking of?" },
+        { "speaker": "Daniel", "text": "We were hoping for Saturday the twentieth of July." },
+        { "speaker": "Receptionist", "text": "Let me have a look. Oh, I'm sorry, the Heron's completely full on the Saturday. It's a very popular weekend. But I've still got space on the Sunday, the twenty-first." },
+        { "speaker": "Daniel", "text": "Sunday would be fine. We're staying nearby for the whole week anyway." },
+        { "speaker": "Receptionist", "text": "Lovely. I'll put you down for Sunday, then. All our trips start from the boathouse. On weekdays we set off at half past nine, but on Sundays we start a little later, at quarter to ten, so that's your start time." },
+        { "speaker": "Daniel", "text": "Quarter to ten. Got it. And what about the cost? Your website says it's thirty-five pounds per adult." },
+        { "speaker": "Receptionist", "text": "Ah, I'm afraid that's last year's price. We haven't got round to updating that page yet. It's thirty-eight pounds per adult now, and twenty-two pounds for each child." },
+        { "speaker": "Daniel", "text": "OK, that's still very reasonable. Does that include anything to eat?" },
+        { "speaker": "Receptionist", "text": "Yes, it includes a picnic lunch at the halfway point: sandwiches, fruit and a drink. Does anyone in your group have any special dietary requirements?" },
+        { "speaker": "Daniel", "text": "Let me think. My wife and my father eat anything. Oh, but my son's vegetarian. He gave up meat about a year ago." },
+        { "speaker": "Receptionist", "text": "That's no problem at all. I'll make a note of it. Is there anything else you'd like to know?" },
+        { "speaker": "Daniel", "text": "Yes, what do we need to bring? Do we need our own life jackets?" },
+        { "speaker": "Receptionist", "text": "No, we provide buoyancy aids and helmets for everyone. What you do need to bring is a towel and a complete change of clothes, because people almost always get wet. Some people bring sunglasses, but to be honest they often end up at the bottom of the river!" },
+        { "speaker": "Daniel", "text": "I'll warn the children. And is there parking at the boathouse?" },
+        { "speaker": "Receptionist", "text": "Not at the boathouse itself, I'm afraid. The lane down to it is too narrow. But there's a free car park behind the mill, that's the old flour mill on Station Road, and it's only a two-minute walk from there." },
+        { "speaker": "Daniel", "text": "Behind the mill. That's easy enough. And how do I pay?" },
+        { "speaker": "Receptionist", "text": "We take a deposit now to secure the booking, and you pay the rest on the day. The deposit is normally fifty pounds, but for groups of five or more it's sixty pounds." },
+        { "speaker": "Daniel", "text": "Well, there are five of us, so that'll be sixty, then." },
+        { "speaker": "Receptionist", "text": "That's right. I can take that by card now, if that's convenient." },
+        { "speaker": "Daniel", "text": "Yes, let's do that. I've got my card right here." }
+      ],
+      "tasks": [
+        {
+          "typeCode": "IELTS_LISTENING_COMPLETION",
+          "maxWords": 1,
+          "allowNumber": true,
+          "templateTitle": "Riverbend Canoe Trips: booking form",
+          "template": "# Riverbend Canoe Trips: booking form\n- Name: Daniel {{1}}\n- Postcode: GL7 {{2}}\n- Group: 3 adults and 2 children (aged 10 and 12)\n- Route: the {{3}} Route (9 km)\n- Date: {{4}} 21st July\n- Start time: {{5}} a.m.\n- Price per adult: £{{6}}\n- Picnic lunch included. Note: one child is {{7}}\n- Must bring: a {{8}} and a change of clothes\n- Parking: free car park behind the {{9}}\n- Deposit to pay now: £{{10}}",
+          "items": [
+            { "answer": "Thorncroft", "explanation": "He gives his name as 'Daniel Thorncroft' and spells it 'T-H-O-R-N-C-R-O-F-T'." },
+            { "answer": "4QT", "explanation": "'It's G L 7, 4 Q T.' The receptionist reads it back as 'Q P', but he corrects her: 'it's T at the end. T for Tom.'" },
+            { "answer": "Heron", "explanation": "He first thinks of the Kingfisher (five kilometres), but the children have canoed before, so the receptionist says 'I'd suggest the Heron' and he agrees: 'The Heron sounds perfect'. The Heron Route is nine kilometres." },
+            { "answer": "Sunday", "explanation": "He asks for Saturday, but 'the Heron's completely full on the Saturday... I've still got space on the Sunday, the twenty-first.' He replies 'Sunday would be fine.'" },
+            { "answer": ["9.45", "9:45"], "explanation": "'On weekdays we set off at half past nine, but on Sundays we start a little later, at quarter to ten.' Half past nine is the weekday time." },
+            { "answer": ["38", "38.00", "£38"], "explanation": "The website's thirty-five pounds is 'last year's price'. 'It's thirty-eight pounds per adult now.' Twenty-two pounds is the child price." },
+            { "answer": "vegetarian", "explanation": "'Oh, but my son's vegetarian. He gave up meat about a year ago.'" },
+            { "answer": "towel", "explanation": "'What you do need to bring is a towel and a complete change of clothes.' Buoyancy aids and helmets are provided, and sunglasses are not needed." },
+            { "answer": "mill", "explanation": "'There's a free car park behind the mill, that's the old flour mill on Station Road.' There is no parking at the boathouse." },
+            { "answer": ["60", "60.00", "£60"], "explanation": "'The deposit is normally fifty pounds, but for groups of five or more it's sixty pounds.' His group has five people, so he pays sixty." }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "camera-club-membership",
+      "title": "Joining a camera club",
+      "part": 1,
+      "difficulty": "EASY",
+      "tags": ["clubs", "hobbies"],
+      "intro": "You will hear a woman phoning a photography club to ask about becoming a member.",
+      "speakers": [
+        { "name": "Graham", "voice": 0 },
+        { "name": "Lucy", "voice": 1 }
+      ],
+      "turns": [
+        { "speaker": "Graham", "text": "Hello, Westbury Camera Club, Graham speaking." },
+        { "speaker": "Lucy", "text": "Oh, hi. I got this number from a poster in the post office. I've just moved to the area, and I'm interested in joining the club. Could you tell me a bit about it?" },
+        { "speaker": "Graham", "text": "Of course. We're always happy to hear from new people. What would you like to know?" },
+        { "speaker": "Lucy", "text": "Well, first of all, when do you meet?" },
+        { "speaker": "Graham", "text": "We meet once a week in the evening, from half past seven until about half past nine. For years it was Tuesdays, but a lot of our members also sing in the town choir, which rehearses on Tuesdays, so we've moved to Thursdays." },
+        { "speaker": "Lucy", "text": "That's good for me. And where are the meetings held?" },
+        { "speaker": "Graham", "text": "We used to use the room above the Red Lion pub, but it got a bit cramped, so now we're in the Scout Hall on Mill Lane. It's much bigger, and there's parking right outside." },
+        { "speaker": "Lucy", "text": "The Scout Hall. I think I know where that is. Is it near the river?" },
+        { "speaker": "Graham", "text": "That's right, just past the bridge." },
+        { "speaker": "Lucy", "text": "And how much does it cost to join?" },
+        { "speaker": "Graham", "text": "Full membership is forty pounds a year. Oh, no, sorry, it went up in January. It's forty-five now. There's a reduced rate of thirty pounds for students and for people over sixty-five." },
+        { "speaker": "Lucy", "text": "Well, I'm neither of those, so it'll be the full rate for me! Does that include everything?" },
+        { "speaker": "Graham", "text": "It covers all the weekly meetings and talks. The only extra is the day trips, which you pay for separately." },
+        { "speaker": "Lucy", "text": "OK. I should say I'm fairly new to photography. I've got a decent camera, but not much else in the way of equipment. Is that a problem?" },
+        { "speaker": "Graham", "text": "Not at all. Quite a few of our members started that way. And the club owns some equipment that new members can borrow. We haven't got any spare lenses, I'm afraid, because people tend to want their own, but you can borrow a tripod, which makes a big difference, especially for night shots." },
+        { "speaker": "Lucy", "text": "Oh, that would be really useful. I've been meaning to buy one." },
+        { "speaker": "Graham", "text": "Well, try ours first and see how you get on." },
+        { "speaker": "Lucy", "text": "I saw on your website that you run competitions." },
+        { "speaker": "Graham", "text": "Yes, there's one every month, and each one has a theme. This month the theme was water, and we had some lovely entries. Next month it's shadows, so you could start thinking about that one now." },
+        { "speaker": "Lucy", "text": "Shadows. That sounds interesting. How do I enter? Do I bring prints along to a meeting?" },
+        { "speaker": "Graham", "text": "That's how we used to do it, but printing was getting expensive for people, so now all entries have to be sent by email. Then we show them on the big screen at the meeting, and a judge gives feedback on each one." },
+        { "speaker": "Lucy", "text": "Great, I'd love to get some feedback. Most of what I take at the moment is landscapes. I'm quite happy with those, but I really struggle with portraits. I can never get the light right on people's faces." },
+        { "speaker": "Graham", "text": "You're not the only one! In that case, you might like our beginners' workshops. Each one focuses on a different skill, and lighting comes up quite often." },
+        { "speaker": "Lucy", "text": "When are those?" },
+        { "speaker": "Graham", "text": "They used to be on the last Sunday of the month, but now we hold them on the first Saturday of every month, in the morning, from ten until twelve." },
+        { "speaker": "Lucy", "text": "The first Saturday. I'll make a note of that. And do you have any exhibitions?" },
+        { "speaker": "Graham", "text": "We do. Every summer there's an exhibition of members' work. Normally it's in St Mark's church hall, but the hall's having a new roof put on this year, so we're holding it at the Corn Exchange in the town centre instead. Actually, that's turned out well, because it's a much better space for hanging pictures." },
+        { "speaker": "Lucy", "text": "It sounds like a really active club. So what should I do if I want to join?" },
+        { "speaker": "Graham", "text": "The easiest thing is just to come along next Thursday. You can fill in a form there and pay. Oh, and please bring a passport photo with you. We put it on your membership card." },
+        { "speaker": "Lucy", "text": "A passport photo. I'm sure I've got some spare ones somewhere. Thanks so much, Graham, you've been really helpful." },
+        { "speaker": "Graham", "text": "My pleasure. See you on Thursday, then." }
+      ],
+      "tasks": [
+        {
+          "typeCode": "IELTS_LISTENING_COMPLETION",
+          "maxWords": 1,
+          "allowNumber": true,
+          "templateTitle": "Westbury Camera Club",
+          "template": "# Westbury Camera Club\n- Meetings: every {{1}} evening, 7.30 to 9.30 pm\n- Venue: the {{2}} Hall, Mill Lane (near the river)\n- Membership fee: £{{3}} per year\n- New members can borrow a {{4}} from the club\n- Next month's competition theme: {{5}}\n- Competition entries must be sent by {{6}}",
+          "items": [
+            { "answer": "Thursday", "explanation": "'For years it was Tuesdays, but... we've moved to Thursdays.' Tuesday is the old day." },
+            { "answer": "Scout", "explanation": "'We used to use the room above the Red Lion pub... so now we're in the Scout Hall on Mill Lane.'" },
+            { "answer": ["45", "45.00", "£45"], "explanation": "Graham first says forty pounds, then corrects himself: 'it went up in January. It's forty-five now.' The thirty-pound rate is only for students and people over sixty-five." },
+            { "answer": "tripod", "explanation": "'We haven't got any spare lenses... but you can borrow a tripod.'" },
+            { "answer": "shadows", "explanation": "'This month the theme was water... Next month it's shadows.'" },
+            { "answer": ["email", "e-mail"], "explanation": "Prints were used in the past, but 'now all entries have to be sent by email.'" }
+          ]
+        },
+        {
+          "typeCode": "IELTS_LISTENING_SHORT_ANSWER",
+          "maxWords": 2,
+          "allowNumber": true,
+          "items": [
+            { "text": "Which type of photography does the woman find difficult?", "answer": ["portraits", "portrait photography"], "explanation": "'Most of what I take at the moment is landscapes. I'm quite happy with those, but I really struggle with portraits.'" },
+            { "text": "On which day of the month are the beginners' workshops now held?", "answer": ["first Saturday", "1st Saturday"], "explanation": "'They used to be on the last Sunday of the month, but now we hold them on the first Saturday of every month.'" },
+            { "text": "Where will this year's summer exhibition take place?", "answer": "Corn Exchange", "explanation": "'Normally it's in St Mark's church hall, but the hall's having a new roof put on this year, so we're holding it at the Corn Exchange in the town centre instead.'" },
+            { "text": "What should the woman bring to her first meeting?", "answer": ["passport photo", "passport photograph"], "explanation": "'Oh, and please bring a passport photo with you. We put it on your membership card.'" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "city-farm-volunteers",
+      "title": "Volunteering at a city farm",
+      "part": 2,
+      "difficulty": "MEDIUM",
+      "tags": ["volunteering", "orientation"],
+      "intro": "You will hear a woman welcoming a group of new volunteers to a city farm.",
+      "speakers": [{ "name": "Coordinator", "voice": 1 }],
+      "turns": [
+        { "speaker": "Coordinator", "text": "Good morning, everyone, and welcome to Hollybrook City Farm. My name's Fiona, and I coordinate the volunteer team here. Thank you all for giving up your time. We really couldn't run the farm without volunteers. There are only six paid members of staff, and well over a hundred animals to look after, so you're going to be kept very busy, I'm afraid! I'll start with a few practical points, and then I'll take you through the plan of the farm, so that you know where everything is." },
+        { "speaker": "Coordinator", "text": "First of all, signing in. Every time you arrive for a shift, you need to sign in. Now, you might expect to do that in the volunteers' room, and in fact that's where the signing-in book used to be kept. But last year our fire safety officer asked us to move it, so it's now at the front desk of the visitor centre. That way, if there's ever an emergency, the staff on the desk know exactly who's on site. Your team leader will then come and find you and give you your jobs for the day." },
+        { "speaker": "Coordinator", "text": "Next, a few rules. Most of them are common sense. You're welcome to wear your own boots if they're comfortable, although we do keep plenty of spare pairs in different sizes. And please feel free to take photos of the animals. We love it when volunteers share them, and we sometimes use them in our newsletter. The one thing we're really strict about is feeding. However much the goats beg, and believe me, they will, please never give any animal food you've brought from home. Not even a carrot or an apple. All our animals are on carefully planned diets, and something that's harmless for us can make them very ill." },
+        { "speaker": "Coordinator", "text": "Now, lunch. People always ask whether lunch is provided. I'm afraid it isn't free, but all volunteers get twenty per cent off anything in the café, and the soup there is excellent. Of course, if you'd rather bring sandwiches, that's absolutely fine too." },
+        { "speaker": "Coordinator", "text": "And when do we need you most? We're lucky that weekends are very popular. On Saturday mornings we sometimes have more helpers than jobs! Mondays are quiet, because the farm's closed to visitors then. Where we're really short of people is Wednesday afternoons. That's when the school groups visit, so if any of you are free then, please let me know." },
+        { "speaker": "Coordinator", "text": "Right, let's look at the plan. You'll see the main entrance at the bottom, and the main path running straight up the middle of the farm. As you come in through the main entrance, the first building on your left, between the visitor centre and the main path, is the volunteers' room. That's where you'll leave your coats and bags. Don't confuse it with the building opposite, on the right next to the farm shop. That's the staff office." },
+        { "speaker": "Coordinator", "text": "On the far left of the site, between the duck pond and the visitor centre, is the hen house. Collecting the eggs is one of the most popular morning jobs, so I expect you'll all get to know it well. On the other side of the main path is the café, and just behind the café, between the picnic area and the farm shop, are the goat pens. We've got eleven goats at the moment, and two of them have just had kids." },
+        { "speaker": "Coordinator", "text": "Now, the tool store. Some of our older maps still show it next to the picnic area, but we moved it in the spring. It's now on the left-hand side of the main path, directly opposite the café. That's where you'll collect wheelbarrows, forks and so on. If you carry on up the main path, you'll find the compost bays on your left, between the duck pond and the main path. All the straw from the animal pens ends up there, and a few months later it goes onto the vegetable beds." },
+        { "speaker": "Coordinator", "text": "And finally, right at the far end of the main path, between the orchard and the polytunnels, is the classroom. That's where the school groups always start their visit, and it's where you'll have your first training session this afternoon. OK, does anyone have any questions before we head outside?" }
+      ],
+      "tasks": [
+        {
+          "typeCode": "IELTS_LISTENING_MCQ",
+          "items": [
+            {
+              "text": "Where should volunteers sign in when they arrive?",
+              "options": [
+                { "id": "A", "text": "in the volunteers' room" },
+                { "id": "B", "text": "with their team leader" },
+                { "id": "C", "text": "at the visitor centre" }
+              ],
+              "answer": "C",
+              "explanation": "'You might expect to do that in the volunteers' room... that's where the signing-in book used to be kept... it's now at the front desk of the visitor centre.' The team leader comes to find them afterwards."
+            },
+            {
+              "text": "Volunteers are told that they must not",
+              "options": [
+                { "id": "A", "text": "give the animals food from home." },
+                { "id": "B", "text": "wear their own boots." },
+                { "id": "C", "text": "take photographs of the animals." }
+              ],
+              "answer": "A",
+              "explanation": "'Please never give any animal food you've brought from home.' Own boots are welcome and volunteers should 'feel free to take photos of the animals'."
+            },
+            {
+              "text": "What does the speaker say about lunch?",
+              "options": [
+                { "id": "A", "text": "It is provided free for volunteers." },
+                { "id": "B", "text": "Volunteers pay less for food in the café." },
+                { "id": "C", "text": "Volunteers must bring their own." }
+              ],
+              "answer": "B",
+              "explanation": "'It isn't free, but all volunteers get twenty per cent off anything in the café.' Bringing sandwiches is allowed but not required."
+            },
+            {
+              "text": "When does the farm most need extra volunteers?",
+              "options": [
+                { "id": "A", "text": "Saturday mornings" },
+                { "id": "B", "text": "Monday mornings" },
+                { "id": "C", "text": "Wednesday afternoons" }
+              ],
+              "answer": "C",
+              "explanation": "Saturdays sometimes have 'more helpers than jobs' and the farm is closed on Mondays. 'Where we're really short of people is Wednesday afternoons.'"
+            }
+          ]
+        },
+        {
+          "typeCode": "IELTS_LISTENING_MAP_LABEL",
+          "figure": {
+            "title": "Hollybrook City Farm",
+            "columns": 12,
+            "rows": 8,
+            "areas": [
+              { "x": 0, "y": 0, "w": 4, "h": 2, "label": "Orchard", "tone": "green" },
+              { "x": 4, "y": 0, "w": 4, "h": 2, "label": "A" },
+              { "x": 8, "y": 0, "w": 4, "h": 2, "label": "Polytunnels", "tone": "plain" },
+              { "x": 0, "y": 2, "w": 3, "h": 2, "label": "Duck pond", "tone": "water" },
+              { "x": 3, "y": 2, "w": 2, "h": 2, "label": "B" },
+              { "x": 5, "y": 2, "w": 2, "h": 6, "label": "Main path", "tone": "path" },
+              { "x": 7, "y": 2, "w": 2, "h": 2, "label": "C" },
+              { "x": 9, "y": 2, "w": 3, "h": 2, "label": "Picnic area", "tone": "green" },
+              { "x": 0, "y": 4, "w": 3, "h": 2, "label": "D" },
+              { "x": 3, "y": 4, "w": 2, "h": 2, "label": "E" },
+              { "x": 7, "y": 4, "w": 2, "h": 2, "label": "Café", "tone": "room" },
+              { "x": 9, "y": 4, "w": 3, "h": 2, "label": "F" },
+              { "x": 0, "y": 6, "w": 3, "h": 2, "label": "Visitor centre", "tone": "room" },
+              { "x": 3, "y": 6, "w": 2, "h": 2, "label": "G" },
+              { "x": 7, "y": 6, "w": 2, "h": 2, "label": "H" },
+              { "x": 9, "y": 6, "w": 3, "h": 2, "label": "Farm shop", "tone": "room" }
+            ],
+            "captions": [{ "x": 6, "y": 8, "text": "Main entrance" }],
+            "compass": true
+          },
+          "items": [
+            { "text": "Volunteers' room", "answer": "G", "explanation": "'The first building on your left, between the visitor centre and the main path, is the volunteers' room.' H, opposite and next to the farm shop, is the staff office." },
+            { "text": "Hen house", "answer": "D", "explanation": "'On the far left of the site, between the duck pond and the visitor centre, is the hen house.'" },
+            { "text": "Goat pens", "answer": "F", "explanation": "'Just behind the café, between the picnic area and the farm shop, are the goat pens.'" },
+            { "text": "Tool store", "answer": "E", "explanation": "Older maps show it 'next to the picnic area' (C), but it has moved: 'It's now on the left-hand side of the main path, directly opposite the café.'" },
+            { "text": "Compost bays", "answer": "B", "explanation": "'You'll find the compost bays on your left, between the duck pond and the main path.'" },
+            { "text": "Classroom", "answer": "A", "explanation": "'Right at the far end of the main path, between the orchard and the polytunnels, is the classroom.'" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "river-festival-guide",
+      "title": "A guide to the river festival",
+      "part": 2,
+      "difficulty": "MEDIUM",
+      "tags": ["festival", "radio"],
+      "intro": "You will hear a local radio presenter talking about a river festival.",
+      "speakers": [{ "name": "Presenter", "voice": 0 }],
+      "turns": [
+        { "speaker": "Presenter", "text": "Hello and welcome back to Weekend Planner here on Radio Lynford. Now, it's only three weeks until the Lynford River Festival, which this year runs from Friday the ninth to Sunday the eleventh of August. I called in at the festival office yesterday to find out what's in store, so here's a quick guide to the main events." },
+        { "speaker": "Presenter", "text": "Let's start with the raft race, which for many people is the highlight of the weekend. Teams build their own rafts, usually out of old barrels and planks, and race them down the river, often in fancy dress. In previous years the race has always started at the town bridge, but the crowds there had become so big that it simply wasn't safe any more. So this year it's been moved downstream to Mill Meadow, where there's far more room for spectators along the bank. And for anyone worried about a repeat of two years ago, when the race was called off because of high water, the organisers tell me it'll go ahead rain or shine. The rafts are meant to get wet, after all!" },
+        { "speaker": "Presenter", "text": "Next, the lantern parade on the Saturday evening. This is the twentieth year the parade has taken place, and local schools have been making lanterns for weeks. One change to note: the parade used to leave the market square at eight o'clock, but people complained that in August it was still too light to see the lanterns properly. So this year it won't set off until nine." },
+        { "speaker": "Presenter", "text": "For families with younger children, the storytelling tent will be back by the river. Last year it was so popular that dozens of children had to be turned away, which was very disappointing for everyone. So this year, for the first time, you'll need to book a place for each session in advance, either online or at the library. And it's still completely free." },
+        { "speaker": "Presenter", "text": "Then there's the food market, which takes over the whole of Castle Street on the Saturday and Sunday. There'll be more than forty stalls this year, selling everything from local cheese to Caribbean curries. The market's run entirely by volunteers, and the organiser told me they're still short of people to help set up the stalls and run the recycling points. So if you could spare even a couple of hours, they'd love to hear from you." },
+        { "speaker": "Presenter", "text": "And finally, the open-air cinema. After last year's success, it's returning to the castle lawn on the Sunday night, with a family film at seven and a classic thriller at half past nine. Tickets are five pounds, the same as last year. One thing to bear in mind, though: if it's wet or windy, the screenings will have to be cancelled, because the big screen can't be put up safely in bad weather. So do check the festival website before you set off." },
+        { "speaker": "Presenter", "text": "Now, some practical information. Printed programmes are available now. They used to be handed out at the town hall, but this year you can pick one up from the tourist office on Bridge Street, or download one from the website. Parking in the town centre will be very limited all weekend, as several streets will be closed. So the organisers are asking visitors to leave their cars at the Westgate car park and take the shuttle bus, which will run every ten minutes until midnight." },
+        { "speaker": "Presenter", "text": "As always, the festival is raising money for a good cause. Last year the money went towards new equipment for the children's playground, and this year every penny will go towards a new skate park behind the leisure centre. And if you'd like to get involved, the festival is still looking for stewards. All volunteers get a festival T-shirt, and for every four-hour shift you also get a free meal voucher to use at any of the food stalls. To sign up, just call in at the festival office. That's all for now. After the news, we'll be looking at the week's weather." }
+      ],
+      "tasks": [
+        {
+          "typeCode": "IELTS_LISTENING_MATCHING",
+          "instructions": "What does the speaker say about each of the following events?\nChoose the correct letter, A–G, for each event. There are more options than events, so you will not use them all.",
+          "bankTitle": "Comments",
+          "bank": [
+            { "id": "A", "text": "It has moved to a different site." },
+            { "id": "B", "text": "It costs less than last year." },
+            { "id": "C", "text": "Places must be reserved in advance." },
+            { "id": "D", "text": "It is taking place for the first time." },
+            { "id": "E", "text": "It depends on the weather." },
+            { "id": "F", "text": "More helpers are needed for it." },
+            { "id": "G", "text": "It will start later than before." }
+          ],
+          "items": [
+            { "text": "Raft race", "answer": "A", "explanation": "'It's been moved downstream to Mill Meadow.' It is not weather-dependent: 'it'll go ahead rain or shine'." },
+            { "text": "Lantern parade", "answer": "G", "explanation": "'The parade used to leave the market square at eight o'clock... this year it won't set off until nine.' It is not new: 'This is the twentieth year'." },
+            { "text": "Storytelling tent", "answer": "C", "explanation": "'You'll need to book a place for each session in advance.' 'For the first time' refers to booking, not the tent, which 'will be back'. It is 'still completely free', so the price has not fallen." },
+            { "text": "Food market", "answer": "F", "explanation": "'They're still short of people to help set up the stalls and run the recycling points.'" },
+            { "text": "Open-air cinema", "answer": "E", "explanation": "'If it's wet or windy, the screenings will have to be cancelled.' It is 'returning', and tickets are 'the same as last year'." }
+          ]
+        },
+        {
+          "typeCode": "IELTS_LISTENING_COMPLETION",
+          "maxWords": 2,
+          "allowNumber": false,
+          "items": [
+            { "text": "Printed programmes can be picked up from the ___ on Bridge Street.", "answer": "tourist office", "explanation": "'They used to be handed out at the town hall, but this year you can pick one up from the tourist office on Bridge Street.'" },
+            { "text": "Visitors should leave their cars at the Westgate car park and take the ___.", "answer": "shuttle bus", "explanation": "'Leave their cars at the Westgate car park and take the shuttle bus.'" },
+            { "text": "This year, the money raised will pay for a new ___ behind the leisure centre.", "answer": ["skate park", "skatepark"], "explanation": "Last year's money went to the children's playground; 'this year every penny will go towards a new skate park behind the leisure centre.'" },
+            { "text": "For each four-hour shift, volunteers receive a free ___.", "answer": "meal voucher", "explanation": "Every volunteer gets a T-shirt, but 'for every four-hour shift you also get a free meal voucher'." }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "community-centre-open-evening",
+      "title": "Welcome to the new community centre",
+      "part": 2,
+      "difficulty": "MEDIUM",
+      "isPremium": true,
+      "tags": ["community", "orientation"],
+      "intro": "You will hear the manager of a new community centre talking to local residents at an open evening.",
+      "speakers": [{ "name": "Manager", "voice": 2 }],
+      "turns": [
+        { "speaker": "Manager", "text": "Good evening, everyone, and thank you for coming along to our open evening. I'm Owen Price, and I'm the manager here at the Ferrier Street Community Centre. As most of you know, this building was the town's public library for nearly ninety years. When the library moved to the shopping centre, the council asked local people what they'd like the old building to become, and the answer was very clear: a place where everyone in the neighbourhood could meet, learn and relax. After eighteen months of building work, here we are." },
+        { "speaker": "Manager", "text": "I'll start by explaining where everything is, so if you could look at the plan you were given at the door. At the moment you're in reception, which you come into straight from the main entrance. Across the corridor, straight ahead of you, is the main hall, which holds up to two hundred people and will be used for everything from concerts to exercise classes. The room immediately to the right of the main hall is the meeting room. It has a large table that seats twelve and a screen for presentations, so it's ideal for clubs and committees." },
+        { "speaker": "Manager", "text": "If you turn right out of reception and walk along the corridor, you'll pass the lift on your right, and the next room on that side, right next to the lift, is the IT suite. There are twenty computers in there, all with free internet access. Carry on to the very end of the corridor and you'll come to two corner rooms. The one on the left, just beyond the meeting room, is our pottery studio, with two kilns and space for ten people at the wheels. The room opposite that, in the other corner, is the staff kitchen, which isn't open to the public, I'm afraid." },
+        { "speaker": "Manager", "text": "Now let's go back the other way. Walk past reception and then past the toilets on your left. Across the corridor from the toilets, just past the end of the main hall, is the children's library. We kept some of the original bookshelves in there, which I think is a lovely link with the building's past. At the far end of that corridor there are two more corner rooms. A few people have assumed that the quiet room is the one beyond the children's library, but that's actually a storeroom. The quiet room is in the corner on the same side as reception, right next to the toilets. It's a space for reading, studying or simply sitting peacefully, so no phones, please!" },
+        { "speaker": "Manager", "text": "Right, a few practical points before you go and explore. We're open from eight in the morning until ten at night, Monday to Saturday. If you'd like to book a room, please don't phone, because we found it caused too much confusion. Instead, all bookings are made through our website, where you can see straight away which rooms are free. To use the centre regularly, you'll need a membership card, which is free. Just bring proof of address to reception, such as a recent bill. You don't need photo ID." },
+        { "speaker": "Manager", "text": "The café upstairs is run by catering students from the local college, so the food is good and the prices are very reasonable. We're also offering free computer classes in the IT suite. The Thursday morning sessions are for people looking for work, and on Tuesday mornings there are classes especially for older residents who'd like to feel more confident online. And finally, a lot of you came by bike this evening, which is great. But please don't leave bicycles in reception or the corridor, because they block the fire exits. There are cycle racks in the courtyard at the back of the building. Right, that's enough from me. Please go and have a look around." }
+      ],
+      "tasks": [
+        {
+          "typeCode": "IELTS_LISTENING_MAP_LABEL",
+          "figure": {
+            "title": "Ferrier Street Community Centre: ground floor",
+            "columns": 12,
+            "rows": 8,
+            "areas": [
+              { "x": 0, "y": 0, "w": 2, "h": 3, "label": "A" },
+              { "x": 2, "y": 0, "w": 2, "h": 3, "label": "B" },
+              { "x": 4, "y": 0, "w": 4, "h": 3, "label": "Main hall", "tone": "room" },
+              { "x": 8, "y": 0, "w": 2, "h": 3, "label": "C" },
+              { "x": 10, "y": 0, "w": 2, "h": 3, "label": "D" },
+              { "x": 0, "y": 3, "w": 12, "h": 2, "label": "Corridor", "tone": "path" },
+              { "x": 0, "y": 5, "w": 2, "h": 3, "label": "E" },
+              { "x": 2, "y": 5, "w": 2, "h": 3, "label": "Toilets", "tone": "room" },
+              { "x": 4, "y": 5, "w": 3, "h": 3, "label": "Reception", "tone": "room" },
+              { "x": 7, "y": 5, "w": 1, "h": 3, "label": "Lift", "tone": "room" },
+              { "x": 8, "y": 5, "w": 2, "h": 3, "label": "F" },
+              { "x": 10, "y": 5, "w": 2, "h": 3, "label": "G" }
+            ],
+            "captions": [{ "x": 5.5, "y": 8, "text": "Main entrance" }],
+            "compass": false
+          },
+          "items": [
+            { "text": "Meeting room", "answer": "C", "explanation": "'The room immediately to the right of the main hall is the meeting room.'" },
+            { "text": "IT suite", "answer": "F", "explanation": "'Turn right out of reception... you'll pass the lift on your right, and the next room on that side, right next to the lift, is the IT suite.'" },
+            { "text": "Pottery studio", "answer": "D", "explanation": "At the end of the corridor, 'the one on the left, just beyond the meeting room, is our pottery studio.' G, opposite it, is the staff kitchen." },
+            { "text": "Children's library", "answer": "B", "explanation": "'Across the corridor from the toilets, just past the end of the main hall, is the children's library.'" },
+            { "text": "Quiet room", "answer": "E", "explanation": "A, beyond the children's library, is 'actually a storeroom'. 'The quiet room is in the corner on the same side as reception, right next to the toilets.'" }
+          ]
+        },
+        {
+          "typeCode": "IELTS_LISTENING_COMPLETION",
+          "maxWords": 1,
+          "allowNumber": false,
+          "templateTitle": "Ferrier Street Community Centre: practical information",
+          "template": "# Practical information\n- Open 8 am to 10 pm, Monday to Saturday\n- Room bookings: only through the centre's {{1}}\n- Membership card: free; bring proof of {{2}} to reception\n- Upstairs café: run by catering {{3}} from the local college\n- Free computer classes for older residents: {{4}} mornings\n- Bicycles: use the racks in the {{5}} at the back",
+          "items": [
+            { "answer": "website", "explanation": "'Please don't phone... Instead, all bookings are made through our website.'" },
+            { "answer": "address", "explanation": "'Just bring proof of address to reception... You don't need photo ID.'" },
+            { "answer": "students", "explanation": "'The café upstairs is run by catering students from the local college.'" },
+            { "answer": "Tuesday", "explanation": "Thursday mornings are 'for people looking for work'; 'on Tuesday mornings there are classes especially for older residents'." },
+            { "answer": "courtyard", "explanation": "Bicycles must not be left in reception or the corridor. 'There are cycle racks in the courtyard at the back of the building.'" }
+          ]
+        }
+      ]
+    }
+  ]
+}

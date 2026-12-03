@@ -62,6 +62,11 @@ users out — do not launch with any of them unticked.
 - [ ] Question bank loaded: `npm run content:generate -- --from content/questions --publish`
       (see DEPLOYMENT.md, Step 5). Every task type should show at least eight
       published questions in /admin/questions.
+- [ ] IELTS bank loaded: `npm run content:ielts:import` (or the seed). /practice/ielts
+      should show tasks under every type, for both Academic and General Training.
+- [ ] IELTS Listening recordings rebuilt with `AI_SPEECH_API_KEY` set
+      (`npm run content:media -- --force`) if the committed Windows-voice
+      versions are not good enough to sell.
 - [ ] Question bank reviewed. Check the answer keys
       on anything you have edited, especially Highlight Incorrect Words, whose
       key is word *indexes* into the passage and breaks if the passage is edited

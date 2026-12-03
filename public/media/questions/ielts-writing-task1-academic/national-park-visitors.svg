@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="Monthly visitors to three national parks in Country B, 2024">
+<rect width="800" height="500" fill="#ffffff"/>
+<text x="400" y="38" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="21" font-weight="600" fill="#0f172a" text-anchor="middle">Monthly visitors to three national parks in Country B, 2024</text>
+<line x1="90" x2="750" y1="405" y2="405" stroke="#e2e8f0"/>
+<text x="80" y="410" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="13" fill="#475569" text-anchor="end">0</text>
+<line x1="90" x2="750" y1="321.3" y2="321.3" stroke="#e2e8f0"/>
+<text x="80" y="326.3" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="13" fill="#475569" text-anchor="end">20</text>
+<line x1="90" x2="750" y1="237.5" y2="237.5" stroke="#e2e8f0"/>
+<text x="80" y="242.5" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="13" fill="#475569" text-anchor="end">40</text>
+<line x1="90" x2="750" y1="153.8" y2="153.8" stroke="#e2e8f0"/>
+<text x="80" y="158.8" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="13" fill="#475569" text-anchor="end">60</text>
+<line x1="90" x2="750" y1="70" y2="70" stroke="#e2e8f0"/>
+<text x="80" y="75" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="13" fill="#475569" text-anchor="end">80</text>
+<line x1="90" x2="750" y1="405" y2="405" stroke="#475569"/>
+<text x="22" y="237.5" transform="rotate(-90 22 237.5)" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="14" fill="#475569" text-anchor="middle">Visitors (thousands)</text>
+<polyline points="90,187.3 150,162.1 210,233.3 270,329.6 330,346.4 390,321.3 450,296.1 510,304.5 570,342.2 630,354.8 690,312.9 750,208.2" fill="none" stroke="#2e5bff" stroke-width="3" stroke-linejoin="round"/><circle cx="90" cy="187.3" r="4" fill="#2e5bff"/><circle cx="150" cy="162.1" r="4" fill="#2e5bff"/><circle cx="210" cy="233.3" r="4" fill="#2e5bff"/><circle cx="270" cy="329.6" r="4" fill="#2e5bff"/><circle cx="330" cy="346.4" r="4" fill="#2e5bff"/><circle cx="390" cy="321.3" r="4" fill="#2e5bff"/><circle cx="450" cy="296.1" r="4" fill="#2e5bff"/><circle cx="510" cy="304.5" r="4" fill="#2e5bff"/><circle cx="570" cy="342.2" r="4" fill="#2e5bff"/><circle cx="630" cy="354.8" r="4" fill="#2e5bff"/><circle cx="690" cy="312.9" r="4" fill="#2e5bff"/><circle cx="750" cy="208.2" r="4" fill="#2e5bff"/>
+<polyline points="90,379.9 150,375.7 210,363.1 270,338 330,287.8 390,216.6 450,141.2 510,120.3 570,250.1 630,325.4 690,367.3 750,371.5" fill="none" stroke="#e8590c" stroke-width="3" stroke-linejoin="round"/><circle cx="90" cy="379.9" r="4" fill="#e8590c"/><circle cx="150" cy="375.7" r="4" fill="#e8590c"/><circle cx="210" cy="363.1" r="4" fill="#e8590c"/><circle cx="270" cy="338" r="4" fill="#e8590c"/><circle cx="330" cy="287.8" r="4" fill="#e8590c"/><circle cx="390" cy="216.6" r="4" fill="#e8590c"/><circle cx="450" cy="141.2" r="4" fill="#e8590c"/><circle cx="510" cy="120.3" r="4" fill="#e8590c"/><circle cx="570" cy="250.1" r="4" fill="#e8590c"/><circle cx="630" cy="325.4" r="4" fill="#e8590c"/><circle cx="690" cy="367.3" r="4" fill="#e8590c"/><circle cx="750" cy="371.5" r="4" fill="#e8590c"/>
+<polyline points="90,367.3 150,363.1 210,329.6 270,275.2 330,258.4 390,291.9 450,300.3 510,296.1 570,279.4 630,245.9 690,333.8 750,358.9" fill="none" stroke="#0d9488" stroke-width="3" stroke-linejoin="round"/><circle cx="90" cy="367.3" r="4" fill="#0d9488"/><circle cx="150" cy="363.1" r="4" fill="#0d9488"/><circle cx="210" cy="329.6" r="4" fill="#0d9488"/><circle cx="270" cy="275.2" r="4" fill="#0d9488"/><circle cx="330" cy="258.4" r="4" fill="#0d9488"/><circle cx="390" cy="291.9" r="4" fill="#0d9488"/><circle cx="450" cy="300.3" r="4" fill="#0d9488"/><circle cx="510" cy="296.1" r="4" fill="#0d9488"/><circle cx="570" cy="279.4" r="4" fill="#0d9488"/><circle cx="630" cy="245.9" r="4" fill="#0d9488"/><circle cx="690" cy="333.8" r="4" fill="#0d9488"/><circle cx="750" cy="358.9" r="4" fill="#0d9488"/>
+<text x="90" y="427" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="13" fill="#475569" text-anchor="middle">Jan</text>
+<text x="150" y="427" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="13" fill="#475569" text-anchor="middle">Feb</text>
+<text x="210" y="427" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="13" fill="#475569" text-anchor="middle">Mar</text>
+<text x="270" y="427" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="13" fill="#475569" text-anchor="middle">Apr</text>
+<text x="330" y="427" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="13" fill="#475569" text-anchor="middle">May</text>
+<text x="390" y="427" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="13" fill="#475569" text-anchor="middle">Jun</text>
+<text x="450" y="427" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="13" fill="#475569" text-anchor="middle">Jul</text>
+<text x="510" y="427" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="13" fill="#475569" text-anchor="middle">Aug</text>
+<text x="570" y="427" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="13" fill="#475569" text-anchor="middle">Sep</text>
+<text x="630" y="427" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="13" fill="#475569" text-anchor="middle">Oct</text>
+<text x="690" y="427" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="13" fill="#475569" text-anchor="middle">Nov</text>
+<text x="750" y="427" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="13" fill="#475569" text-anchor="middle">Dec</text>
+<rect x="145" y="467" width="14" height="14" rx="3" fill="#2e5bff"/><text x="167" y="478" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="14" fill="#475569">Highcrest (mountain)</text>
+<rect x="315" y="467" width="14" height="14" rx="3" fill="#e8590c"/><text x="337" y="478" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="14" fill="#475569">Saltmarsh (coast)</text>
+<rect x="485" y="467" width="14" height="14" rx="3" fill="#0d9488"/><text x="507" y="478" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="14" fill="#475569">Elderwood (forest)</text>
+</svg>

@@ -35,6 +35,8 @@ export const correctAnswerSchema = z
     wordIndexes: z.array(z.number().int().nonnegative()).optional(),
     text: z.string().optional(),
     keyPoints: z.array(z.string()).optional(),
+    /** IELTS tasks: accepted answers per question number (see src/lib/exams/ielts/tasks.ts). */
+    answers: z.record(z.string(), z.array(z.string())).optional(),
   })
   .strip()
 export type CorrectAnswer = z.infer<typeof correctAnswerSchema>

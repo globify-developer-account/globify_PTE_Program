@@ -130,9 +130,12 @@ export function PracticePlayer({ session }: { session: SessionState }) {
 
   const meta = SECTION_META[item.question.section]
   const answered = hasAnswer(item.question, draft)
+  // IELTS Reading puts the passage beside the questions, as the computer-based
+  // test does, so it needs the room. The passage panel carries the title.
+  const sideBySide = item.question.exam === 'IELTS' && item.question.section === 'READING' && !result
 
   return (
-    <div className="mx-auto max-w-3xl">
+    <div className={cn('mx-auto', sideBySide ? 'max-w-6xl' : 'max-w-3xl')}>
       {/* Progress header */}
       <div className="sticky top-16 z-10 -mx-4 mb-6 border-b border-hairline bg-ink-50/95 px-4 py-3 backdrop-blur-md sm:-mx-6 sm:px-6">
         <div className="flex items-center justify-between gap-4">
@@ -192,7 +195,9 @@ export function PracticePlayer({ session }: { session: SessionState }) {
         </div>
       ) : (
         <>
-          <h2 className="mb-4 text-lg font-semibold text-navy-900">{item.question.title}</h2>
+          {sideBySide ? null : (
+            <h2 className="mb-4 text-lg font-semibold text-navy-900">{item.question.title}</h2>
+          )}
 
           <QuestionRenderer
             question={item.question}

@@ -4,6 +4,7 @@ import type { RendererProps } from '../types'
 import { DropdownBlanksRenderer, TypedBlanksRenderer } from './blanks'
 import { MultipleChoiceRenderer, SingleChoiceRenderer } from './choice'
 import { HighlightWordsRenderer } from './highlight'
+import { IeltsCueCardRenderer, IeltsInterviewRenderer, IeltsTaskRenderer } from './ielts'
 import { ReorderRenderer } from './reorder'
 import { AudioPromptRenderer, ImagePromptRenderer, ReadAloudRenderer } from './speaking'
 import { DictationRenderer, WritingTextRenderer } from './writing'
@@ -37,6 +38,17 @@ export function QuestionRenderer(props: RendererProps) {
       return <HighlightWordsRenderer {...props} />
     case 'dictation':
       return <DictationRenderer {...props} />
+    case 'ielts-tfng':
+    case 'ielts-matching':
+    case 'ielts-completion':
+    case 'ielts-labelling':
+    case 'ielts-short-answer':
+    case 'ielts-mcq':
+      return <IeltsTaskRenderer {...props} />
+    case 'ielts-cue-card':
+      return <IeltsCueCardRenderer {...props} />
+    case 'ielts-interview':
+      return <IeltsInterviewRenderer {...props} />
     default:
       return (
         <p className="rounded-xl border border-amber-200 bg-amber-50 p-4 text-sm text-amber-900">

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" width="800" height="520" role="img" aria-label="Returns processing area">
+<rect width="800" height="520" fill="#ffffff"/>
+<text x="400" y="38" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="21" font-weight="600" fill="#0f172a" text-anchor="middle">Returns processing area</text>
+<rect x="79" y="64" width="642" height="428" fill="#fbfdff" stroke="#cbd5e1" stroke-width="1.5"/>
+<rect x="81" y="66" width="103" height="103" rx="6" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="132.5" y="122.5" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="13.5" fill="#0f172a" text-anchor="middle">Loading door</text>
+<rect x="188" y="66" width="370.5" height="49.5" rx="6" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.5"/>
+<circle cx="309.3" cy="90.8" r="12" fill="#0f172a"/>
+<text x="309.3" y="95.8" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">1</text>
+<line x1="325.3" y1="97.8" x2="433.3" y2="97.8" stroke="#475569" stroke-width="1.5" stroke-dasharray="4 3"/>
+<rect x="562.5" y="66" width="156.5" height="103" rx="6" fill="#f8fafc" stroke="#64748b" stroke-width="1.5"/>
+<circle cx="576.8" cy="117.5" r="12" fill="#0f172a"/>
+<text x="576.8" y="122.5" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">4</text>
+<line x1="592.8" y1="124.5" x2="700.8" y2="124.5" stroke="#475569" stroke-width="1.5" stroke-dasharray="4 3"/>
+<rect x="81" y="173" width="103" height="103" rx="6" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+<circle cx="85" cy="224.5" r="12" fill="#0f172a"/>
+<text x="85" y="229.5" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">2</text>
+<line x1="101" y1="231.5" x2="176" y2="231.5" stroke="#475569" stroke-width="1.5" stroke-dasharray="4 3"/>
+<rect x="241.5" y="173" width="263.5" height="156.5" rx="6" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="373.3" y="256.3" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="13.5" fill="#0f172a" text-anchor="middle">Unpacking benches</text>
+<rect x="616" y="173" width="103" height="317" rx="6" fill="#e8eefc" stroke="#5b7bd5" stroke-width="1.5"/>
+<text x="667.5" y="336.5" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="13.5" fill="#0f172a" text-anchor="middle">Resale racks</text>
+<rect x="81" y="387" width="156.5" height="103" rx="6" fill="#f8fafc" stroke="#64748b" stroke-width="1.5"/>
+<circle cx="95.3" cy="438.5" r="12" fill="#0f172a"/>
+<text x="95.3" y="443.5" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">3</text>
+<line x1="111.3" y1="445.5" x2="219.3" y2="445.5" stroke="#475569" stroke-width="1.5" stroke-dasharray="4 3"/>
+<rect x="241.5" y="387" width="156.5" height="103" rx="6" fill="#f8fafc" stroke="#64748b" stroke-width="1.5"/>
+<text x="319.8" y="435.5" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="13.5" fill="#0f172a" text-anchor="middle">Supervisor's</text>
+<text x="319.8" y="451.5" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="13.5" fill="#0f172a" text-anchor="middle">office</text>
+<rect x="402" y="387" width="103" height="103" rx="6" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+<circle cx="406" cy="438.5" r="12" fill="#0f172a"/>
+<text x="406" y="443.5" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">5</text>
+<line x1="422" y1="445.5" x2="497" y2="445.5" stroke="#475569" stroke-width="1.5" stroke-dasharray="4 3"/>
+<text x="560.5" y="470.6" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="13" font-style="italic" fill="#475569" text-anchor="middle">To main warehouse</text>
+<polygon points="756,22 748,46 756,40 764,46" fill="#0f172a"/>
+<text x="756" y="64" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#0f172a" text-anchor="middle">N</text>
+</svg>

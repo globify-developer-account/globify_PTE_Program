@@ -185,6 +185,22 @@ machine with ffmpeg (Windows voices, or natural voices with
 `AI_SPEECH_API_KEY` set), commit the new files in `public/media`, deploy, then
 run the import again.
 
+### Load the IELTS bank
+
+`npm run db:seed` already writes the IELTS bank in `content/ielts`. On a
+database that was seeded before the IELTS content existed, or after you edit
+those files, import just the IELTS bank:
+
+```bash
+npm run content:ielts:import
+```
+
+It touches only IELTS question types and questions, keeps each question's
+status, and never replaces media an administrator uploaded. The Listening
+recordings and IELTS figures are committed under `public/media/questions`; if
+you add or change a script or figure, run `npm run content:media` on a machine
+with ffmpeg first, as above. See [`IELTS.md`](IELTS.md).
+
 ---
 
 ## Step 6 — Verify storage

@@ -1,9 +1,11 @@
 import 'server-only'
-import type { Difficulty, Exam, PteSection, Prisma } from '@prisma/client'
+import type { Difficulty, Exam, IeltsVariant, PteSection, Prisma, ScoreScale } from '@prisma/client'
 import { prisma } from './db'
 import { assertQuota, consumeQuota, getEntitlements, type Entitlements } from './access'
 import { badRequest, notFound } from './http'
 import { questionType, type RendererKey } from './pte/question-types'
+import { ieltsQuestionType, isIeltsQuestionType, type IeltsRendererKey } from './exams/ielts/question-types'
+import { parseIeltsContent, type IeltsContent } from './exams/ielts/tasks'
 import {
   parseBlankOptions,
   parseChoiceOptions,
@@ -25,6 +27,9 @@ import { pickSessionQuestions } from './practice-selection'
  * the page source waiting to be read.
  */
 
+/** Every renderer key the practice engine dispatches on, across both exams. */
+export type AnyRendererKey = RendererKey | IeltsRendererKey
+
 export interface PublicQuestion {
   id: string
   code: string
@@ -37,7 +42,10 @@ export interface PublicQuestion {
   typeName: string
   shortName: string
   section: PteSection
-  renderer: RendererKey
+  exam: Exam
+  /** IELTS Academic or General Training, for content that differs between them. */
+  variant: IeltsVariant | null
+  renderer: AnyRendererKey
   difficulty: Difficulty
   timeLimitSeconds: number | null
   preparationSeconds: number | null
@@ -53,9 +61,15 @@ export interface PublicQuestion {
   words: string[] | null
   /** Shuffled boxes for Re-order Paragraphs — order is decided server-side. */
   reorderItems: ChoiceOption[] | null
+  /**
+   * IELTS Reading, Listening and Speaking content: the task's items, lists and
+   * template, or the examiner's questions and cue card. Never holds answers —
+   * those are in `correctAnswer`, which is not sent.
+   */
+  ielts: IeltsContent | null
 }
 
-const questionSelect = {
+export const publicQuestionSelect = {
   id: true,
   code: true,
   title: true,
@@ -64,6 +78,7 @@ const questionSelect = {
   imageUrl: true,
   audioUrl: true,
   audioTranscript: true,
+  variant: true,
   options: true,
   difficulty: true,
   timeLimitSeconds: true,
@@ -77,6 +92,7 @@ const questionSelect = {
       name: true,
       shortName: true,
       section: true,
+      exam: true,
       renderer: true,
       defaultTimeLimitSeconds: true,
       defaultPreparationSeconds: true,
@@ -84,7 +100,7 @@ const questionSelect = {
   },
 } satisfies Prisma.QuestionSelect
 
-type QuestionRow = Prisma.QuestionGetPayload<{ select: typeof questionSelect }>
+type QuestionRow = Prisma.QuestionGetPayload<{ select: typeof publicQuestionSelect }>
 
 /**
  * Deterministic shuffle seeded by the question id, so Re-order Paragraphs shows
@@ -105,8 +121,8 @@ function seededShuffle<T>(items: T[], seed: string): T[] {
 }
 
 export async function toPublicQuestion(row: QuestionRow): Promise<PublicQuestion> {
-  const definition = questionType(row.questionType.code)
-  const renderer = (definition?.renderer ?? row.questionType.renderer) as RendererKey
+  const definition = questionType(row.questionType.code) ?? ieltsQuestionType(row.questionType.code)
+  const renderer = (definition?.renderer ?? row.questionType.renderer) as AnyRendererKey
 
   const choices = parseChoiceOptions(row.options)
   const blanks = parseBlankOptions(row.options)
@@ -129,6 +145,8 @@ export async function toPublicQuestion(row: QuestionRow): Promise<PublicQuestion
     typeName: row.questionType.name,
     shortName: row.questionType.shortName,
     section: row.questionType.section,
+    exam: row.questionType.exam,
+    variant: row.variant,
     renderer,
     difficulty: row.difficulty,
     timeLimitSeconds: row.timeLimitSeconds ?? row.questionType.defaultTimeLimitSeconds,
@@ -141,6 +159,7 @@ export async function toPublicQuestion(row: QuestionRow): Promise<PublicQuestion
     segments: needsSegments && row.passage ? segmentPassage(row.passage) : null,
     words: highlightSource ? tokenizeWords(highlightSource) : null,
     reorderItems: renderer === 'reorder' ? seededShuffle(choices, row.id) : null,
+    ielts: row.questionType.exam === 'IELTS' ? parseIeltsContent(row.options) : null,
   }
 }
 
@@ -169,6 +188,12 @@ export async function startPracticeSession(
   const ent = entitlements ?? (await getEntitlements(input.userId))
   await assertQuota(input.userId, 'practice', ent)
 
+  // IELTS Reading and Academic Task 1 differ between Academic and General
+  // Training. A student who has chosen one is only given that one's content,
+  // plus everything the two share.
+  const isIelts = input.exam === 'IELTS' || (input.typeCode ? isIeltsQuestionType(input.typeCode) : false)
+  const ieltsVariant = isIelts ? await studentIeltsVariant(input.userId) : null
+
   const where: Prisma.QuestionWhereInput = {
     status: 'PUBLISHED',
     ...(input.typeCode ? { questionType: { code: input.typeCode } } : {}),
@@ -178,6 +203,7 @@ export async function startPracticeSession(
       ? { questionType: { section: input.section, exam: input.exam ?? 'PTE' } }
       : {}),
     ...(input.difficulty ? { difficulty: input.difficulty } : {}),
+    ...(ieltsVariant ? { OR: [{ variant: null }, { variant: ieltsVariant }] } : {}),
     // Free accounts only ever see free questions — enforced here, on the server.
     ...(ent.isPremium ? {} : { isPremium: false }),
   }
@@ -201,6 +227,12 @@ export async function startPracticeSession(
   })
 
   return { sessionId, questionIds }
+}
+
+/** The IELTS variant on the student's profile, or null when they have not chosen one. */
+export async function studentIeltsVariant(userId: string): Promise<IeltsVariant | null> {
+  const profile = await prisma.profile.findUnique({ where: { userId }, select: { ieltsVariant: true } })
+  return profile?.ieltsVariant ?? null
 }
 
 /**
@@ -244,7 +276,9 @@ export async function createSessionForQuestions(input: {
     throw notFound('There are no published questions available for this selection yet.')
   }
 
-  const definition = input.typeCode ? questionType(input.typeCode) : undefined
+  const definition = input.typeCode
+    ? (questionType(input.typeCode) ?? ieltsQuestionType(input.typeCode))
+    : undefined
   const session = await prisma.practiceSession.create({
     data: {
       userId: input.userId,
@@ -273,7 +307,7 @@ export interface SessionQuestionState {
   attemptId: string
   status: string
   question: PublicQuestion
-  score: { overall: number; isCorrect: boolean | null } | null
+  score: { overall: number; isCorrect: boolean | null; scale: ScoreScale; band: number | null } | null
 }
 
 export interface SessionState {
@@ -295,8 +329,8 @@ export async function loadSession(sessionId: string, userId: string): Promise<Se
       attempts: {
         orderBy: { createdAt: 'asc' },
         include: {
-          score: { select: { overall: true, isCorrect: true } },
-          question: { select: questionSelect },
+          score: { select: { overall: true, isCorrect: true, scale: true, band: true } },
+          question: { select: publicQuestionSelect },
         },
       },
     },
@@ -309,7 +343,14 @@ export async function loadSession(sessionId: string, userId: string): Promise<Se
       attemptId: attempt.id,
       status: attempt.status,
       question: await toPublicQuestion(attempt.question),
-      score: attempt.score ? { overall: attempt.score.overall, isCorrect: attempt.score.isCorrect } : null,
+      score: attempt.score
+        ? {
+            overall: attempt.score.overall,
+            isCorrect: attempt.score.isCorrect,
+            scale: attempt.score.scale,
+            band: attempt.score.band,
+          }
+        : null,
     })
   }
 
@@ -424,6 +465,8 @@ export async function getTypeSummaries(
   userId: string,
   section?: PteSection,
   exam: Exam = 'PTE',
+  /** IELTS only: count just the questions a student on this variant can be given. */
+  variant: IeltsVariant | null = null,
 ): Promise<TypeSummary[]> {
   const types = await prisma.questionType.findMany({
     where: { isActive: true, exam, ...(section ? { section } : {}) },
@@ -434,7 +477,13 @@ export async function getTypeSummaries(
       shortName: true,
       section: true,
       description: true,
-      _count: { select: { questions: { where: { status: 'PUBLISHED' } } } },
+      _count: {
+        select: {
+          questions: {
+            where: { status: 'PUBLISHED', ...(variant ? { OR: [{ variant: null }, { variant }] } : {}) },
+          },
+        },
+      },
     },
   })
 

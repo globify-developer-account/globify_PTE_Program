@@ -62,6 +62,12 @@ use a browser recorder that reproduces the exam's preparation countdown and
 auto-stop, because a student who has only practised with a manual start button
 is not ready for the test.
 
+**IELTS.** Listening, Reading (Academic and General Training), Writing and
+Speaking, task by task, each reported as a band. Reading and Listening are
+marked against the key and converted with the band tables; Writing and Speaking
+go to the AI assessor on the four public criteria. The bank is original content
+in `content/ielts` — see [`docs/IELTS.md`](docs/IELTS.md).
+
 **Scoring.** Objectively-scored tasks are marked by the published PTE rules —
 adjacent-pair scoring for Re-order Paragraphs, +1/−1 with a floor of zero for
 multiple-answer questions, word-by-word for Write From Dictation. These never
@@ -130,6 +136,9 @@ only in environment variables, so a compromised admin session cannot read them.
 | `npm run db:deploy` | Apply migrations |
 | `npm run db:seed` | Seed content and demo accounts (idempotent) |
 | `npm run db:studio` | Prisma Studio |
+| `npm run content:media` | Build question recordings and figures (PTE and IELTS) |
+| `npm run content:ielts:check` | Validate the IELTS content files, no database needed |
+| `npm run content:ielts:import` | Write the IELTS bank to an existing database |
 | `npm run verify:storage` | Prove object storage round-trips and is private |
 
 ---
@@ -142,6 +151,7 @@ only in environment variables, so a compromised admin session cannot read them.
 | [`docs/GO-LIVE.md`](docs/GO-LIVE.md) | Pre-launch checklist |
 | [`docs/AI.md`](docs/AI.md) | AI providers, prompts, cost control |
 | [`docs/CONVERSATIONS.md`](docs/CONVERSATIONS.md) | AI Conversations: scenarios, speech, correction policy |
+| [`docs/IELTS.md`](docs/IELTS.md) | IELTS: content policy, file formats, marking |
 | [`docs/PAYMENTS.md`](docs/PAYMENTS.md) | Payment flows and webhook contract |
 | [`docs/TESTING.md`](docs/TESTING.md) | What is tested and how to extend it |
 | [`.env.production.example`](.env.production.example) | Every production variable, explained |

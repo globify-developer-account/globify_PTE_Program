@@ -1,0 +1,479 @@
+{
+  "kind": "reading",
+  "passages": [
+    {
+      "id": "gt-ashcombe-courses",
+      "title": "Spring courses at Ashcombe Adult Learning Centre",
+      "variant": "GENERAL_TRAINING",
+      "difficulty": "EASY",
+      "tags": ["everyday", "education", "section-1"],
+      "labelled": true,
+      "isPremium": false,
+      "paragraphs": [
+        "Upholstery for Beginners. Give an old chair a new life. Over ten weeks you will learn how to strip a seat back to its frame, replace the padding and fit new fabric neatly. Please bring a small item such as a footstool or dining chair to work on; all tools are provided. Fabric can be bought from the tutor at the price she paid for it. Your tutor, Gwen Hartley, has run her own furniture restoration business for over twenty years. Because of the size of the workshop, the class is limited to eight people. Tuesdays, 7.00–9.30 pm. £145.",
+        "Spanish for Travellers. Planning a trip to Spain or Latin America? This relaxed course concentrates on the language you will need to order meals, ask for directions, use public transport and check into a hotel. It is designed for complete beginners, so no previous study of Spanish is necessary. The course is taught by Lucía Ortega, a native speaker with many years' experience of teaching adults. The fee includes a coursebook with audio recordings that you can download to your phone. Mondays, 6.30–8.00 pm, for twelve weeks. £96.",
+        "Website Building Made Simple. Create an attractive website for your club, hobby or small business without writing a single line of code. You will learn how to choose a design, add photographs and make your site easy to find on search engines. Learners should already be comfortable using email and browsing the internet. Laptops are available in the classroom, although you are welcome to bring your own. If you are unable to come to the centre, you can join each session live from home using a link that we will send you. Wednesdays, 7.00–9.00 pm, for six weeks. £85.",
+        "Family History Research. Discover where your ancestors lived and worked, using census returns, parish registers and online archives. Unlike our other courses, this one meets in the afternoon, from 2.00 to 4.00 pm on Thursdays, for eight weeks. In week five, the group will visit the county record office to look at original documents. During the course, learners will also have free access to two subscription websites that normally charge a monthly fee. £70, or £50 for those aged 65 and over.",
+        "Cooking on a Budget. Learn to prepare tasty, healthy meals for a family of four for under £10. In each session you will cook two dishes, which you can take home to share, so please remember to bring some containers with lids. All ingredients are included in the fee. Parents are welcome to bring a son or daughter aged between 12 and 16 at no extra charge. Please let us know about any food allergies when you enrol. Fridays, 6.00–8.30 pm, for five weeks. £110."
+      ],
+      "tasks": [
+        {
+          "typeCode": "IELTS_READING_MATCHING_INFORMATION",
+          "instructions": "Look at the five courses, A–E. For which course are the following statements true? Choose the correct letter, A–E. You may use any letter more than once.",
+          "bankTitle": "Courses",
+          "bank": [
+            { "id": "A", "text": "Upholstery for Beginners" },
+            { "id": "B", "text": "Spanish for Travellers" },
+            { "id": "C", "text": "Website Building Made Simple" },
+            { "id": "D", "text": "Family History Research" },
+            { "id": "E", "text": "Cooking on a Budget" }
+          ],
+          "allowReuse": true,
+          "items": [
+            {
+              "text": "Learners can take part without travelling to the centre.",
+              "answer": "C",
+              "explanation": "C: 'If you are unable to come to the centre, you can join each session live from home'. No other course offers a way to attend from home."
+            },
+            {
+              "text": "A book is provided at no additional cost.",
+              "answer": "B",
+              "explanation": "B: 'The fee includes a coursebook with audio recordings'. Course E includes ingredients in the fee, not a book."
+            },
+            {
+              "text": "Older learners are charged a lower fee.",
+              "answer": "D",
+              "explanation": "D: '£70, or £50 for those aged 65 and over'. No other course has a reduced price based on age."
+            },
+            {
+              "text": "Students need to bring something to carry food home in.",
+              "answer": "E",
+              "explanation": "E: the dishes 'you can take home to share, so please remember to bring some containers with lids'. In A, students bring a piece of furniture to work on, not something for carrying food."
+            },
+            {
+              "text": "Only a small number of places are available.",
+              "answer": "A",
+              "explanation": "A: 'Because of the size of the workshop, the class is limited to eight people.' No other course mentions a maximum number of students."
+            },
+            {
+              "text": "Some existing skills are expected before the course begins.",
+              "answer": "C",
+              "explanation": "C: 'Learners should already be comfortable using email and browsing the internet.' B, by contrast, is 'designed for complete beginners'."
+            }
+          ]
+        },
+        {
+          "typeCode": "IELTS_READING_TFNG",
+          "items": [
+            {
+              "text": "The upholstery tutor has experience of running a business.",
+              "answer": "TRUE",
+              "explanation": "A: Gwen Hartley 'has run her own furniture restoration business for over twenty years'."
+            },
+            {
+              "text": "Learners on the Spanish course should have studied some Spanish before.",
+              "answer": "FALSE",
+              "explanation": "B: the course 'is designed for complete beginners, so no previous study of Spanish is necessary'. This contradicts the statement."
+            },
+            {
+              "text": "The Spanish tutor grew up in Spain.",
+              "answer": "NOT GIVEN",
+              "explanation": "B says only that Lucía Ortega is 'a native speaker'. A native speaker of Spanish could come from any Spanish-speaking country, including those in Latin America, and the text never says where she grew up."
+            },
+            {
+              "text": "Students on the website course have to use the laptops provided by the centre.",
+              "answer": "FALSE",
+              "explanation": "C: 'Laptops are available in the classroom, although you are welcome to bring your own.' Students may use their own laptops, so they do not have to use the centre's."
+            },
+            {
+              "text": "Only one of the five courses takes place during the day.",
+              "answer": "TRUE",
+              "explanation": "D: 'Unlike our other courses, this one meets in the afternoon.' The other four courses all start at 6.00 pm or later."
+            },
+            {
+              "text": "The cooking course is run by a professional chef.",
+              "answer": "NOT GIVEN",
+              "explanation": "E describes the meals, the fee and the timetable but says nothing about who teaches the course, so there is no information about whether the tutor is a chef."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gt-tool-library",
+      "title": "Brenmouth Tool Library: borrow it, don't buy it",
+      "variant": "GENERAL_TRAINING",
+      "difficulty": "EASY",
+      "tags": ["everyday", "community", "section-1"],
+      "labelled": false,
+      "isPremium": false,
+      "paragraphs": [
+        "Do you own a drill that has been used only twice? Most household tools spend nearly all their lives in a cupboard. From 3 March, residents of Brenmouth will be able to borrow, rather than buy, the equipment they need for home repairs, decorating and gardening. The Tool Library is run by volunteers with support from Brenmouth Town Council and is based in the former bakery on Quarry Lane, opposite the community garden.",
+        "What can I borrow? More than 400 items have been donated by local people or bought with a council grant. These include power drills, sanders, wallpaper strippers, ladders, lawnmowers, hedge trimmers and pressure washers. We also have a smaller collection of camping equipment, such as tents and cooking stoves. The full catalogue is on our website, which also shows whether each item is available or already on loan.",
+        "Who can join? Membership is open to anyone aged 18 or over who lives or works in the Brenmouth area. To join, visit the library with photo identification and a document showing your address, such as a recent bank statement. Membership costs £20 a year, or £10 for full-time students and people aged over 65. Members may borrow up to four items at a time.",
+        "Borrowing and returning. Most items may be kept for up to seven days. Larger equipment, including lawnmowers and pressure washers, is in high demand and must be returned within three days. Items can be reserved online up to two weeks in advance. Please return everything clean: a charge of £5 is made for any item that has to be cleaned by our volunteers. Items returned late are charged at £2 per day.",
+        "Staying safe. Every power tool is checked by a qualified electrician before it is lent again. If you have not used a particular tool before, a volunteer will be happy to show you how it works. Goggles, gloves and other protective equipment are lent free of charge with any power tool, and we run free workshops on basic DIY skills on the first Saturday of every month.",
+        "Opening hours. Thursday and Friday, 4 pm–7 pm; Saturday, 9 am–1 pm. The library is closed on public holidays. We welcome donations of tools in good working order; please bring these on a Saturday morning. We are also looking for new volunteers, especially people with experience of repairing tools."
+      ],
+      "tasks": [
+        {
+          "typeCode": "IELTS_READING_COMPLETION",
+          "maxWords": 1,
+          "allowNumber": true,
+          "templateTitle": "Brenmouth Tool Library",
+          "template": "# Location and stock\n- based in the old {{1}} on Quarry Lane\n- also lends a few items of {{2}} equipment, e.g. tents\n# Membership\n- members must be aged {{3}} or above\n# Loans\n- lawnmowers and other large items: return within {{4}} days\n# Safety\n- power tools checked by an {{5}} before each loan\n- free monthly {{6}} on basic DIY",
+          "items": [
+            {
+              "answer": "bakery",
+              "explanation": "Paragraph 1: 'based in the former bakery on Quarry Lane'. 'Former' is paraphrased as 'old'."
+            },
+            {
+              "answer": "camping",
+              "explanation": "Paragraph 2: 'We also have a smaller collection of camping equipment, such as tents and cooking stoves.'"
+            },
+            {
+              "answer": ["18", "eighteen"],
+              "explanation": "Paragraph 3: 'Membership is open to anyone aged 18 or over'. 65 is the age for the reduced fee, not the minimum age."
+            },
+            {
+              "answer": ["three", "3"],
+              "explanation": "Paragraph 4: 'Larger equipment, including lawnmowers and pressure washers ... must be returned within three days.' Seven days applies to most other items."
+            },
+            {
+              "answer": "electrician",
+              "explanation": "Paragraph 5: 'Every power tool is checked by a qualified electrician before it is lent again.' 'Qualified electrician' would be two words, so only 'electrician' fits the limit."
+            },
+            {
+              "answer": "workshops",
+              "explanation": "Paragraph 5: 'we run free workshops on basic DIY skills on the first Saturday of every month' – that is, once a month."
+            }
+          ]
+        },
+        {
+          "typeCode": "IELTS_READING_SHORT_ANSWER",
+          "maxWords": 3,
+          "allowNumber": true,
+          "items": [
+            {
+              "text": "Which organisation gives support to the volunteers who run the library?",
+              "answer": ["Brenmouth Town Council", "Town Council", "the Town Council", "the council"],
+              "explanation": "Paragraph 1: 'The Tool Library is run by volunteers with support from Brenmouth Town Council'."
+            },
+            {
+              "text": "Where can people check whether an item has already been borrowed by someone else?",
+              "answer": ["website", "the website", "our website", "on the website", "on our website"],
+              "explanation": "Paragraph 2: 'The full catalogue is on our website, which also shows whether each item is available or already on loan.'"
+            },
+            {
+              "text": "What is the largest number of items a member may have at one time?",
+              "answer": ["four", "4"],
+              "explanation": "Paragraph 3: 'Members may borrow up to four items at a time.'"
+            },
+            {
+              "text": "Besides goggles and gloves, what is lent at no cost with every power tool?",
+              "answer": ["protective equipment", "other protective equipment"],
+              "explanation": "Paragraph 5: 'Goggles, gloves and other protective equipment are lent free of charge with any power tool.'"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gt-lone-working",
+      "title": "Lone working: guidance for staff",
+      "variant": "GENERAL_TRAINING",
+      "difficulty": "MEDIUM",
+      "tags": ["workplace", "health-and-safety", "section-2"],
+      "labelled": true,
+      "isPremium": false,
+      "paragraphs": [
+        "At Brackenridge Housing Association, many employees spend part of their working day on their own. Housing officers visit tenants in their homes, surveyors inspect empty properties and caretakers lock up community halls late in the evening. Anyone who works without a colleague close by, even for a short period, counts as a lone worker under this policy, which applies equally to permanent employees, agency staff and volunteers. Managers must make sure that everyone in their team has read it. Working alone is not dangerous in itself, and the vast majority of visits take place without any difficulty, but when you are on your own, help is not immediately available if something does go wrong.",
+        "Before setting out, always check the tenant's record on the housing system. A red flag beside a name means that an earlier visitor has reported a risk at the address, such as aggressive behaviour or a dangerous dog. Where a flag is shown, either two members of staff must attend, or the tenant should be invited to meet you at one of our local offices instead. Every visit, whether flagged or not, must be entered in the team's shared calendar with the full address and the time you expect to finish. A colleague who does not know where you are cannot send help, however quickly they act.",
+        "Each lone worker is paired with a contact partner for the day, normally someone based in the office. Make sure your work phone is fully charged before you leave, and call or message your partner as soon as each visit ends. If your partner has heard nothing within thirty minutes of your expected finishing time, they will try to reach you twice. If there is still no reply, they will inform the duty manager, who will decide whether to call the police. To avoid unnecessary alarm, update the calendar if a visit is running late. If you need to signal that you are in trouble without the other person realising, ask your partner during a call to 'check the blue file'; they will treat this as a request for immediate help.",
+        "Your personal safety matters more than completing any task. If a situation starts to feel threatening, bring the conversation to a polite close and leave; you do not have to give a reason. Avoid arguing or raising your voice, and wherever possible keep yourself between the other person and the way out. Do not go into a property if the person who answers the door seems to be under the influence of alcohol, or if they are not the person you arranged to see. No member of staff will be criticised for ending a visit early because they felt unsafe, even if their concern later proves to have been unfounded.",
+        "Any incident, including verbal abuse or a threat, must be reported on the online incident form within 24 hours, even if nobody was hurt. These reports allow us to keep the warning flags on the housing system up to date and to identify streets or estates where extra precautions may be needed. Staff involved in a serious incident will be offered a meeting with their line manager within two working days, and can also use our free and confidential counselling service, which is available by telephone at any hour. Time taken off work following a distressing experience will not be counted as sickness absence."
+      ],
+      "tasks": [
+        {
+          "typeCode": "IELTS_READING_MATCHING_HEADINGS",
+          "bankTitle": "List of headings",
+          "bank": [
+            { "id": "i", "text": "Equipment issued to staff who work alone" },
+            { "id": "ii", "text": "Protecting yourself when a visit becomes difficult" },
+            { "id": "iii", "text": "Who the policy covers" },
+            { "id": "iv", "text": "Recording what happened and getting support afterwards" },
+            { "id": "v", "text": "The growing risks faced by staff in the community" },
+            { "id": "vi", "text": "Preparations to make before leaving the office" },
+            { "id": "vii", "text": "Training requirements for new employees" },
+            { "id": "viii", "text": "Arrangements for keeping in touch" }
+          ],
+          "items": [
+            {
+              "text": "Paragraph A",
+              "answer": "iii",
+              "explanation": "A defines a lone worker and lists who the policy applies to: 'permanent employees, agency staff and volunteers'. Heading v is wrong: the paragraph says working alone 'is not dangerous in itself' and mentions no increase in risk."
+            },
+            {
+              "text": "Paragraph B",
+              "answer": "vi",
+              "explanation": "B describes what to do 'Before setting out': check the tenant's record for a red flag and enter every visit in the shared calendar."
+            },
+            {
+              "text": "Paragraph C",
+              "answer": "viii",
+              "explanation": "C explains the contact-partner system: messaging after each visit, what happens if there is no reply, and the 'blue file' signal. The work phone is mentioned only in passing, so heading i does not describe the paragraph."
+            },
+            {
+              "text": "Paragraph D",
+              "answer": "ii",
+              "explanation": "D tells staff what to do if a situation 'starts to feel threatening': leave politely, avoid arguing, stay near the way out and do not enter certain properties."
+            },
+            {
+              "text": "Paragraph E",
+              "answer": "iv",
+              "explanation": "E covers reporting incidents on the online form within 24 hours and the help offered afterwards: a meeting with the line manager and a counselling service."
+            }
+          ]
+        },
+        {
+          "typeCode": "IELTS_READING_SENTENCE_ENDINGS",
+          "bankTitle": "Endings",
+          "bank": [
+            { "id": "A", "text": "will not face any blame for their decision." },
+            { "id": "B", "text": "should explain to the tenant why they are leaving." },
+            { "id": "C", "text": "will pass the matter on to a more senior member of staff." },
+            { "id": "D", "text": "warns staff about a risk noted by a previous visitor." },
+            { "id": "E", "text": "is sent automatically to the police." },
+            { "id": "F", "text": "helps the association decide where additional safety measures are needed." }
+          ],
+          "items": [
+            {
+              "text": "A red flag beside a tenant's name",
+              "answer": "D",
+              "explanation": "Paragraph B: 'A red flag beside a name means that an earlier visitor has reported a risk at the address'."
+            },
+            {
+              "text": "A contact partner who gets no reply after trying twice",
+              "answer": "C",
+              "explanation": "Paragraph C: 'If there is still no reply, they will inform the duty manager'. It is the duty manager, not the partner, who decides whether to call the police."
+            },
+            {
+              "text": "Staff who end a visit early because they feel unsafe",
+              "answer": "A",
+              "explanation": "Paragraph D: 'No member of staff will be criticised for ending a visit early because they felt unsafe'. Ending B is wrong because the text says 'you do not have to give a reason'."
+            },
+            {
+              "text": "The information collected on incident forms",
+              "answer": "F",
+              "explanation": "Paragraph E: the reports 'allow us to keep the warning flags ... up to date and to identify streets or estates where extra precautions may be needed'. Nothing says the forms go to the police, so ending E is wrong."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gt-returns-area",
+      "title": "The returns area: a guide for new staff",
+      "variant": "GENERAL_TRAINING",
+      "difficulty": "MEDIUM",
+      "tags": ["workplace", "warehouse", "section-2"],
+      "labelled": false,
+      "isPremium": false,
+      "paragraphs": [
+        "Welcome to the returns team at Corvane Home Direct. Around 6,000 parcels come back to this site every week, and the way we handle them makes a real difference to the business. An item that is checked and returned to stock quickly can be sold again at full price, while one that is left in a corner for a month often ends up being thrown away. This guide explains how the returns area is laid out and who is responsible for each stage of the process. Please read it before your first shift.",
+        "Returned parcels arrive by van at the loading door in the north-west corner of the area. Receivers, who always work in pairs, unload the vans and scan the barcode on each parcel. This records its arrival on our system and sends an automatic message telling the customer that their return has been received. The receivers then place each parcel on the conveyor, which runs along the north wall and carries it towards the unpacking benches in the centre of the room. Empty cardboard is collected throughout the day and taken to the baler, which stands just south of the loading door and presses the cardboard into blocks for recycling. Only staff who have completed the baler training may operate it.",
+        "At the benches, graders open each parcel and examine the contents. Anything unused and still in its original packaging is given grade A and goes straight back into stock on the resale racks, which line the east wall. Items that have been used but are in perfect working order receive grade B and are sold at a reduced price on our outlet website. Anything broken or incomplete is given grade C and sent for recycling. Graders must never test electrical goods by plugging them in; this is done by a separate testing team in the main warehouse.",
+        "Some returns need special handling. Items with damaged batteries, leaking liquids or broken glass must be placed in the cage in the south-west corner, which is kept locked at all times. Only the shift supervisor has a key, and he or she arranges for the contents to be collected by a specialist disposal company. If you find an item of this kind, put it in one of the yellow trays beside your bench and call the supervisor; do not carry it across the room yourself.",
+        "Grade B items are taken to the studio in the north-east corner, where listing assistants photograph them from several angles and write a short description of any marks or signs of wear. Accurate descriptions are essential: most complaints about outlet purchases come from customers who feel that the condition of an item was not made clear to them.",
+        "The supervisor's office is on the south wall, between the cage and the staff lockers. Refunds are normally paid automatically once a parcel has been graded, but for any item worth more than £200, the supervisor must check the grader's decision before the customer receives their money. Personal belongings, including mobile phones, must be kept in the lockers during working hours. Phones may be used during breaks, which are taken in the canteen in the main warehouse."
+      ],
+      "tasks": [
+        {
+          "typeCode": "IELTS_READING_DIAGRAM_LABEL",
+          "maxWords": 1,
+          "allowNumber": false,
+          "figure": {
+            "title": "Returns processing area",
+            "columns": 12,
+            "rows": 8,
+            "areas": [
+              { "x": 0, "y": 0, "w": 2, "h": 2, "label": "Loading door", "tone": "path" },
+              { "x": 2, "y": 0, "w": 7, "h": 1, "label": "{{1}}", "tone": "path" },
+              { "x": 9, "y": 0, "w": 3, "h": 2, "label": "{{4}}", "tone": "room" },
+              { "x": 0, "y": 2, "w": 2, "h": 2, "label": "{{2}}", "tone": "plain" },
+              { "x": 3, "y": 2, "w": 5, "h": 3, "label": "Unpacking benches", "tone": "plain" },
+              { "x": 10, "y": 2, "w": 2, "h": 6, "label": "Resale racks", "tone": "building" },
+              { "x": 0, "y": 6, "w": 3, "h": 2, "label": "{{3}}", "tone": "room" },
+              { "x": 3, "y": 6, "w": 3, "h": 2, "label": "Supervisor's office", "tone": "room" },
+              { "x": 6, "y": 6, "w": 2, "h": 2, "label": "{{5}}", "tone": "plain" }
+            ],
+            "captions": [{ "x": 9, "y": 7.6, "text": "To main warehouse" }],
+            "compass": true
+          },
+          "items": [
+            {
+              "answer": "conveyor",
+              "explanation": "Paragraph 2: 'the conveyor, which runs along the north wall' from the loading door towards the benches."
+            },
+            {
+              "answer": "baler",
+              "explanation": "Paragraph 2: 'the baler, which stands just south of the loading door'."
+            },
+            {
+              "answer": "cage",
+              "explanation": "Paragraph 4: hazardous items 'must be placed in the cage in the south-west corner, which is kept locked at all times'."
+            },
+            {
+              "answer": "studio",
+              "explanation": "Paragraph 5: 'Grade B items are taken to the studio in the north-east corner'."
+            },
+            {
+              "answer": "lockers",
+              "explanation": "Paragraph 6: 'The supervisor's office is on the south wall, between the cage and the staff lockers', so the lockers are on the other side of the office from the cage."
+            }
+          ]
+        },
+        {
+          "typeCode": "IELTS_READING_MATCHING_FEATURES",
+          "instructions": "Look at the following statements and the list of staff roles below. Match each statement with the correct role, A–D. You may use any letter more than once.",
+          "bankTitle": "Staff roles",
+          "bank": [
+            { "id": "A", "text": "receivers" },
+            { "id": "B", "text": "graders" },
+            { "id": "C", "text": "listing assistants" },
+            { "id": "D", "text": "the shift supervisor" }
+          ],
+          "allowReuse": true,
+          "items": [
+            {
+              "text": "They decide which category each returned item belongs in.",
+              "answer": "B",
+              "explanation": "Paragraph 3: graders 'open each parcel and examine the contents', then give each item grade A, B or C."
+            },
+            {
+              "text": "They are the only staff able to open the area where hazardous returns are kept.",
+              "answer": "D",
+              "explanation": "Paragraph 4: the cage 'is kept locked at all times. Only the shift supervisor has a key'."
+            },
+            {
+              "text": "Their actions trigger a message to customers confirming that a return has arrived.",
+              "answer": "A",
+              "explanation": "Paragraph 2: receivers 'scan the barcode on each parcel', which 'sends an automatic message telling the customer that their return has been received'."
+            },
+            {
+              "text": "They must approve some refunds before any money is paid.",
+              "answer": "D",
+              "explanation": "Paragraph 6: 'for any item worth more than £200, the supervisor must check the grader's decision before the customer receives their money'."
+            },
+            {
+              "text": "They tell online shoppers about any damage to an item.",
+              "answer": "C",
+              "explanation": "Paragraph 5: listing assistants 'write a short description of any marks or signs of wear' for items sold on the outlet website. Graders examine items but do not write these descriptions."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gt-case-for-mending",
+      "title": "The case for mending",
+      "variant": "GENERAL_TRAINING",
+      "difficulty": "HARD",
+      "tags": ["general-interest", "lifestyle", "section-3"],
+      "labelled": true,
+      "isPremium": true,
+      "paragraphs": [
+        "When the elbow of my favourite jumper finally wore through last winter, my first instinct was to throw it away. It was eight years old, it had cost very little in the first place, and an almost identical replacement could have been delivered to my door the following morning. Instead, partly out of curiosity and partly out of sheer stubbornness, I spent two evenings teaching myself to darn, using wool borrowed from a neighbour. The result is far from invisible – the patch is a noticeably different shade of green – but the jumper is warm and wearable again, and I have found myself thinking about mending ever since.",
+        "My grandmother would have found this story entirely unremarkable. For her generation, repairing clothes was simply part of running a household, as routine as cooking or washing. Socks were darned, collars were unpicked and turned, and children's trousers were patched at the knee until they were too short to wear. Much of this was driven by necessity: clothes were expensive relative to wages, and few families could afford to replace them. It would be sentimental to pretend that people mended out of love for the craft. Many of them, I suspect, would have been delighted to have the option of simply buying something new.",
+        "That option is now available to almost everyone, and the consequences are plain to see. Clothes have become so cheap that many are worn only a handful of times before being discarded, and a garment with a small fault – a loose button, a split seam – is often treated as finished. Retailers are frequently blamed for this, and not without reason, but I think it is too convenient to place all the responsibility on them. Shoppers, too, have come to regard clothes as temporary, and that attitude will not change simply because a few companies promise to do better.",
+        "What surprised me most about my own small experiment was not the money I saved, which was trivial, but how much I enjoyed it. Repairing something by hand demands a particular kind of concentration, quite unlike the restless attention we give to screens. Mistakes are visible and must be unpicked; progress is slow but unmistakable. Several friends who have taken up mending describe the same feeling, and one of them now spends her Sunday evenings fixing other people's clothes because, as she puts it, it is the only time in the week when her mind is quiet. I would not go so far as to call darning a cure for anxiety, but I am convinced that, for most people, an hour of it does more good than an hour spent scrolling through a phone.",
+        "There are encouraging signs that others feel the same way. Repair cafés, where volunteers help visitors to fix anything from toasters to torn coats, have opened in many towns, and a number of young designers have begun to make a feature of mending, using brightly coloured thread to draw attention to a repair rather than conceal it. I find this movement appealing, though not without reservations. Once mending becomes a fashion statement, there is a danger that it turns into yet another thing to buy – special kits, expensive threads, paid online courses – rather than a habit that costs almost nothing.",
+        "The greater obstacle, in my view, is skill. Very few people under the age of fifty were ever taught to sew, and confidence drains away quickly when a first attempt goes wrong. Some schools have reintroduced basic textile skills, and I would like to see this become far more widespread – not as a nostalgic gesture, but as a practical life skill to sit alongside cooking and managing money. Manufacturers could help too. Spare buttons and an extra centimetre or two of fabric at the seams add very little to the cost of a garment, yet both are becoming increasingly rare.",
+        "None of this will transform the clothing industry on its own. One person darning a jumper makes no measurable difference to the vast quantities of textiles thrown away each year, and I am wary of arguments that place the burden of solving large problems on individual consumers. Yet I do not think that is a reason to dismiss mending altogether. Habits spread, and the people I know who repair their clothes tend to buy fewer of them and to choose them more carefully. The patch on my elbow is a small thing, but it has changed the way I look at everything else in my wardrobe."
+      ],
+      "tasks": [
+        {
+          "typeCode": "IELTS_READING_YNNG",
+          "items": [
+            {
+              "text": "The writer decided to mend the jumper mainly because buying a new one would have been too expensive.",
+              "answer": "NO",
+              "explanation": "A: the jumper 'had cost very little in the first place', and the writer mended it 'partly out of curiosity and partly out of sheer stubbornness'. D adds that the money saved 'was trivial'. Cost was not the reason."
+            },
+            {
+              "text": "Most people of the writer's grandmother's generation mended their clothes because they took pleasure in it.",
+              "answer": "NO",
+              "explanation": "B: mending 'was driven by necessity', and 'It would be sentimental to pretend that people mended out of love for the craft.' The writer rejects the idea that enjoyment was the reason."
+            },
+            {
+              "text": "Shoppers, as well as retailers, are responsible for the way clothes are now treated.",
+              "answer": "YES",
+              "explanation": "C: 'it is too convenient to place all the responsibility on them [retailers]. Shoppers, too, have come to regard clothes as temporary'."
+            },
+            {
+              "text": "For most people, mending offers greater benefits than the same amount of time spent on their phones.",
+              "answer": "YES",
+              "explanation": "D: 'I am convinced that, for most people, an hour of it does more good than an hour spent scrolling through a phone.'"
+            },
+            {
+              "text": "Repair cafés tend to attract more older people than younger ones.",
+              "answer": "NOT GIVEN",
+              "explanation": "E mentions repair cafés and what volunteers fix there, but says nothing about the age of the people who use them. F discusses the sewing skills of people under fifty, not who visits repair cafés."
+            }
+          ]
+        },
+        {
+          "typeCode": "IELTS_READING_MCQ",
+          "items": [
+            {
+              "text": "What does the writer say about the repair to the jumper in paragraph A?",
+              "options": [
+                { "id": "A", "text": "It cannot be seen unless you look closely." },
+                { "id": "B", "text": "It was done with wool the writer bought specially." },
+                { "id": "C", "text": "It is noticeable, but it has made the jumper usable again." },
+                { "id": "D", "text": "It took the writer longer than expected." }
+              ],
+              "answer": "C",
+              "explanation": "Paragraph A: 'The result is far from invisible ... but the jumper is warm and wearable again.' Option A is contradicted by 'far from invisible'; B is wrong because the wool was 'borrowed from a neighbour'; the writer never says how long the repair was expected to take (D)."
+            },
+            {
+              "text": "What is the writer's view of mending as a fashion statement?",
+              "options": [
+                { "id": "A", "text": "It is the most effective way to interest young people in repair." },
+                { "id": "B", "text": "It is attractive but could encourage people to spend money." },
+                { "id": "C", "text": "It wrongly draws attention to repairs that should be hidden." },
+                { "id": "D", "text": "It is likely to be a short-lived trend." }
+              ],
+              "answer": "B",
+              "explanation": "Paragraph E: 'I find this movement appealing, though not without reservations' – the danger is that it 'turns into yet another thing to buy'. The writer does not criticise visible repairs (C), compare it with other ways of reaching young people (A) or predict that it will end (D)."
+            },
+            {
+              "text": "Which TWO changes does the writer recommend in paragraph F?",
+              "choose": 2,
+              "options": [
+                { "id": "A", "text": "more widespread teaching of sewing in schools" },
+                { "id": "B", "text": "lower prices for specialist threads" },
+                { "id": "C", "text": "online courses for beginners" },
+                { "id": "D", "text": "more repair cafés" },
+                { "id": "E", "text": "garments that come with materials for future repairs" }
+              ],
+              "answer": ["A", "E"],
+              "explanation": "Paragraph F: the writer would like basic textile skills in schools 'to become far more widespread' (A), and says 'Manufacturers could help too' with 'Spare buttons and an extra centimetre or two of fabric' (E). Threads and online courses appear in paragraph E only as things people might be pushed to buy; repair cafés are described there, not recommended."
+            },
+            {
+              "text": "What point does the writer make in the final paragraph?",
+              "options": [
+                { "id": "A", "text": "Individual shoppers should take responsibility for reducing textile waste." },
+                { "id": "B", "text": "Mending has had no effect on the writer's own attitude to clothes." },
+                { "id": "C", "text": "Mending will eventually force the clothing industry to change." },
+                { "id": "D", "text": "Mending is worthwhile even though its wider impact is limited." }
+              ],
+              "answer": "D",
+              "explanation": "Paragraph G: one person mending 'makes no measurable difference', 'Yet I do not think that is a reason to dismiss mending altogether.' Option A is contradicted ('I am wary of arguments that place the burden ... on individual consumers'), B by 'it has changed the way I look at everything else in my wardrobe', and C by 'None of this will transform the clothing industry on its own'."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

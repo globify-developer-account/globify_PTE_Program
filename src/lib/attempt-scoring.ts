@@ -3,12 +3,20 @@ import type { IeltsVariant, Prisma, PteSection, ScoreScale, ScoreSource } from '
 import { prisma } from './db'
 import { assertQuota, consumeQuota, type Entitlements } from './access'
 import { HttpError, notFound } from './http'
-import { runAi, isSimulated, type IeltsWritingScore, type SpeakingScore, type WritingScore } from './ai'
+import {
+  runAi,
+  isSimulated,
+  type IeltsSpeakingScore,
+  type IeltsWritingScore,
+  type SpeakingScore,
+  type WritingScore,
+} from './ai'
 import { transcriptionProvider } from './ai'
 import { storage } from './storage'
 import { questionType } from './pte/question-types'
 import { ieltsQuestionType, type IeltsQuestionTypeDefinition } from './exams/ielts/question-types'
-import { bandToNormalized, criteriaBand, roundToHalfBand } from './exams/ielts/bands'
+import { bandToNormalized, criteriaBand, estimateTaskBand, roundToHalfBand } from './exams/ielts/bands'
+import { parseIeltsContent, scoreIeltsTask } from './exams/ielts/tasks'
 import { parseCorrectAnswer, parseSelection } from './pte/schemas'
 import { contentOverlap, scoreByRules, type RuleScore } from './pte/scoring'
 import { refreshProgressForAttempt } from './progress'
@@ -48,7 +56,15 @@ export interface ScoredAttempt {
   correctAnswer: unknown
   explanation: string | null
   sampleAnswer: string | null
+  /**
+   * The recording's script, for reviewing an IELTS Listening task. Like the
+   * answer key, it only reaches the browser once the answer is in.
+   */
+  transcript: string | null
 }
+
+/** What each scorer produces; the question's own key, explanation and script are added once, in scoreAttempt. */
+type ScoreOutcome = Omit<ScoredAttempt, 'correctAnswer' | 'explanation' | 'sampleAnswer' | 'transcript'>
 
 const attemptInclude = {
   answer: true,
@@ -116,6 +132,7 @@ export async function scoreAttempt(
       correctAnswer: attempt.question.correctAnswer,
       explanation: attempt.question.explanation,
       sampleAnswer: attempt.question.sampleAnswer,
+      transcript: ielts?.section === 'LISTENING' ? attempt.question.audioTranscript : null,
     }
   } catch (error) {
     await prisma.attempt.update({ where: { id: attempt.id }, data: { status: 'FAILED' } })
@@ -127,7 +144,7 @@ export async function scoreAttempt(
 
 async function scoreWithRules(
   attempt: AttemptWithQuestion,
-): Promise<Omit<ScoredAttempt, 'correctAnswer' | 'explanation' | 'sampleAnswer'>> {
+): Promise<ScoreOutcome> {
   const result = scoreByRules({
     typeCode: attempt.question.questionType.code,
     correctAnswer: parseCorrectAnswer(attempt.question.correctAnswer),
@@ -168,7 +185,7 @@ async function scoreSpeakingAttempt(
   attempt: AttemptWithQuestion,
   userId: string,
   entitlements?: Entitlements,
-): Promise<Omit<ScoredAttempt, 'correctAnswer' | 'explanation' | 'sampleAnswer'>> {
+): Promise<ScoreOutcome> {
   const answer = attempt.answer!
   if (!answer.audioUrl) {
     throw new HttpError(400, 'No recording was saved for this attempt.', 'no_audio')
@@ -283,7 +300,7 @@ async function scoreWritingAttempt(
   attempt: AttemptWithQuestion,
   userId: string,
   entitlements?: Entitlements,
-): Promise<Omit<ScoredAttempt, 'correctAnswer' | 'explanation' | 'sampleAnswer'>> {
+): Promise<ScoreOutcome> {
   const answer = attempt.answer!
   const response = (answer.text ?? '').trim()
   if (!response) throw new HttpError(400, 'No written response was saved for this attempt.', 'no_text')
@@ -387,27 +404,193 @@ async function scoreWritingAttempt(
 // --- IELTS --------------------------------------------------------------------
 
 /**
- * IELTS attempts.
- *
- * Only Writing is wired up today. The other sections have catalogue entries so
- * content can be authored against them, but no renderer and no scorer, so they
- * fail loudly here rather than being quietly marked by the PTE rules — which
- * would report a 10-90 score for a task assessed in bands.
+ * IELTS attempts. Every one is reported on the band scale — never through the
+ * PTE rules, which would report a 10-90 score for a task assessed in bands.
  */
 async function scoreIeltsAttempt(
   attempt: AttemptWithQuestion,
   definition: IeltsQuestionTypeDefinition,
   userId: string,
   entitlements?: Entitlements,
-): Promise<Omit<ScoredAttempt, 'correctAnswer' | 'explanation' | 'sampleAnswer'>> {
-  if (definition.section === 'WRITING') {
-    return scoreIeltsWritingAttempt(attempt, definition, userId, entitlements)
+): Promise<ScoreOutcome> {
+  switch (definition.section) {
+    case 'WRITING':
+      return scoreIeltsWritingAttempt(attempt, definition, userId, entitlements)
+    case 'SPEAKING':
+      return scoreIeltsSpeakingAttempt(attempt, definition, userId, entitlements)
+    case 'READING':
+    case 'LISTENING':
+      return scoreIeltsObjectiveAttempt(attempt, definition)
   }
-  throw new HttpError(
-    501,
-    `IELTS ${definition.section.toLowerCase()} is not available yet. Only Writing is scored in this release.`,
-    'not_implemented',
+}
+
+/**
+ * Reading and Listening: marked item by item against the key, never by a
+ * model. The band is the section table read at this task's rate of correct
+ * answers, using the General Training Reading table where the passage is a
+ * General Training one.
+ */
+async function scoreIeltsObjectiveAttempt(
+  attempt: AttemptWithQuestion,
+  definition: IeltsQuestionTypeDefinition,
+): Promise<ScoreOutcome> {
+  const task = parseIeltsContent(attempt.question.options)
+  if (!task || task.kind !== 'task') {
+    throw new HttpError(500, 'This IELTS task has no question data.', 'no_task')
+  }
+
+  const key = parseCorrectAnswer(attempt.question.correctAnswer).answers ?? {}
+  const selection = parseSelection(attempt.answer?.selection)
+  const result = scoreIeltsTask(task, key, selection.blanks ?? {})
+
+  const variant = attempt.question.variant ?? definition.variant
+  const band = estimateTaskBand(definition.section, variant, result.raw, result.max)
+  const overall = bandToNormalized(band)
+  const isCorrect = result.max > 0 && result.raw === result.max
+
+  await persistScore(attempt.id, {
+    source: 'RULE',
+    overall,
+    scale: 'IELTS_BAND',
+    band,
+    rawScore: result.raw,
+    maxRawScore: result.max,
+    isCorrect,
+    breakdown: {},
+  })
+
+  return {
+    attemptId: attempt.id,
+    overall,
+    scale: 'IELTS_BAND',
+    band,
+    source: 'RULE',
+    isCorrect,
+    breakdown: {},
+    simulated: false,
+    feedback: null,
+    detail: {
+      correctItems: result.raw,
+      totalItems: result.max,
+      items: result.items.map((item) => ({
+        key: `${item.label}. ${item.prompt}`,
+        expected: item.expected,
+        given: item.given,
+        correct: item.correct,
+      })),
+    },
+  }
+}
+
+/**
+ * Speaking: the recording is transcribed, then assessed on the four public
+ * criteria. As with Writing, every band the provider returns is re-derived
+ * here rather than trusted.
+ */
+async function scoreIeltsSpeakingAttempt(
+  attempt: AttemptWithQuestion,
+  definition: IeltsQuestionTypeDefinition,
+  userId: string,
+  entitlements?: Entitlements,
+): Promise<ScoreOutcome> {
+  const answer = attempt.answer!
+  if (!answer.audioUrl) {
+    throw new HttpError(400, 'No recording was saved for this attempt.', 'no_audio')
+  }
+
+  await assertQuota(userId, 'ai_speaking', entitlements)
+
+  const transcript = answer.transcript ?? (await transcribeAnswer(attempt))
+  const profile = await prisma.profile.findUnique({
+    where: { userId },
+    select: { targetBand: true },
+  })
+
+  const partNumber =
+    definition.code === 'IELTS_SPEAKING_PART1' ? 1 : definition.code === 'IELTS_SPEAKING_PART2' ? 2 : 3
+
+  const result = await runAi('IELTS_SPEAKING_SCORE', userId, (provider) =>
+    provider.scoreIeltsSpeaking({
+      questionType: definition.code,
+      questionTitle: attempt.question.title,
+      partNumber,
+      prompt: attempt.question.prompt ?? attempt.question.title,
+      transcript,
+      audioDurationMs: answer.audioDurationMs,
+      targetBand: profile?.targetBand ?? 7,
+    }),
   )
+
+  const payload: IeltsSpeakingScore = result.data
+  const fluency = roundToHalfBand(clamp(payload.fluency_coherence, 0, 9))
+  const lexical = roundToHalfBand(clamp(payload.lexical_resource, 0, 9))
+  const grammar = roundToHalfBand(clamp(payload.grammatical_range_accuracy, 0, 9))
+  const pronunciation = roundToHalfBand(clamp(payload.pronunciation, 0, 9))
+
+  const band = criteriaBand([fluency, lexical, grammar, pronunciation])
+  const overall = bandToNormalized(band)
+  const breakdown: Record<string, number> = {
+    fluencyCoherence: fluency,
+    lexicalResource: lexical,
+    grammaticalRangeAccuracy: grammar,
+    pronunciation,
+  }
+
+  await persistScore(attempt.id, {
+    source: 'AI',
+    overall,
+    scale: 'IELTS_BAND',
+    band,
+    isCorrect: null,
+    breakdown,
+  })
+
+  await persistAnalysis(attempt.id, {
+    provider: result.provider,
+    model: result.model,
+    feature: 'IELTS_SPEAKING_SCORE',
+    result: payload as unknown as Prisma.InputJsonValue,
+    strengths: toStringList(payload.strengths),
+    improvements: toStringList(payload.improvements),
+    suggestions: toStringList(payload.recommendations),
+    suggestedRewrite: null,
+    usage: result.usage,
+    latencyMs: result.latencyMs,
+  })
+
+  await prisma.answer.update({ where: { attemptId: attempt.id }, data: { transcript } })
+  await consumeQuota(userId, 'ai_speaking')
+
+  // Two things a band cannot tell the student on its own: that we heard
+  // nothing (usually a microphone problem, not a band-1 performance), and that
+  // a Part 2 long turn stopped well short of the minute the card asks for.
+  const summary = toStringList(payload.feedback)
+  const seconds = Math.round((answer.audioDurationMs ?? 0) / 1000)
+  if (transcript.trim().length === 0) {
+    summary.unshift('No speech was detected in your recording. Check that the right microphone is selected, then try again.')
+  } else if (partNumber === 2 && seconds > 0 && seconds < 60) {
+    summary.unshift(
+      `You spoke for ${seconds} seconds. A Part 2 answer should run for one to two minutes; stopping early limits Fluency and Coherence.`,
+    )
+  }
+
+  return {
+    attemptId: attempt.id,
+    overall,
+    scale: 'IELTS_BAND',
+    band,
+    source: 'AI',
+    isCorrect: null,
+    breakdown,
+    simulated: isSimulated(result.provider),
+    feedback: {
+      summary,
+      strengths: toStringList(payload.strengths),
+      improvements: toStringList(payload.improvements),
+      suggestions: toStringList(payload.recommendations),
+    },
+    detail: null,
+  }
 }
 
 async function scoreIeltsWritingAttempt(
@@ -415,7 +598,7 @@ async function scoreIeltsWritingAttempt(
   definition: IeltsQuestionTypeDefinition,
   userId: string,
   entitlements?: Entitlements,
-): Promise<Omit<ScoredAttempt, 'correctAnswer' | 'explanation' | 'sampleAnswer'>> {
+): Promise<ScoreOutcome> {
   const answer = attempt.answer!
   const response = (answer.text ?? '').trim()
   if (!response) throw new HttpError(400, 'No written response was saved for this attempt.', 'no_text')

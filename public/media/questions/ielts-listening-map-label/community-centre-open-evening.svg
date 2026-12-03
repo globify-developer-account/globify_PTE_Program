@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" width="800" height="520" role="img" aria-label="Ferrier Street Community Centre: ground floor">
+<rect width="800" height="520" fill="#ffffff"/>
+<text x="400" y="38" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="21" font-weight="600" fill="#0f172a" text-anchor="middle">Ferrier Street Community Centre: ground floor</text>
+<rect x="79" y="64" width="642" height="428" fill="#fbfdff" stroke="#cbd5e1" stroke-width="1.5"/>
+<rect x="81" y="66" width="103" height="156.5" rx="6" fill="#e8eefc" stroke="#5b7bd5" stroke-width="1.5"/>
+<circle cx="132.5" cy="144.3" r="15" fill="#ffffff" stroke="#0f172a" stroke-width="2"/>
+<text x="132.5" y="150.3" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#0f172a" text-anchor="middle">A</text>
+<rect x="188" y="66" width="103" height="156.5" rx="6" fill="#e8eefc" stroke="#5b7bd5" stroke-width="1.5"/>
+<circle cx="239.5" cy="144.3" r="15" fill="#ffffff" stroke="#0f172a" stroke-width="2"/>
+<text x="239.5" y="150.3" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#0f172a" text-anchor="middle">B</text>
+<rect x="295" y="66" width="210" height="156.5" rx="6" fill="#f8fafc" stroke="#64748b" stroke-width="1.5"/>
+<text x="400" y="149.3" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="13.5" fill="#0f172a" text-anchor="middle">Main hall</text>
+<rect x="509" y="66" width="103" height="156.5" rx="6" fill="#e8eefc" stroke="#5b7bd5" stroke-width="1.5"/>
+<circle cx="560.5" cy="144.3" r="15" fill="#ffffff" stroke="#0f172a" stroke-width="2"/>
+<text x="560.5" y="150.3" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#0f172a" text-anchor="middle">C</text>
+<rect x="616" y="66" width="103" height="156.5" rx="6" fill="#e8eefc" stroke="#5b7bd5" stroke-width="1.5"/>
+<circle cx="667.5" cy="144.3" r="15" fill="#ffffff" stroke="#0f172a" stroke-width="2"/>
+<text x="667.5" y="150.3" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#0f172a" text-anchor="middle">D</text>
+<rect x="81" y="226.5" width="638" height="103" rx="6" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="400" y="283" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="13.5" fill="#0f172a" text-anchor="middle">Corridor</text>
+<rect x="81" y="333.5" width="103" height="156.5" rx="6" fill="#e8eefc" stroke="#5b7bd5" stroke-width="1.5"/>
+<circle cx="132.5" cy="411.8" r="15" fill="#ffffff" stroke="#0f172a" stroke-width="2"/>
+<text x="132.5" y="417.8" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#0f172a" text-anchor="middle">E</text>
+<rect x="188" y="333.5" width="103" height="156.5" rx="6" fill="#f8fafc" stroke="#64748b" stroke-width="1.5"/>
+<text x="239.5" y="416.8" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="13.5" fill="#0f172a" text-anchor="middle">Toilets</text>
+<rect x="295" y="333.5" width="156.5" height="156.5" rx="6" fill="#f8fafc" stroke="#64748b" stroke-width="1.5"/>
+<text x="373.3" y="416.8" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="13.5" fill="#0f172a" text-anchor="middle">Reception</text>
+<rect x="455.5" y="333.5" width="49.5" height="156.5" rx="6" fill="#f8fafc" stroke="#64748b" stroke-width="1.5"/>
+<text x="480.3" y="416.8" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="13.5" fill="#0f172a" text-anchor="middle">Lift</text>
+<rect x="509" y="333.5" width="103" height="156.5" rx="6" fill="#e8eefc" stroke="#5b7bd5" stroke-width="1.5"/>
+<circle cx="560.5" cy="411.8" r="15" fill="#ffffff" stroke="#0f172a" stroke-width="2"/>
+<text x="560.5" y="417.8" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#0f172a" text-anchor="middle">F</text>
+<rect x="616" y="333.5" width="103" height="156.5" rx="6" fill="#e8eefc" stroke="#5b7bd5" stroke-width="1.5"/>
+<circle cx="667.5" cy="411.8" r="15" fill="#ffffff" stroke="#0f172a" stroke-width="2"/>
+<text x="667.5" y="417.8" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#0f172a" text-anchor="middle">G</text>
+<text x="373.3" y="492" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="13" font-style="italic" fill="#475569" text-anchor="middle">Main entrance</text>
+</svg>

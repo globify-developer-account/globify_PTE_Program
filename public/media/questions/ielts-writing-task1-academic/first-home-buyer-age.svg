@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="Average age of first-time home buyers, 1995–2025">
+<rect width="800" height="500" fill="#ffffff"/>
+<text x="400" y="38" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="21" font-weight="600" fill="#0f172a" text-anchor="middle">Average age of first-time home buyers, 1995–2025</text>
+<line x1="90" x2="750" y1="405" y2="405" stroke="#e2e8f0"/>
+<text x="80" y="410" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="13" fill="#475569" text-anchor="end">0</text>
+<line x1="90" x2="750" y1="321.3" y2="321.3" stroke="#e2e8f0"/>
+<text x="80" y="326.3" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="13" fill="#475569" text-anchor="end">10</text>
+<line x1="90" x2="750" y1="237.5" y2="237.5" stroke="#e2e8f0"/>
+<text x="80" y="242.5" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="13" fill="#475569" text-anchor="end">20</text>
+<line x1="90" x2="750" y1="153.8" y2="153.8" stroke="#e2e8f0"/>
+<text x="80" y="158.8" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="13" fill="#475569" text-anchor="end">30</text>
+<line x1="90" x2="750" y1="70" y2="70" stroke="#e2e8f0"/>
+<text x="80" y="75" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="13" fill="#475569" text-anchor="end">40</text>
+<line x1="90" x2="750" y1="405" y2="405" stroke="#475569"/>
+<text x="22" y="237.5" transform="rotate(-90 22 237.5)" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="14" fill="#475569" text-anchor="middle">Average age (years)</text>
+<polyline points="90,178.9 200,170.5 310,162.1 420,145.4 530,128.6 640,120.3 750,111.9" fill="none" stroke="#2e5bff" stroke-width="3" stroke-linejoin="round"/><circle cx="90" cy="178.9" r="4" fill="#2e5bff"/><circle cx="200" cy="170.5" r="4" fill="#2e5bff"/><circle cx="310" cy="162.1" r="4" fill="#2e5bff"/><circle cx="420" cy="145.4" r="4" fill="#2e5bff"/><circle cx="530" cy="128.6" r="4" fill="#2e5bff"/><circle cx="640" cy="120.3" r="4" fill="#2e5bff"/><circle cx="750" cy="111.9" r="4" fill="#2e5bff"/>
+<polyline points="90,153.8 200,153.8 310,145.4 420,145.4 530,137 640,137 750,128.6" fill="none" stroke="#e8590c" stroke-width="3" stroke-linejoin="round"/><circle cx="90" cy="153.8" r="4" fill="#e8590c"/><circle cx="200" cy="153.8" r="4" fill="#e8590c"/><circle cx="310" cy="145.4" r="4" fill="#e8590c"/><circle cx="420" cy="145.4" r="4" fill="#e8590c"/><circle cx="530" cy="137" r="4" fill="#e8590c"/><circle cx="640" cy="137" r="4" fill="#e8590c"/><circle cx="750" cy="128.6" r="4" fill="#e8590c"/>
+<polyline points="90,187.3 200,195.6 310,204 420,187.3 530,162.1 640,145.4 750,137" fill="none" stroke="#0d9488" stroke-width="3" stroke-linejoin="round"/><circle cx="90" cy="187.3" r="4" fill="#0d9488"/><circle cx="200" cy="195.6" r="4" fill="#0d9488"/><circle cx="310" cy="204" r="4" fill="#0d9488"/><circle cx="420" cy="187.3" r="4" fill="#0d9488"/><circle cx="530" cy="162.1" r="4" fill="#0d9488"/><circle cx="640" cy="145.4" r="4" fill="#0d9488"/><circle cx="750" cy="137" r="4" fill="#0d9488"/>
+<text x="90" y="427" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="13" fill="#475569" text-anchor="middle">1995</text>
+<text x="200" y="427" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="13" fill="#475569" text-anchor="middle">2000</text>
+<text x="310" y="427" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="13" fill="#475569" text-anchor="middle">2005</text>
+<text x="420" y="427" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="13" fill="#475569" text-anchor="middle">2010</text>
+<text x="530" y="427" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="13" fill="#475569" text-anchor="middle">2015</text>
+<text x="640" y="427" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="13" fill="#475569" text-anchor="middle">2020</text>
+<text x="750" y="427" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="13" fill="#475569" text-anchor="middle">2025</text>
+<rect x="145" y="467" width="14" height="14" rx="3" fill="#2e5bff"/><text x="167" y="478" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="14" fill="#475569">Country A</text>
+<rect x="315" y="467" width="14" height="14" rx="3" fill="#e8590c"/><text x="337" y="478" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="14" fill="#475569">Country B</text>
+<rect x="485" y="467" width="14" height="14" rx="3" fill="#0d9488"/><text x="507" y="478" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="14" fill="#475569">Country C</text>
+</svg>

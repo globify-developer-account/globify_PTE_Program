@@ -44,3 +44,6 @@ Thumbs.db
 
 # Vercel / deployment caches
 .vercel
+
+# Reference books (Cambridge IELTS, copyrighted). Never commit or ship them.
+/Ilets Data Globify PTE/

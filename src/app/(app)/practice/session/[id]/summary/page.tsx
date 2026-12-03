@@ -8,6 +8,8 @@ import { AiEstimateNote } from '@/components/dashboard/ai-estimate'
 import { requireStudent } from '@/lib/auth/guards'
 import { loadSession } from '@/lib/practice'
 import { SECTION_META } from '@/lib/pte/question-types'
+import { formatScore } from '@/lib/exams'
+import { formatBand, roundToHalfBand } from '@/lib/exams/ielts/bands'
 import { pageMetadata } from '@/lib/metadata'
 
 export const metadata = pageMetadata({
@@ -24,15 +26,17 @@ export default async function SessionSummaryPage({ params }: { params: Promise<{
   const user = await requireStudent(`/practice/session/${id}/summary`)
   const session = await loadSession(id, user.id)
 
-  const scored = session.items.filter((item) => item.score !== null)
-  const average =
-    scored.length > 0
-      ? Math.round(scored.reduce((sum, item) => sum + (item.score?.overall ?? 0), 0) / scored.length)
-      : null
-  const best = scored.reduce<number | null>(
-    (max, item) => (item.score && (max === null || item.score.overall > max) ? item.score.overall : max),
-    null,
-  )
+  const scored = session.items.flatMap((item) => (item.score ? [item.score] : []))
+  // A session is one exam. IELTS reports bands, so its average is a mean of
+  // bands rounded the IELTS way, never the internal 10-90 comparison value.
+  const isIelts = scored.length > 0 && scored.every((score) => score.scale === 'IELTS_BAND')
+  const values = scored.map((score) => (isIelts ? (score.band ?? 0) : score.overall))
+  const mean = values.length > 0 ? values.reduce((sum, value) => sum + value, 0) / values.length : null
+  const top = values.length > 0 ? Math.max(...values) : null
+  const show = (value: number | null) =>
+    value === null ? null : isIelts ? formatBand(value) : String(Math.round(value))
+  const average = show(mean === null ? null : isIelts ? roundToHalfBand(mean) : mean)
+  const best = show(top)
 
   return (
     <div className="mx-auto max-w-3xl space-y-6">
@@ -51,13 +55,13 @@ export default async function SessionSummaryPage({ params }: { params: Promise<{
         <div className="grid gap-4 sm:grid-cols-3">
           <Card>
             <CardBody className="text-center">
-              <p className="text-sm text-ink-500">Session average</p>
+              <p className="text-sm text-ink-500">{isIelts ? 'Average band' : 'Session average'}</p>
               <p className="mt-2 text-[32px] font-semibold leading-none text-navy-900 tabular">{average}</p>
             </CardBody>
           </Card>
           <Card>
             <CardBody className="text-center">
-              <p className="text-sm text-ink-500">Best answer</p>
+              <p className="text-sm text-ink-500">{isIelts ? 'Best band' : 'Best answer'}</p>
               <p className="mt-2 text-[32px] font-semibold leading-none text-navy-900 tabular">{best}</p>
             </CardBody>
           </Card>
@@ -91,7 +95,11 @@ export default async function SessionSummaryPage({ params }: { params: Promise<{
                   </div>
                 </div>
                 <span className="shrink-0 text-sm font-semibold text-navy-900 tabular">
-                  {item.score ? item.score.overall : <span className="text-ink-400">Skipped</span>}
+                  {item.score ? (
+                    formatScore(item.score.scale, item.score)
+                  ) : (
+                    <span className="text-ink-400">Skipped</span>
+                  )}
                 </span>
               </li>
             ))}
